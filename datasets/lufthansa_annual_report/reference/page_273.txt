@@ -1,0 +1,221 @@
+273
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+21.	 Other property, plant and equipment including right-of-use assets
+T117	
+PROPERTY, PLANT AND OTHER EQUIPMENT INCLUDING RIGHT-OF-USE ASSETS
+in €m
+Land and 
+buildings
+Technical 
+equipment 
+and 
+­machinery
+Other 
+equipment, 
+­operating 
+and office 
+equipment
+Advance 
+payments 
+and plant 
+under 
+­construction
+Total
+Acquisition costs as of 1 Jan 2023
+4,814
+1,305
+1,395
+125
+7,639
+Accumulated depreciation and impairment
+–2,274
+–1,002
+–1,029
+–3
+–4,308
+Carrying amount 1 Jan 2023
+2,540
+303
+366
+122
+3,331
+Currency translation differences
+15
+2
+1
+–
+18
+Additions due to changes in consolidation
+14
+–
+–
+–
+14
+Additions
+240
+28
+117
+91
+476
+Reclassifications
+9
+10
+10
+–27
+2
+Disposals due to changes in consolidation
+–
+–
+–
+–
+–
+Disposals
+–53
+–1
+–5
+–1
+–60
+Reclassifications to assets held for sale
+–284
+–55
+–104
+–31
+–474
+Depreciation and impairment
+–262
+–45
+–87
+–
+–394
+Reversals of impairment losses
+–
+–
+–
+–
+–
+Carrying amount 31 Dec 2023
+2,219
+242
+298
+154
+2,913
+Acquisitions costs as of 1 Jan 2024
+4,220
+1,097
+1,123
+155
+6,595
+Accumulated depreciation and impairment
+–2,001
+–855
+–825
+–1
+–3,682
+Carrying amount 1 Jan 2024
+2,219
+242
+298
+154
+2,913
+Currency translation differences
+1
+2
+–
+–
+3
+Additions due to changes in consolidation
+–
+–
+–
+–
+–
+Additions
+234
+42
+120
+160
+556
+Reclassifications
+23
+31
+11
+–66
+–1
+Disposals due to changes in consolidation
+–3
+–
+–3
+–
+–6
+Disposals
+–114
+–1
+–5
+–2
+–122
+Reclassifications to assets held for sale
+–1
+–
+2
+–
+1
+Depreciation and impairment
+–251
+–47
+–89
+–
+–387
+Reversals of impairment losses
+1
+–
+–
+–
+1
+Carrying amount 31 Dec 2024
+2,109
+269
+334
+246
+2,958
+Acquisition costs as of 31 Dec 2024
+4,302
+1,131
+1,181
+247
+6,861
+Accumulated depreciation and impairment
+–2,193
+–862
+–847
+–1
+–3,903
+Land at Frankfurt Airport with a carrying amount at amortised cost of EUR 30m is not used for 
+the Group’s operations and is therefore classified as an investment property.
+As in the previous year, there are no charges over land and property. A third-party pre-emption 
+right is registered for land held at EUR 174m (previous year: EUR 161m).
+Other property, plant and equipment owned by the Group that did not consist of right-of-use 
+assets was not used as collateral for existing financing arrangements, as in the previous year. 
+The following items of property, plant and equipment have been ordered, but are not yet at the 
+economic disposal of the Lufthansa Group:
+T118	 ORDERS OF PROPERTY, PLANT AND EQUIPMENT AS OF THE REPORTING DATE
+in €m
+31 Dec 2024
+31 Dec 2023
+Land and buildings
+93
+62
+Technical equipment and vehicles
+46
+56
+Operating and office equipment
+252
+108
+391
+226

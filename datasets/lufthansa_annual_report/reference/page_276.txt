@@ -1,0 +1,193 @@
+276
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+Information about operating leases in which the Lufthansa Group is the lessor can be found in 
+↗ Note 6.
+23.	 Equity investments accounted for using the equity method
+T123	 EQUITY INVESTMENTS ACCOUNTED FOR USING THE EQUITY METHOD
+in €m
+Investments 
+in joint 
+ventures
+Investments 
+in associated 
+­companies
+Total
+Acquisition costs as of 1 Jan 2023
+396
+123
+519
+Accumulated impairment
+–105
+–22
+–127
+Carrying amount 1 Jan 2023
+291
+101
+392
+Currency translation differences
+–9
+–2
+–11
+Additions
+19
+–
+19
+Changes with and without an effect on profit and loss
+102
+27
+129
+Disposals due to changes in consolidation
+–
+–
+–
+Dividends paid
+–9
+–5
+–14
+Reclassifications to assets held for sale
+–
+–50
+–50
+Carrying amount 31 Dec 2023
+394
+71
+465
+Acquisitions costs as of 1 Jan 2024
+499
+71
+570
+Accumulated impairment
+–105
+–
+–105
+Carrying amount 1 Jan 2024
+394
+71
+465
+Currency translation differences
+9
+4
+13
+Additions
+22
+–
+22
+Changes with and without an effect on profit and loss
+103
+23
+126
+Reclassifications
+–6
+–
+–6
+Dividends paid
+–12
+–
+–12
+Impairment
+–11
+–
+–11
+Carrying amount 31 Dec 2024
+499
+98
+597
+Acquisition costs as of 31 Dec 2024
+604
+98
+702
+Accumulated impairment
+–105
+–
+–105
+Individual interests in companies accounted for using the equity method
+Tables T124 to T127 contain summarised aggregated data from the income statement and 
+statement of financial position for the individual material joint ventures accounted for using the 
+equity method.
+T124	 BALANCE SHEET DATA GÜNES EKSPRES HAVACILIK ANONIM SIRKETI (SUNEXPRESS), ANTALYA, TURKEY
+in €m
+31 Dec 2024
+31 Dec 2023
+Current assets
+553
+614
+of which cash and cash equivalents
+188
+272
+Non-current assets
+1,872
+1,409
+Current liabilities
+742
+758
+Non-current liabilities
+1,064
+831
+Current financial liabilities  
+(except trade and other payables and provisions)
+278
+265
+Non-current financial liabilities  
+(except trade and other payables and provisions)
+896
+713
+Shareholders’ equity
+619
+434
+Pro rata equity
+310
+217
+Other
+25
+26
+Carrying amount
+335
+243
+T125	 INCOME STATEMENT DATA GÜNES EKSPRES HAVACILIK ANONIM SIRKETI (SUNEXPRESS), ANTALYA, TURKEY
+in €m
+2024
+2023
+Revenue
+2,009
+1,641
+Depreciation, amortisation and impairment
+165
+131
+Interest income
+16
+15
+Interest expenses
+40
+34
+Income tax expense or income
+34
+100
+Profit or loss from continuing operations
+149
+250
+Profit or loss after tax from discontinued operations
+–
+–
+Other comprehensive income
+35
+–15
+Total comprehensive income
+184
+235
+Pro rata profit or loss from continuing operations
+75
+125
+Pro rata comprehensive income
+92
+118
+Dividends received
+–
+–
+The functional currency of SunExpress is the euro.

@@ -1,0 +1,142 @@
+297
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+this programme. Entitled participants are included automatically. The plan is to pay a potential 
+bonus, half in cash and half in Lufthansa shares. The fair value of the share component is there-
+fore shown in shareholders’ equity and initially measured at fair value at the time of the award. 
+The cash component, which amounts to EUR 7.5m (previous year: EUR 6.2m) and is also part of 
+the other non-financial obligations, was measured at fair value on the reporting date and 
+increases staff costs accordingly by EUR 1.3m (previous year: EUR 6.2m).
+During financial years 2024 and 2023, the number of options changed as follows:
+T155	 CHANGE IN NUMBER OF OPTIONS AND VIRTUAL SHARES
+2024
+2023
+Number of 
+options
+Number of 
+virtual 
+shares/ 
+Option 
+rights
+Cash 
+settlement 
+in € thou-
+sands
+Number of 
+options
+Number of 
+virtual 
+shares
+Cash 
+settlement 
+in € thou-
+sands
+Outstanding on 1 Jan
+3,947
+5,639,521
+–
+10,796
+2,612,518
+–
+Issued
+–
+2,743,840
+–
+–
+3,027,003
+–
+Expired or forfeited
+2,214
+1,581,593
+–
+988
+–
+–
+Exercised
+–
+571,106
+1,054
+5,861
+–
+20,401
+Outstanding on 31 Dec
+1,733
+6,230,662
+–
+3,947
+5,639,521
+–
+The fair values of the options or virtual shares/option rights in the ongoing share programmes 
+were calculated using Monte Carlo simulations. This involves simulating the future returns of the 
+shares in the comparative index and of Deutsche Lufthansa AG and calculating the value of 
+the options or virtual shares/option rights as the forecast amount of a dividend.
+The following fair values were measured in total:
+T156	 FAIR VALUE OF OPTION RIGHTS AND VIRTUAL SHARES AS OF 31 DEC 2024
+Number of 
+options/virtual 
+shares
+Fair value per 
+option/virtual 
+share in €
+Proportional 
+vested benefit
+Total fair value 
+in €
+Executive Board
+Virtual shares 2021
+818,412
+11.50
+100%
+9,388,691
+Virtual shares 2022
+927,143
+8.39
+100%
+7,778,730
+Virtual shares 2023
+714,135
+3.20
+100%
+2,285,232
+Virtual shares 2024
+908,570
+4.38
+100%
+3,979,537
+Managers
+Options 2021
+1,733
+1,292
+79%
+1,770,401
+Option rights 2023
+1,027,132
+8.18
+67%
+5,601,295
+Option rights 2024
+1,375,739
+6.71
+33%
+6,205,700
+Non-pay scale staff
+Option rights 2024
+459,531
+6.71
+33%
+2,076,739
+Total options and virtual shares
+6,232,395
+39,086,325
+of which options
+1,733
+of which virtual shares
+3,368,260
+of which option rights
+2,862,402

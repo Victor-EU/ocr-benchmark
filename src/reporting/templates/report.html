@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR Benchmark Results - {{ results.run_id }}</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5a67d8;
+            --secondary: #764ba2;
+            --success: #48bb78;
+            --warning: #ed8936;
+            --danger: #f56565;
+            --gray-100: #f7fafc;
+            --gray-200: #edf2f7;
+            --gray-300: #e2e8f0;
+            --gray-600: #718096;
+            --gray-800: #2d3748;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--gray-100);
+            color: var(--gray-800);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header-meta {
+            display: flex;
+            gap: 30px;
+            opacity: 0.9;
+            flex-wrap: wrap;
+        }
+
+        .header-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h2 {
+            color: var(--gray-800);
+            margin-bottom: 20px;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Winner card */
+        .winner-card {
+            background: linear-gradient(135deg, #fff9e6 0%, #fff 100%);
+            border: 2px solid #f6e05e;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .winner-badge {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #f6e05e 0%, #ecc94b 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            flex-shrink: 0;
+        }
+
+        .winner-info h3 {
+            font-size: 1.5rem;
+            color: var(--gray-800);
+        }
+
+        .winner-score {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        /* Rankings table */
+        .rankings-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .rankings-table th,
+        .rankings-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .rankings-table th {
+            background: var(--gray-100);
+            font-weight: 600;
+            color: var(--gray-600);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+
+        .rankings-table tr:hover {
+            background: var(--gray-100);
+        }
+
+        .rank-badge {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.875rem;
+        }
+
+        .rank-1 { background: linear-gradient(135deg, #f6e05e 0%, #ecc94b 100%); color: #744210; }
+        .rank-2 { background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%); color: #4a5568; }
+        .rank-3 { background: linear-gradient(135deg, #fbd38d 0%, #ed8936 100%); color: #744210; }
+        .rank-other { background: var(--gray-200); color: var(--gray-600); }
+
+        .score-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--gray-200);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .score-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 4px;
+        }
+
+        /* Charts grid */
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 300px;
+        }
+
+        /* Dimension breakdown */
+        .dimension-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .dimension-item {
+            background: var(--gray-100);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .dimension-name {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+            margin-bottom: 5px;
+        }
+
+        .dimension-score {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--gray-800);
+        }
+
+        /* Stats row */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .stat-item {
+            background: var(--gray-100);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+            margin-top: 5px;
+        }
+
+        /* Sample comparisons */
+        .comparison-page {
+            border: 1px solid var(--gray-300);
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .comparison-page h4 {
+            margin-bottom: 10px;
+            color: var(--gray-600);
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .extraction-sample {
+            background: var(--gray-100);
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.875rem;
+        }
+
+        .extraction-sample h5 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .extraction-sample pre {
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 0.75rem;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--gray-600);
+            font-size: 0.875rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header {
+                padding: 20px;
+            }
+            .header h1 {
+                font-size: 1.75rem;
+            }
+            .winner-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>{{ results.benchmark_name }}</h1>
+            <div class="header-meta">
+                <span>Run ID: {{ results.run_id }}</span>
+                <span>Document: {{ results.document_name }}</span>
+                <span>{{ results.total_pages }} pages</span>
+                <span>{{ total_extractors }} extractors</span>
+            </div>
+        </div>
+
+        <!-- Winner -->
+        {% if winner %}
+        <div class="card winner-card">
+            <div class="winner-badge">🏆</div>
+            <div class="winner-info">
+                <h3>{{ winner.extractor_name }}</h3>
+                <div class="winner-score">{{ winner.normalized_score|format_score }}/100</div>
+                <p>Cost: {{ winner.estimated_cost_usd|format_cost }} | Time: {{ winner.processing_time_ms|format_time }}</p>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Summary Stats -->
+        <div class="card">
+            <h2>Summary</h2>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-value">{{ results.total_pages }}</div>
+                    <div class="stat-label">Pages Evaluated</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">{{ total_extractors }}</div>
+                    <div class="stat-label">Extractors Tested</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">{{ results.judges_used|length }}</div>
+                    <div class="stat-label">LLM Judges</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">{{ results.judge_agreement_score|format_score }}</div>
+                    <div class="stat-label">Judge Agreement</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">{{ results.total_cost_usd|format_cost }}</div>
+                    <div class="stat-label">Total Cost</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">{{ results.total_runtime_seconds|int }}s</div>
+                    <div class="stat-label">Runtime</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rankings -->
+        <div class="card">
+            <h2>Rankings</h2>
+            <table class="rankings-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Extractor</th>
+                        <th>Score</th>
+                        <th style="width: 200px;">Score Bar</th>
+                        <th>Cost</th>
+                        <th>Time</th>
+                        <th>Success Rate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for ext in extractors %}
+                    <tr>
+                        <td>
+                            <span class="rank-badge {% if ext.rank == 1 %}rank-1{% elif ext.rank == 2 %}rank-2{% elif ext.rank == 3 %}rank-3{% else %}rank-other{% endif %}">
+                                {{ ext.rank }}
+                            </span>
+                        </td>
+                        <td><strong>{{ ext.name }}</strong><br><small style="color: var(--gray-600);">{{ ext.id }}</small></td>
+                        <td><strong>{{ ext.score|format_score }}</strong></td>
+                        <td>
+                            <div class="score-bar">
+                                <div class="score-bar-fill" style="width: {{ ext.score }}%"></div>
+                            </div>
+                        </td>
+                        <td>{{ ext.cost|format_cost }}</td>
+                        <td>{{ ext.time|format_time }}</td>
+                        <td>{{ ext.success_rate|format_percent }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Charts -->
+        <div class="charts-grid">
+            <div class="card">
+                <h2>Score Comparison</h2>
+                <div class="chart-container">
+                    <canvas id="scoreChart"></canvas>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Dimension Breakdown</h2>
+                <div class="chart-container">
+                    <canvas id="dimensionChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cost vs Performance -->
+        <div class="card">
+            <h2>Cost vs Performance</h2>
+            <div class="chart-container" style="height: 400px;">
+                <canvas id="costChart"></canvas>
+            </div>
+        </div>
+
+        {% if sample_comparisons %}
+        <!-- Sample Comparisons -->
+        <div class="card">
+            <h2>Sample Comparisons</h2>
+            {% for page in sample_comparisons %}
+            <div class="comparison-page">
+                <h4>Page {{ page.page_number }}</h4>
+                <div class="comparison-grid">
+                    {% for ext in page.extractions %}
+                    <div class="extraction-sample">
+                        <h5>{{ ext.extractor_name }}</h5>
+                        <p>Words: {{ ext.word_count }}</p>
+                        <pre>{{ ext.text }}</pre>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Generated at {{ generated_at }} | OCR Benchmark v{{ results.benchmark_version }}</p>
+        </div>
+    </div>
+
+    <script>
+        // Score comparison chart
+        const scoreCtx = document.getElementById('scoreChart').getContext('2d');
+        new Chart(scoreCtx, {
+            type: 'bar',
+            data: {
+                labels: [{% for ext in extractors %}'{{ ext.name }}'{% if not loop.last %}, {% endif %}{% endfor %}],
+                datasets: [{
+                    label: 'Score',
+                    data: [{% for ext in extractors %}{{ ext.score }}{% if not loop.last %}, {% endif %}{% endfor %}],
+                    backgroundColor: 'rgba(102, 126, 234, 0.8)',
+                    borderColor: 'rgba(102, 126, 234, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+
+        // Dimension radar chart
+        const dimCtx = document.getElementById('dimensionChart').getContext('2d');
+        new Chart(dimCtx, {
+            type: 'radar',
+            data: {
+                labels: [{% for dim in dimensions %}'{{ dim.name }}'{% if not loop.last %}, {% endif %}{% endfor %}],
+                datasets: [
+                    {% for ext in extractors[:5] %}
+                    {
+                        label: '{{ ext.name }}',
+                        data: [{% for dim in dimensions %}{{ ext.dimensions.get(dim.name.lower().replace(' ', '_'), 0) }}{% if not loop.last %}, {% endif %}{% endfor %}],
+                        fill: true,
+                        backgroundColor: 'rgba({{ loop.index * 50 }}, {{ 100 + loop.index * 30 }}, {{ 200 - loop.index * 20 }}, 0.2)',
+                        borderColor: 'rgba({{ loop.index * 50 }}, {{ 100 + loop.index * 30 }}, {{ 200 - loop.index * 20 }}, 1)',
+                        pointBackgroundColor: 'rgba({{ loop.index * 50 }}, {{ 100 + loop.index * 30 }}, {{ 200 - loop.index * 20 }}, 1)',
+                    }{% if not loop.last %},{% endif %}
+                    {% endfor %}
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        beginAtZero: true,
+                        max: 10
+                    }
+                }
+            }
+        });
+
+        // Cost vs Performance scatter
+        const costCtx = document.getElementById('costChart').getContext('2d');
+        new Chart(costCtx, {
+            type: 'scatter',
+            data: {
+                datasets: [{
+                    label: 'Extractors',
+                    data: [{% for ext in extractors %}{x: {{ ext.cost }}, y: {{ ext.score }}, label: '{{ ext.name }}'}{% if not loop.last %}, {% endif %}{% endfor %}],
+                    backgroundColor: 'rgba(102, 126, 234, 0.8)',
+                    pointRadius: 10,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Cost (USD)'
+                        }
+                    },
+                    y: {
+                        title: {
+                            display: true,
+                            text: 'Score'
+                        },
+                        beginAtZero: true,
+                        max: 100
+                    }
+                },
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return context.raw.label + ': $' + context.raw.x.toFixed(4) + ', Score: ' + context.raw.y.toFixed(1);
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

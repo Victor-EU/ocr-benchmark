@@ -1,0 +1,108 @@
+323
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+In the reporting year, the Lufthansa Group used the default rates shown in Table T190 for each 
+past due category in the impairment matrix for the simplified approach of the impairment 
+model.
+T190	 IMPAIRMENT MATRIX FOR TRADE RECEIVABLES
+2024
+2023
+Not overdue
+1–30 days 
+overdue
+31–60 days 
+overdue
+61–90 days 
+overdue
+More than 
+90 days overdue
+Total
+Not overdue
+1–30 days 
+overdue
+31–60 days 
+overdue
+61–90 days 
+overdue
+More than 
+90 days 
+overdue
+Total
+Default rate
+%
+1.5
+1.0
+2.5
+3.5
+14.9
+–
+1.6
+1.2
+3.7
+6.1
+9.9
+–
+Carrying amounts for trade receivables
+€m
+1,369
+215
+21
+10
+77
+1,692
+1,206
+318
+24
+3
+103
+1,654
+Expected loss
+€m
+20
+3
+1
+–
+11
+35
+19
+4
+1
+–
+10
+34
+Securities representing debt are rated as shown in Table T191 (Standard & Poor’s).
+T191	 SECURITIES RATINGS – DEBT INSTRUMENTS
+in €m
+AAA
+175
+AA+
+21
+AA
+14
+AA–
+79
+A+
+120
+A
+184
+A–
+268
+BBB+
+120
+BBB
+135
+Below BBB or unrated
+108
+Total
+1,224
+The credit risk for derivative financial instruments and securities held at fair value through 
+profit or loss or through other comprehensive income is the risk that a counterparty defaults. 
+The maximum credit risk from these instruments is their carrying amount. The counterparty 
+default risk for financial market transactions is limited by defining a maximum risk, taking the 
+credit score given by recognised rating agencies into account.

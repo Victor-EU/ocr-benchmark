@@ -1,0 +1,80 @@
+291
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The allocation of the funds to asset classes (e.g. shares) for the defined-benefit plans is carried 
+out on the basis of asset-liability matching (ALM) studies. The ALM study is conducted period-
+ically, generally every three years, with an external adviser in order to review the funding strat-
+egy on a regular basis and to make adjustments as necessary. The results of the study should 
+indicate what combination of investments (annuities, shares, etc.) can be used to cover the 
+long-term pension obligations. Step one of this process is for the actuary to draft a long-term 
+forecast charting how the pension obligations will develop.
+In addition to this, target figures are needed for the relative return and relative risk as regards 
+coverage of the obligations. Last but not least, a risk budget must also be defined. A simula-
+tion is used to test all permissible investment allocations for their future compliance with these 
+objectives. Those which do not fulfil the criteria are eliminated. Preference is given to alloca-
+tions that are return-oriented yet conservative and that have a high probability of achieving the 
+investment target. The results of the ALM study show whether there will be strategic shifts in 
+the existing allocation. 
+Higher interest rates in place since 2022 meant that the funding ratio for the defined-benefit 
+pension obligations at Deutsche Lufthansa AG, Lufthansa Cargo AG and Lufthansa Technik AG 
+went up to nearly 100% (previous year: nearly 100%). To stabilise the funding ratio, 75% of the 
+investment portfolio (previous year: 50%) is now allocated in accordance with a liability-driven 
+investment (LDI) strategy. 
+The LDI strategy requires capital to be invested in such a way that the assets replicate the 
+interest rate risk for the pension obligations. This reduces fluctuations due to interest rate changes 
+in the net pension obligations presented in the consolidated statement of financial position. 
+It entails capital investments largely in fixed-income corporate bonds and in derivative interest 
+rate swaps that establish the same sensitivity to interest rates for both assets and liabilities. 
+As of 31 December 2024, around 75% (previous year: around 50%) of these pension obligations 
+were hedged against a target interest rate risk. Derivative financial instruments are also used 
+to manage foreign exchange risks.
+The capital investments for the other defined benefit plans at the other entities in Germany 
+and Switzerland are not affected by this change.
+The investment strategy for the capital-market-based pension plans was also initially defined 
+by the Company and is regularly reviewed in the course of an ALM study. Where necessary, it is 
+adjusted by the Investment Committee to reflect changes in capital market requirements. This 
+may result in changes to the investment strategy for amounts that have already been invested.
+Based on current knowledge, an estimated EUR 493m is expected to be transferred to pension 
+plans in the 2025 financial year (previous year: EUR 584m). In Germany, they only relate to 
+capital market-oriented schemes. 
+Over the next ten years, the following pension payments are forecast for the defined benefit 
+commitments in existence as of the reporting date:
+T146	 FORECAST MATURITIES OF UNDISCOUNTED PENSION PAYMENTS
+in €m
+Forecast pension payments 
+31 Dec 2024
+Forecast pension payments 
+31 Dec 2023
+2025 (previous year: 2024)
+769
+715
+2026 (previous year: 2025)
+813
+738
+2027 (previous year: 2026)
+831
+778
+2028 (previous year: 2027)
+876
+808
+2029 (previous year: 2028)
+911
+822
+2030–2034 (previous year: 2029–2033)
+4,324
+4,214
+The projected maturities for pension payments do not include possible allocations to or funding 
+from plan assets. As a result, the cash flow effects from payments in respect of pension plans 
+may be higher or lower than the projected pension payments, primarily depending on the Com-
+pany’s ability to continue its past funding policy in the future. 
+Contributions for defined-contribution retirement commitments came to EUR 507m in 2024 
+(previous year: EUR 481m). These mainly relate to contributions to statutory pension schemes, but 
+also include collective bargaining contributions or voluntary contributions to other pension 
+schemes. The increase stemmed mainly from higher statutory pension contributions, particularly 
+due to less short-time work and higher salaries.

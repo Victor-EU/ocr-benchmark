@@ -1,0 +1,86 @@
+300
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+expected revenue and fixed prices for certain services (VIP and cabin modifications). Around 63% 
+of performance obligations beyond twelve months are expected to have been fulfilled by 2030. 
+As in the previous year, no revenue was recognised in 2024 for performance obligations fulfilled 
+in prior financial years.
+In line with the simplification rules of IFRS 15, disclosures are not made on performance obliga-
+tions as of 31 December 2024 or 31 December 2023 that have a forecast original term of one year 
+or less. The option of rebooking flights means that there may be a period of time between the 
+conclusion of the contract and the provision of the service that exceeds one year, although this 
+cannot be foreseen when the contract is concluded. Due to the advance booking period of a 
+maximum of one year and short-term rebooking possibilities, the Group assumes that the appli-
+cation of the simplification rule is justified. Award miles can be redeemed for at least three years, 
+but may also be redeemed at short notice and for this reason are also reported as current.
+41.	 Trade payables and other current financial liabilities
+T160	 TRADE PAYABLES AND OTHER CURRENT FINANCIAL LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Trade payables
+Trade payables to affiliated companies
+76
+94
+Trade payables to other investees
+1
+–
+Trade payables to third parties
+4,395
+4,031
+4,472
+4,125
+Other liabilities
+Liabilities to banks
+9
+4
+Other liabilities to affiliated companies
+303
+312
+Liabilities from employee bonus schemes
+305
+627
+Other financial liabilities
+914
+837
+1,531
+1,780
+Total
+6,003
+5,905
+Other liabilities of EUR 63m (previous year: EUR 32m) serve as collateral for positive market 
+values of derivatives.
+The Lufthansa Group takes part in a Supply Chain Finance (SCF) programme to optimise 
+working capital and cash flow and to strengthen supplier relationships. The provider of the pro-
+gramme is CRX Markets AG, Munich, and is free of charge for participating suppliers. Supplier 
+participation in the programme is voluntary; suppliers can receive earlier payment of their receiv-
+ables from the participating banks at a discount. The Lufthansa Group then pays the original 
+invoice to the bank on the due date. This does not result in any additional costs for the Lufthansa 
+Group in relation to the twelve participating banks. As of 31 December 2024, the SCF programme 
+was used by the Group companies Deutsche Lufthansa AG, Lufthansa Cargo AG, Austrian 
+Airlines AG and Swiss International Airlines Ltd. As of the reporting date, 16 suppliers with an 
+outstanding trade payables volume of EUR 583m (previous year: EUR 418m) participated. 
+Payment terms of liabilities in the programme do not exceed payment terms with suppliers not 
+participating in the programme. The payment terms under the SCF programme range from 
+50 to 165 days, while the range for comparable invoices outside the SCF programme is from 0 to 
+150 days. All relevant contractual payment terms are also negotiated with suppliers outside 
+the programme on a bilateral basis, which is why participation in the SCF programme does not 
+change the nature of the supplier liability. Consequently, the disclosure of the trade payables 
+remains unchanged. The cash flows from these liabilities continue to be presented as operating 
+cash flow in the cash flow statement under the item “Changes in trade working capital”.
+In addition, the Lufthansa Group participates in another supply chain finance (SCF) programme 
+offered by cflox GmbH, Hamburg, Germany. This programme allows payment terms to be extended 
+by 90 days without affecting suppliers, as they continue to receive their payments on the 
+agreed date. This creates another short-term financial liability to the payment service provider, 
+which makes the payment on behalf of the Lufthansa Group. Consequently, the cash flows 
+continue to be presented as operating cash flow in the cash flow statement under the item 
+“Changes in trade working capital”. As of 31 December 2024, Deutsche Lufthansa AG was 
+using this programme. As of the reporting date, other short-term financial liabilities related to 
+this programme amounted to EUR 258m (previous year: EUR 0m), originally attributable to 
+six suppliers.

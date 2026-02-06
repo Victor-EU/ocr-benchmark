@@ -1,0 +1,124 @@
+262
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+Depreciation and impairment on repairable spare parts are also reported within expenses for 
+other raw materials, consumables and supplies. In the 2024 financial year, as in the previous year, 
+there were no impairment losses or valuation allowances. 
+Expenses for flight irregularities includes accommodation and meals in the case of delays, for 
+instance, or payments for damaged luggage. Direct compensation payments to customers are 
+recognised as a reduction in traffic revenue in accordance with IFRS 15.
+Other purchased services include costs for lounge operations and costs in connection with the 
+miles programme.
+8.	 Staff costs
+T101	 STAFF COSTS
+in €m
+2024
+2023
+Wages and salaries
+7,289
+6,770
+Social security contributions
+1,092
+996
+Expenses for retirement benefits and other employee benefits
+655
+578
+9,036
+8,344
+The increase in staff costs has mainly resulted from the almost 7% rise in the number of 
+employees (adjusted for the sale of the catering business), salary increases under collective 
+bargaining agreements and one-off payments. This was offset by the decrease in variable 
+remuneration components. 
+T102	 EMPLOYEES
+Average for 
+the year 2024
+Average for 
+the year 2023
+As of 
+31 Dec 2024
+As of 
+31 Dec 2023
+Ground staff
+53,909
+67,089
+54,363
+52,426
+Flight staff
+44,668
+41,760
+45,486
+42,611
+Staff
+98,577
+108,849
+99,849
+95,037
+Trainees
+1,713
+1,415
+1,860
+1,640
+100,290
+110,264
+101,709
+96,677
+The annual average is calculated pro rata temporis from the time companies are first consoli-
+dated or deconsolidated. The figures for the previous year include 16,475 employees as an average 
+figure over the course of the year, and, on the reporting date, 50 employees in the Catering 
+business segment.
+9.	
+Depreciation, amortisation and impairment
+Total depreciation, amortisation and impairment came to EUR 2,378m (previous year: 
+EUR 2,242m).
+T103	 DEPRECIATION, AMORTISATION AND IMPAIRMENT
+in €m
+2024
+2023
+Amortisation of other intangible assets
+86
+88
+Depreciation of aircraft
+1,867
+1,764
+Depreciation of other property, plant and equipment
+384
+376
+Total amortisation/depreciation
+2,337
+2,228
+Impairment of goodwill
+–
+–
+Impairment of other intangible assets
+–
+5
+Impairment of aircraft and reserve engines
+13
+–
+Impairment of other property, plant and equipment
+1
+–
+Impairment of right-of-use assets
+–
+–
+Impairment of financial investments
+27
+9
+Total impairment
+41
+14
+Total depreciation, amortisation and impairment
+2,378
+2,242
+The slight increase in depreciation and amortisation reflects the aircraft and reserve engines 
+received as well as right-of-use assets for aircraft and reserve engines.
+In the 2024 financial year, impairment losses of EUR 41m related to Passenger Airlines (EUR 13m) 
+and the MRO business segment (EUR 28m). Additional impairment losses with a volume of 
+EUR 11m (previous year: EUR 0m) related to investments accounted for using the equity 
+method. These are shown in the result from equity investments. ↗ Note 11

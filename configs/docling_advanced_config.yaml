@@ -1,0 +1,127 @@
+benchmark:
+  name: "OCR Financial Document Benchmark"
+  version: "1.0.0"
+
+document:
+  source_pdf: "Lufthansa annual report.pdf"
+  page_dpi: 300
+  page_range:
+    start: 1
+    end: null  # all 403 pages
+
+extractors:
+  # Only Docling with advanced settings
+  E01_pymupdf:
+    enabled: false
+    input_mode: full_pdf
+  E02_tesseract:
+    enabled: false
+    input_mode: page_images
+    config:
+      lang: "eng+deu"
+      oem: 3
+      psm: 3
+  E03_docling:
+    enabled: true
+    input_mode: full_pdf
+    config:
+      # Advanced OCR Configuration
+      do_ocr: true
+      ocr_backend: "easyocr"  # Good quality OCR
+      force_full_page_ocr: true  # OCR everything, not just detected images
+      ocr_lang: ["en", "de"]  # English + German for Lufthansa report
+      # Advanced Table Extraction
+      do_table_structure: true
+      table_mode: "accurate"  # Slower but more accurate table detection
+      do_cell_matching: true  # Match cells to structure
+      # Accelerator - use MPS on Apple Silicon
+      device: "mps"  # Apple Silicon GPU
+      num_threads: 8  # More threads
+  E04_paddle:
+    enabled: false
+    input_mode: page_images
+    config:
+      device: "cpu"
+  E05_llamaparse:
+    enabled: false
+    input_mode: full_pdf
+    config:
+      result_type: "markdown"
+  E06_landing:
+    enabled: false
+    input_mode: full_pdf
+  E07_gpt:
+    enabled: false
+    input_mode: batched_pages
+    config:
+      model: "gpt-5.2"
+      batch_size: 10
+      detail: "high"
+      reasoning_effort: "high"
+  E08_gemini_flash:
+    enabled: false
+    input_mode: batched_pages
+    config:
+      model: "gemini-2.0-flash-exp"
+      batch_size: 20
+      dpi: 150
+  E09_gemini_pro:
+    enabled: false
+    input_mode: batched_pages
+    config:
+      model: "gemini-1.5-pro"
+      batch_size: 25
+      dpi: 150
+
+judges:
+  J01_gpt:
+    enabled: false
+    model: "gpt-5.2"
+    reasoning_effort: "high"
+    excluded_extractors: ["E07"]
+    reduced_weight_extractors: []
+  J02_gemini:
+    enabled: false
+    model: "gemini-3-pro"
+    thinking_level: "high"
+    excluded_extractors: ["E09"]
+    reduced_weight_extractors: ["E08"]
+
+evaluation:
+  dimensions:
+    text_completeness:
+      weight: 0.25
+      scale: [1, 10]
+    text_accuracy:
+      weight: 0.25
+      scale: [1, 10]
+    table_extraction:
+      weight: 0.20
+      scale: [1, 10]
+      na_value: 7
+    layout_understanding:
+      weight: 0.20
+      scale: [1, 10]
+    structure_bonus:
+      weight: 0.10
+      scale: [0, 3]
+
+execution:
+  local_extractors_parallel: 1  # Docling is memory-intensive
+  api_extractors_parallel: 2
+  judge_parallel: 3
+  rate_limits:
+    openai: 500
+    google: 60
+    llama_cloud: 30
+    landing_ai: 60
+  checkpoint_interval: 25
+  resume_on_failure: true
+  extraction_timeout_seconds: 7200  # 2 hours for full OCR on 403 pages
+  judging_timeout_seconds: 180
+
+output:
+  results_dir: "results"
+  save_raw_responses: true
+  generate_sample_comparisons: false
+  sample_comparison_pages: [1, 50, 100, 150, 200, 250, 300, 350, 400]

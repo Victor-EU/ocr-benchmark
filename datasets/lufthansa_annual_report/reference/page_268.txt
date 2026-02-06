@@ -1,0 +1,158 @@
+268
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+NOTES TO THE CONSOLIDATED STATEMENT  
+OF FINANCIAL POSITION
+Assets
+17.	 Goodwill and intangible assets with an indefinite useful life
+T112	 GOODWILL AND INTANGIBLE ASSETS WITH AN INDEFINITE USEFUL LIFE
+in €m
+Goodwill from 
+consolidation
+Intangible assets with 
+an indefinite useful life
+Total
+Acquisition costs as of 1 Jan 2023
+1,039
+702
+1,741
+Accumulated impairment losses
+–683
+–3
+–686
+Carrying amount 1 Jan 2023
+356
+699
+1,055
+Currency translation differences
+–
+27
+27
+Additions due to changes in consolidation
+–
+–
+–
+Additions
+–
+–
+–
+Reclassifications
+–
+–
+–
+Disposals due to changes in consolidation
+–
+–
+–
+Disposals
+–
+–
+–
+Reclassifications to assets held for sale
+–18
+–2
+–20
+Impairment
+–40
+–
+–40
+Carrying amount 31 Dec 2023
+298
+724
+1,022
+Acquisitions costs as of 1 Jan 2024
+378
+726
+1,104
+Accumulated impairment losses
+–80
+–2
+–82
+Carrying amount 1 Jan 2024
+298
+724
+1,022
+Currency translation differences
+–
+–6
+–6
+Additions due to changes in consolidation
+–
+–
+–
+Additions
+–
+–
+–
+Reclassifications
+–
+–
+–
+Disposals due to changes in consolidation
+–
+–
+–
+Disposals
+–
+–
+–
+Reclassifications to assets held for sale
+–
+–
+–
+Impairment
+–
+–
+–
+Carrying amount 31 Dec 2024
+298
+718
+1,016
+Acquisition costs as of 31 Dec 2024
+378
+720
+1,098
+Accumulated impairment losses
+–80
+–2
+–82
+All goodwill and intangible assets with an indefinite useful life were subjected to a regular 
+impairment test in the 2024 financial year as required by IAS 36. Furthermore, there is an obli-
+gation to perform an impairment test where there is an indication of impairment. During 2024, 
+due to negative variances from planned figures in the Lufthansa Airlines business segment and 
+its low market capitalisation, ad hoc impairment tests were carried out for this unit. These 
+tests did not indicate any impairment.
+The tests were performed at the level of the smallest cash-generating unit (CGU) on the basis 
+of fair value less costs to sell. 
+All impairment testing is based on approved four-year corporate planning. The assumptions on 
+revenue growth applied are based on this planning as well as external industry-specific sources 
+(for example IATA). On the basis of financial planning by the individual business units, discounts 
+were made at Group level to reflect uncertainties in the planning. In the course of Group planning, 
+the discounts were set at approximately 9% (previous year: 10%) of Adjusted EBIT on a long-
+term basis and were allocated to the units on a pro rata basis during the impairment tests.
+Demand for air travel has increased significantly since the pandemic, although this catch-up 
+effect has been much slower in Germany than the rest of Europe and globally, where passenger 
+air traffic had already exceeded pre-crisis levels by 2024. Current plans anticipate that the 
+seat-kilometre capacity available to Lufthansa Passenger Airlines companies will not return to 
+pre-crisis levels until 2026. The assumption is that markets will continue to grow until the end of 
+the detailed planning period; some customer segments, particularly the business travel market, 
+will initially remain below their historic capacities, whereas others, such as leisure travel, will perform 
+better. Average yields are forecast to rise only slightly. Further pricing developments, both in 
+sales and purchasing markets, and the ability to pass on rising costs (due to geopolitical effects, 
+macroeconomic challenges or regulatory measures, for example) are considered key success 
+factors. A comprehensive package of measures has been initiated specifically for Lufthansa Airlines. 
+This is expected to contribute more than EUR 2.5bn to earnings. In addition to the delayed 
+introduction of more efficient aircraft, operational stabilisation and the resolution of spare parts 
+issues, the package includes improved customer satisfaction, higher productivity and effi-
+ciency gains through process streamlining and automation. Full implementation is expected by 
+the end of the planning period. Generally, the margins applied are based on past experience 
+or developed on the basis of expected unit revenues and cost-cutting measures. Fuel cost plan-
+ning assumes a price of USD 100/bbl, based on average prices in 2024. Expenditure on CO2 
+emissions was calculated using an assumed certificate market price of EUR 72/t, taking into 
+account existing ETS holdings and the free allocations still available until 2026. Current market 

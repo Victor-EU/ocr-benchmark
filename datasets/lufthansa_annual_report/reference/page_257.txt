@@ -1,0 +1,64 @@
+257
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+Provisions for restructuring and severance payments are recognised when at least a con­
+structive obligation applies for corresponding measures. The prerequisites for this are an adopted 
+formal restructuring plan that includes the affected business unit or the affected part of a 
+­business unit, the location and number of employees affected, the detailed estimate of associ-
+ated costs and the time schedule. In addition, the key points of the plan must have been 
+­communicated to the employees concerned. The restructuring provisions only include expenses 
+directly attributable to the restructuring measures that are necessary for the restructuring 
+and are not related to the future operating business. This includes, for example, expenses for sev-
+erance payments to employees.
+Provisions for onerous contracts are recognised on the basis of directly attributable costs and 
+income expected, as well as any opportunities to terminate the relevant contracts early.
+Provisions for obligations that are not expected to lead to an outflow of resources in the follow­
+ing year are recognised in the amount of the present value of the expected outflow, taking fore-
+seeable price rises into account.
+The assigned value of provisions is reviewed on each reporting date. Provisions in foreign 
+­currencies are translated at the closing rate.
+If no provision could be recognised because one of the stated criteria was not fulfilled, the 
+corresponding obligations are shown as contingent liabilities and discussed in the relevant section.
+Liabilities
+Trade payables and other financial liabilities are initially recognised at fair value, which is 
+approximately equivalent to the carrying amount. 
+Measurement in subsequent periods is at amortised cost using the effective interest method.
+Liabilities denominated in foreign currencies are measured at the closing rate.
+Obligations from cash-settled share-based payment transactions are measured at fair value 
+in accordance with IFRS 2. Fair value is measured on initial recognition, at every reporting date 
+and on the settlement date. Fair value is derived using a Monte Carlo simulation. The liability 
+is recognised on the basis of the resulting fair value, taking the remaining term of the programme 
+into account. Changes are recognised as staff costs in profit or loss.
+The costs of equity-settled transactions are measured at fair value, applying a suitable 
+­valuation model at the time of the award. These costs, together with a corresponding increase 
+in equity (other neutral reserves) are recognised in expenses for employee benefits over the 
+period in which the service conditions and the performance conditions, if any, are satisfied (vesting 
+period). The diluting effect of the outstanding share options is taken into account when calcu­
+lating (diluted) earnings per share. Details of the assumptions used for the model and the struc-
+ture of the share programmes can be found in ↗ Note 39.
+Contract liabilities
+A contract liability is an obligation on the part of the Group towards a customer to provide 
+goods or services for which the customer has already performed an obligation (such as making 
+an advance payment). Contractual liabilities are recognised as revenue when the Group fulfils 
+its contractual obligations. The Group’s contract liabilities consist of liabilities from unused flight 
+documents, unredeemed miles from customer loyalty programmes, construction contracts 
+and other contract liabilities. 
+Until they are used, sold flight documents are recognised as an obligation from unused flight 
+documents. Coupons that are unlikely to be used any more are recognised as traffic revenue in 
+the income statement at their estimated value. The estimate is based on past statistical data. 
+The Lufthansa Group uses various bonus miles programmes with the aim of ensuring long-term 
+customer loyalty. Participants in the Miles & More programme can collect and redeem bonus 
+miles for flights with airlines in the Lufthansa Group, and with numerous partners (including 
+other airlines, hotels, global car hire companies, financial and insurance providers, telecommuni­
+cations companies, retailers, automobile clubs, etc.). Miles expire three years after they are 
+collected in accordance with the terms of membership, unless they are protected by frequent 
+flyer status or credit card use.
+Observable past redemption patterns are used to measure the premium claims that are 
+­collected on flights with airlines in the Lufthansa Group. Miles that are expected to be used 
+for flights with airlines of the Lufthansa Group are measured according to the average price 

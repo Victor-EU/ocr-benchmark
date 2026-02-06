@@ -1,0 +1,72 @@
+245
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+2.	
+New IFRS accounting standards and summary of significant accounting ­policies
+IFRS accounting standards and interpretations (IFRIC) to be applied for the first time 
+in the financial year and amendments to standards and interpretations
+T090	 IFRS PRONOUNCEMENT (APPLICABLE FROM 2024 FINANCIAL YEAR)
+Amendments to IFRS 16, Lease Liability in a Sale and Leaseback
+Amendments to IAS 1, Classification of Liabilities as Current or Non-current
+Amendments to IAS 7 and IFRS 7, Supplier Finance Arrangements
+Amendments to IFRS 16, Lease Liability in a Sale and Leaseback
+The IASB published amendments to IFRS 16 in September 2022. The amendments mean that 
+the seller/lessee recognises a lease liability from the leaseback obligation under IFRS 16 on the 
+sale date, even if all the lease payments are variable and do not depend on an index or rate. 
+No gain or loss is recognised on subsequent measurement of the right-of-use asset retained by 
+the seller/lessee. Subsequent measurement of the right-of-use asset from the leaseback 
+­obligation is carried out according to the general rules of IFRS 16.29–35. The amendments are 
+applicable retrospectively for financial years beginning on or after 1 January 2024. 
+Amendments to IAS 1, Classification of Liabilities as Current or Non-current
+In October 2022, the IASB published amendments to IAS 1, Presentation of Financial State-
+ments, to clarify the guidance for classifying liabilities as current or non-current. The amendments 
+clarify that liabilities are to be classified as non-current if, on the reporting date, the reporting 
+entity has the right to defer settlement of the liability for at least twelve months. The assessment 
+of this right depends on the circumstances at the end of the reporting period. Covenants to 
+be met in future are not considered. The amendments are applicable retrospectively for financial 
+years beginning on or after 1 January 2024. 
+Amendments to IAS 7 and IFRS 7: Supplier Finance Arrangements
+In May 2023, the IASB published amendments to IAS 7 and IFRS 7 to clarify the features of 
+supplier finance arrangements and require additional disclosures on such arrangements. The dis-
+closure requirements in the amendments are intended to help the users of financial state-
+ments understand the effects of supplier finance arrangements on the entity’s liabilities, cash 
+flows and liquidity risk.
+The first-time application from 1 January 2024 of the mandatory accounting standards, clarifi­
+cations and interpretations either had no effect or no material effect on the presentation of net 
+assets, financial and earnings position, or on earnings per share. 
+Published, but not yet mandatorily applicable IFRS accounting standards and 
+­interpretations (IFRIC) and amendments to standards and interpretations 
+The following standards and amendments have already been endorsed by the European Union 
+but are only mandatory in respect of financial statements after 31 December 2024:
+T091	 IFRS PRONOUNCEMENT (ADOPTED BY THE EU)
+Mandatory application for 
+financial years 
+beginning on or after
+Amendments to IAS 21, Lack of Exchangeability
+1 Jan 2025
+Amendment to IAS 21, Lack of Exchangeability
+The Lufthansa Group does not expect this amendment to have any material effect on its con-
+solidated financial statements.
+The IASB has issued the following additional amendments to IFRS accounting standards 
+which are not yet mandatorily applicable for the 2024 financial year and which have not yet 
+been endorsed by the EU:
+T092	 IFRS PRONOUNCEMENT (NOT YET ENDORSED BY THE EU)
+Mandatory application for 
+financial years 
+beginning on or after
+Amendments to IFRS 9 and IFRS 7, Classification and Measurement of Financial Instruments
+1 Jan 2026
+Annual Improvements to IFRS, Volume 11
+1 Jan 2026
+Amendments to IFRS 9 and IFRS 7, Contracts Referencing Nature-dependent Electricity
+1 Jan 2026
+IFRS 18, Presentation and Disclosure in Financial Statements
+1 Jan 2027
+IFRS 19, Subsidiaries without Public Accountability: Disclosures
+1 Jan 2027

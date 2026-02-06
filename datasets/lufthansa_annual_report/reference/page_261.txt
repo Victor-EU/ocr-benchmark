@@ -1,0 +1,107 @@
+261
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+Foreign exchange gains (excluding financial liabilities) mainly include gains from differences 
+between the average rate for the month as of the transaction date and the payment date, along 
+with foreign exchange gains from measurement at the closing rate. Income from exchange rate 
+hedging is also recognised here. Correspondingly, foreign exchange losses from these transac-
+tions are reported under other operating expenses. ↗ Note 10. The foreign currency effects of 
+financial liabilities are recognised in other financial items, in the context of the net results from 
+exchange rate hedging relationships for financial liabilities.
+Income from the reversal of provisions and accruals relates to a number of provisions and 
+accruals recognised in previous years that have not been fully used. In the reporting year and in 
+the previous year, the main reversals related to accruals for products and services, and to 
+­provisions for onerous contracts, bonus payments, legal disputes and warranties. Expenses from 
+insufficient provisions recognised in prior years are presented together with the primary 
+expense type to which they relate.
+Income from compensation for damages stems mainly from compensation from suppliers for 
+exceeding contractually agreed maintenance costs and insurance payments for damage to aircraft.
+Income from the disposal of non-current assets includes EUR 102m in book gains on aircraft 
+sold (previous year: EUR 108m). This income was primarily generated in connection with the sale 
+and lease-back of 15 aircraft from the Airbus A320 family. ↗ Note 22. This item also includes 
+the gain on the disposal of the AirPlus group in the amount of EUR 92m.
+Income from the reversal of impairments on receivables mainly related to the MRO and Pas-
+senger Airlines business segments. In contrast to earlier expectations, receivables from customers 
+for which defaults were considered to be highly probable as of the last reporting date did turn 
+out to be recoverable.
+The Lufthansa Group recognised rental and lease income of EUR 36m in 2024 (previous year: 
+EUR 36m). Table T099 shows the contractual lease payments for future periods.
+T099	 CONTRACTUAL LEASE PAYMENTS (LESSOR)
+in €m
+31 Dec 2024
+31 Dec 2023
+to 1 year
+21
+17
+more than 1 year to 2 years
+13
+12
+more than 2 years to 3 years
+13
+10
+more than 3 years to 4 years
+8
+8
+more than 4 years to 5 years
+5
+6
+more than 5 years
+41
+46
+Miscellaneous other operating income includes items not attributable to any of the aforemen-
+tioned categories.
+7.	
+Cost of materials and services
+T100	 COST OF MATERIALS AND SERVICES
+in €m
+2024
+2023
+Aircraft fuel and lubricants
+7,785
+7,931
+Other raw materials, consumables and supplies
+3,189
+2,662
+Purchased goods
+77
+67
+Total cost of raw materials, consumables and supplies  
+and of purchased goods
+11,051
+10,660
+Fees and charges
+5,020
+4,487
+External MRO services
+2,600
+2,104
+In-flight services
+1,144
+980
+Charter expenses
+1,073
+878
+External IT services
+427
+415
+Flight irregularities
+364
+271
+Other purchased services
+720
+583
+Total cost of purchased services
+11,348
+9,718
+ 
+22,399
+20,378
+The increase in the cost of materials and services is largely due to the growth in business 
+­volume as well as price increases linked to inflation. This was offset by lower prices for fuel 
+expenses.

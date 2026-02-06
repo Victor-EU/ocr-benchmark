@@ -1,0 +1,3 @@
+rank,extractor_id,extractor_name,final_score,text_metrics,table_metrics,llm_score,is_reference
+1,E06,Landing AI,100.00,100.00,100.00,100.00,True
+2,E01,PyMuPDF,70.45,40.33,67.74,85.96,False

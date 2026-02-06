@@ -1,0 +1,107 @@
+175
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-5 Energy consumption 
+and mix
+40
+Energy intensity
+Passenger Airlines (Sector H 51.10), Logistics (Sector H 51.20) and 
+MRO (Sector C 33.16) are considered high climate impact sectors. 
+Therefore, the energy intensity for these segments was determined, 
+in line with CSRD requirements. The formula is as follows: 
+ 
+Energy intensity = energy consumption from high climate impact 
+sectors/segment revenue in high climate impact sectors 
+ 
+Energy consumption from the high climate impact sectors was con-
+sidered for the numerator (for the precise calculation methodology, 
+please see the information for E1-5 37–38). The denominator includes 
+the segment revenue (IFRS 8) from the financial statements for 
+Passenger Airlines, Logistics and MRO, as the high climate impact 
+sectors are precisely those segments in the financial report. 
+ 
+The Additional Businesses and Group Functions segment does not 
+contain any activities classified as having a high climate impact and 
+is therefore not included in the intensity metric.
+Calculated KPI. Uncertainties from data 
+sources described in this energy con-
+sumption table and in the financial report
+High
+Energy data 
+­validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+48a
+Scope 1 emissions
+Scope 1 incorporates GHG emissions from flight and ground opera-
+tions, especially those produced from burning kerosene in flight 
+operations and engine test rigs, from heating oil and gas consump-
+tion in buildings and from diesel and petrol consumption in the vehi-
+cle fleet. All companies identified as relevant for the CSRD report 
+were included in the calculation. In addition, in keeping with Para-
+graph 46 under ESRS E1, a review was performed to determine the 
+existence of operational control for companies not included, for 
+example in the case of joint ventures and joint operations. The review 
+found no such operational control. 
+Key input factors are energy consumption (except for purchased 
+electricity, district heating and district cooling, which fall under 
+Scope 2) and the relevant carbon emissions factors of the energy 
+sources. Important assumptions made in respect of energy consump-
+tion are presented in this table under the Paragraph 37 and Para-
+graph 38 data points. The emissions factors for kerosene as well as 
+liquid and gaseous fuel and combustibles are taken from the 
+ISO 14083 standard. The ISO 14083 standard was selected based on 
+the fact that it is a general, internationally recognised standard for 
+calculating GHG emissions in the transport sector. As ISO 14083 
+does not include the energy sources heating oil and natural gas, the 
+BAFA carbon emissions factors have been used for these (informa-
+tion sheet on carbon emissions factors produced by the Federal 
+Office for Economic Affairs and Export Control).
+In principle, a potential measurement 
+uncertainty arises from the collection of 
+the energy data. It should be noted that 
+energy consumption for the vehicle fleet 
+and property in particular is based on 
+estimation methods and extrapolations, 
+which give rise to measurement uncer-
+tainty. However, the vehicle fleets and 
+property only account for a minimal share 
+of the Scope 1 emissions, with the result 
+that this uncertainty does not have a 
+major impact on the quality of the data. 
+Therefore, the measurement uncertainty 
+is considered low
+High
+Carbon data 
+­validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+(continued)

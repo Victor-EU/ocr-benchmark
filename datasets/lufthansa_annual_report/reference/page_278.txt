@@ -1,0 +1,91 @@
+278
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+24.	 Other equity investments and non-current securities
+T130	 OTHER EQUITY INVESTMENTS AND NON-CURRENT SECURITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Investments in related parties
+241
+209
+Equity investments
+25
+24
+Other equity investments
+266
+233
+Non-current securities
+21
+20
+Shares in related parties include shares in affiliated companies, joint ventures and associates 
+that are not consolidated for reasons of materiality. These shares are carried at amortised cost. 
+Disclosures on the equity investments and non-current securities can be found in ↗ Note 45.
+25.	 Non-current loans and receivables
+T131	 NON-CURRENT LOANS, RECEIVABLES AND OTHER ASSETS
+in €m
+31 Dec 2024
+31 Dec 2023
+Loans to and receivables from related parties
+82
+55
+Other loans and receivables
+270
+268
+Pension assets
+126
+219
+Emissions certificates
+374
+426
+852
+968
+Non-current loans and receivables are carried at amortised cost.
+EUR 157m (previous year: EUR 142m) of the other loans and receivables are owed by the 
+AURELIUS group. These relate to the disposal of the LSG group and represent deferred purchase 
+price receivables. The resulting interest income is recognised in net interest. The term of the 
+loans expires in October 2025 and can be extended by Aurelius until October 2028, as 
+assumed in the statement of financial position as at 31 December 2024. The interest rate is 
+10% p.a. and 12% p.a. from November 2025.
+No CO₂ emissions certificates (previous year: EUR 201m) were sold and simultaneously 
+repurchased on the market on a forward basis in what are known as repo agreements as of the 
+reporting date. For the impairment test for emissions certificates, please refer to the disclo-
+sures on the cash-generating units (CGU) in ↗ Note 17.
+As in the previous year, no non-current receivables were used as collateral for liabilities.
+26.	 Inventories
+T132	 INVENTORIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Spare parts for aircraft
+1,390
+1,176 1)
+Other raw materials, consumables and supplies
+56
+85
+Finished goods and work in progress
+159
+121
+Advance payments
+1
+3
+1,606
+1,3851
+1)	 Last year’s figure adjusted.
+Due to the accounting policy change for Non-Pool-material inventories increased by EUR 482m 
+compared with 31 December 2024. This amount was reclassified from repairable spare parts for 
+aircraft to inventories. The prior-year value was adjusted by EUR 424m ↗ Note 20.
+The gross value of value-adjusted inventories as of 31 December 2024 was EUR 1,936m 
+(previous year: EUR 1,254m). Inventories with a carrying amount of EUR 1,268m (previous year: 
+EUR 725m) are held at their net realisable value. Write-downs to net realisable value of 
+EUR 716m were made at the beginning of the financial year (previous year: EUR 449m). In the 
+reporting year, new impairments of EUR 15m were recorded (previous year: EUR 95m), mostly 
+related to the MRO segment. Impairment of EUR 64m from previous years were reversed (pre-
+vious year: EUR 15m).
+No inventories have been pledged as collateral for loans.

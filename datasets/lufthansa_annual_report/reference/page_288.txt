@@ -1,0 +1,88 @@
+288
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The past service cost incurred in the reporting year is mainly due to retrospective benefit 
+increases in connection with termination agreements in Germany.
+Actuarial gains/losses from changes in financial assumptions primarily include losses in 
+Switzerland due to the reduction in the discount rate compared with the previous year. Market-​
+driven adjustments to capital-market-linked pension plans, as well as deviations from assump-
+tions regarding remuneration and workforce developments relating to the cockpit staff, led to 
+losses based on past experience on the obligation side. 
+The plan assets generated a gain of EUR 1,205m in the 2024 financial year (previous year: 
+gain in value of EUR 1,108m). This amount is made up of the interest income recognised in 
+the income statement and the revaluation component for plan assets. 
+Information on tax assets related to pension obligations can be found in table ↗ T110 Deferred 
+tax assets and liabilities.
+The main actuarial assumptions used to calculate pension obligations and the corresponding 
+plan assets are shown below:
+T142	 MAIN ACTUARIAL ASSUMPTIONS FOR GERMAN COMPANIES
+in %
+31 Dec 2024
+31 Dec 2023
+Interest rate
+ 
+ 
+Retirement benefits
+3.6
+3.6
+Transitional benefits
+3.6
+3.6
+Salary increase
+Retirement benefits
+2.5
+2.5
+Transitional benefits
+2.5
+2.5
+Pension increase
+Retirement benefits
+1.0
+1.0
+Transitional benefits
+1.0
+1.0
+The Heubeck 2018 G actuarial tables were used in the biometric calculations for the German 
+companies in the Group.
+T143	 MAIN ACTUARIAL ASSUMPTIONS FOR FOREIGN COMPANIES
+in %
+31 Dec 2024
+31 Dec 2023
+Interest rate
+Austria
+3.6
+3.6
+Switzerland
+1.0
+1.4
+USA
+5.5
+5.0
+Salary increase
+Austria 1)
+2.0
+1.8
+Switzerland
+1.8
+1.9
+USA
+–
+–
+Pension increase
+Austria
+1.8
+–
+Switzerland
+–
+–
+USA
+–
+–
+1)	 Comprises only severance payments in 2024.
+The BVG 2020 actuarial tables are used as a basis for the biometric calculations for Switzerland. 

@@ -1,0 +1,12 @@
+{
+  "job_id": "9375d48a-0a89-463d-9a89-a01b5d80708f",
+  "job_metadata": {
+    "credits_used": 0,
+    "job_credits_usage": 0,
+    "job_pages": 0,
+    "job_auto_mode_triggered_pages": 0,
+    "job_is_cache_hit": true
+  },
+  "total_pages": 403,
+  "file_path": "/Users/victor/OCR benchmark/datasets/lufthansa_annual_report/full.pdf"
+}

@@ -1,0 +1,12 @@
+{
+  "extractor": "ABBYY FineReader",
+  "source_file": "/Users/victor/Downloads/LH_ALL_XML.xml",
+  "processing_timestamp": "2026-02-05T16:25:19.236333",
+  "total_pages": 403,
+  "pages_with_content": 403,
+  "total_characters": 1584969,
+  "total_words": 240763,
+  "average_confidence": 0.9947,
+  "processing_time_seconds": 2.22,
+  "estimated_cost_usd": 0.7254
+}

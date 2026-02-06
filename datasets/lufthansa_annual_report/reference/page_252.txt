@@ -1,0 +1,58 @@
+252
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+Right-of-use assets are measured at cost less accumulated depreciation and adjusted for any 
+change in the remeasurement of the lease liability. The cost of right-of-use assets includes the 
+amount of lease liabilities recognised, initial direct costs incurred and lease payments made 
+at or before the commencement date less any lease incentives received. 
+The Lufthansa Group has opted not to apply IFRS 16 to intangible assets. Payments under 
+leases with a term of no more than twelve months and leases for assets of low value are rec-
+ognised as expenses on a straight-line basis over the term of the lease.
+Right-of-use assets are depreciated on a straight-line basis over the shorter of the lease terms 
+or the estimated useful life of the right-of-use asset in question. The lease term consists of the 
+basic fixed term plus the term of any renewal options (to the extent that it is sufficiently pro­
+bable that the lessee will exercise this option) or the term of a cancellation option where it is suf-
+ficiently probable that the lessee will not exercise the option.
+If ownership of the leased asset passes to the Lufthansa Group at the end of the lease term 
+or is included in the costs of exercising a purchase option, the right-of-use asset is depreciated 
+on a straight-line basis over the expected useful life of the leased asset.
+Impairment testing for right-of-use assets is carried out as described above for intangible assets 
+and property, plant and equipment subject to depreciation.
+At the commencement date of the lease, the Lufthansa Group recognises lease liabilities 
+measured at the present value of the lease payments to be made over the term of the lease. 
+The lease payments include fixed payments less any lease incentives owed, variable lease 
+­payments that depend on an index or a rate and any amounts expected to be paid in the context 
+of residual value guarantees. Lease payments also include the exercise price of a purchase 
+option or penalties for early termination if the exercise of the purchase or termination option 
+by the lessee is reasonably certain.
+The Lufthansa Group has leases that include renewal and termination options, particularly for 
+properties. Judgement is applied when assessing the reasonable probability that the option to 
+renew or terminate the lease will be exercised. When determining lease terms, all the facts 
+and circumstances that offer an economic incentive to exercise renewal options or not to exer-
+cise termination options are taken into account. After the commencement date of the lease, 
+the Lufthansa Group remeasures the lease liability if a significant event occurs or circumstances 
+change.
+Variable lease payments that do not depend on an index or a reference rate are recognised as 
+expenses in the period in which the event or condition triggering the payment occurs. 
+Lease payments are generally discounted at the incremental borrowing rate. Reference inter-
+est rates based on congruent, risk-free rates in major countries and currencies were used to 
+calculate the incremental borrowing rate. A credit risk premium was added to the respective 
+reference rates.
+When the Lufthansa Group acts as a lessor, it classifies leases as operating leases or finance 
+leases. A lease is classified as a finance lease if it transfers essentially all the risks and rewards 
+associated with ownership of the leased asset. If this is not the case, the lease is classified as 
+an operating lease.
+As the lessor in an operating lease, the Lufthansa Group presents the leased item as an asset 
+at amortised cost in property, plant and equipment. Lease payments received in the period are 
+shown as other operating income. The Lufthansa Group leases some of its properties and 
+engines to other entities. There are currently no finance leases at the Lufthansa Group.
+Accounting for sale-and-lease-back transactions depends on whether a sale has taken place 
+or not. To assess whether this is the case, the criteria of IFRS 15 are used to determine if a per-
+formance obligation has been satisfied. If a sale has taken place, the lessee derecognises the 
+leased item and replaces it with a right-of-use asset. A disposal gain or loss may only be recognised 

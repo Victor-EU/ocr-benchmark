@@ -1,0 +1,184 @@
+240
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Consolidated income statement | Consolidated statement of comprehensive Income
+CONSOLIDATED INCOME  
+STATEMENT
+for the 2024 financial year
+T084	 CONSOLIDATED INCOME STATEMENT
+in €m
+Notes
+2024
+2023
+Traffic revenue
+3
+31,439
+29,926
+Other revenue
+4
+6,142
+5,516
+Total revenue
+37,581
+35,442
+Changes in inventories and other own work capitalised
+5
+954
+727
+Other operating income 1)
+6
+2,232
+2,413
+Cost of materials and services
+7
+–22,399
+–20,378
+Staff costs
+8
+–9,036
+–8,344
+Depreciation, amortisation and impairments 2)
+9
+–2,378
+–2,242
+Other operating expenses 3)
+10
+–5,412
+–5,162
+Profit/loss from operating activities
+1,542
+2,456
+Result of equity investments accounted for using the equity method
+11
+86
+121
+Result of other equity investments
+11
+103
+92
+Interest income
+12
+441
+245
+Interest expenses
+12
+–590
+–593
+Other financial items
+13
+–6
+–4
+Financial result
+34
+–139
+Profit/loss before income taxes from continuing operations
+1,576
+2,317
+Income taxes
+14
+–176
+–380
+Profit/loss from continuing operations
+1,400
+1,937
+Profit/loss from discontinued operations
+15
+–7
+–248
+Profit/loss after income taxes
+1,393
+1,689
+Profit/loss attributable to non-controlling interests
+13
+16
+Net profit/loss attributable to shareholders of Deutsche Lufthansa AG
+1,380
+1,673
+“Basic”/“diluted” earnings per share in €
+16
+1.15
+1.40
+1)	 This includes EUR 40m (previous year: EUR 81m) from write-backs on non-current receivables and the reversal of impairments 
+on current receivables.
+2)	 This includes EUR 27m (previous year: EUR 9m) for the recognition of write-downs on non-current receivables.
+3)	 This includes EUR 61m (previous year: EUR 61m) for the recognition of loss allowances on current receivables.
+CONSOLIDATED STATEMENT OF 
+COMPREHENSIVE INCOME
+for the 2024 financial year
+T085	 CONSOLIDATED STATEMENT OF COMPREHENSIVE INCOME
+in €m
+Notes
+2024
+2023
+Profit/loss after income taxes
+1,393
+1,689
+Other comprehensive income
+Other comprehensive income with subsequent reclassification to the 
+income statement
+Differences from currency translation
+35
+35
+270
+Subsequent measurement of financial assets and liabilities at fair value 
+­without effect on profit and loss
+35, 46
+19
+18
+Subsequent measurement of hedges – cash flow hedge reserve
+35
+1,048
+–234
+Subsequent measurement of hedges – costs of hedging
+35
+–79
+–131
+Other comprehensive income from equity investments accounted for using 
+the equity method
+24
+13
+–7
+Other expenses and income recognised directly in equity
+3
+–
+Income taxes on items in other comprehensive income
+35
+–243
+79
+796
+–5
+Other comprehensive income without subsequent reclassification to the 
+income statement
+Revaluation of defined-benefit pension plans
+36
+177
+–665
+Subsequent measurement of financial assets at fair value
+1
+5
+Other expenses and income recognised directly in equity
+35
+–4
+8
+Income taxes on items in other comprehensive income
+35
+73
+310
+247
+–342
+Other comprehensive income after income taxes
+1,043
+–347
+Total comprehensive income
+2,436
+1,342
+of which attributable to non-controlling interests
+15
+13
+of which attributable to shareholders of Deutsche Lufthansa AG
+2,421
+1,329

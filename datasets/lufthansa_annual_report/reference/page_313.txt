@@ -1,0 +1,162 @@
+313
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+Level 3 investments held at fair value through profit or loss included a total of 37 individual 
+investments as of the reporting date (previous year: 36), the acquisition costs of which are the 
+best estimate of fair value for reasons of materiality.
+Netting of financial assets and liabilities
+The following financial assets and liabilities are subject to global netting agreements and other 
+agreements.
+T174	 NETTING OF FINANCIAL ASSETS
+31 Dec 2024
+31 Dec 2023
+in €m
+Gross 
+amount
+Netted 
+amounts
+Reported 
+net amount
+Amounts 
+not netted
+Cash 
+collateral
+Net 
+amount
+Gross 
+amount
+Netted 
+amounts
+Reported 
+net amount
+Amounts 
+not netted
+Cash 
+collateral
+Net 
+amount
+Trade receivables and other current receivables
+4,092
+193
+3,899
+–
+111
+3,788
+3,818
+124
+3,694
+–
+164
+3,530
+Derivative financial instruments – assets
+1,625
+–
+1,625
+132
+63
+1,430
+1,096
+–
+1,096
+183
+32
+881
+Cash and cash equivalents
+1,790
+–
+1,790
+–
+–
+1,790
+1,590
+–
+1,590
+–
+–
+1,590
+Total assets
+7,507
+193
+7,314
+132
+174
+7,008
+6,504
+124
+6,380
+183
+196
+6,001
+T175	 NETTING OF FINANCIAL LIABILITIES
+31 Dec 2024
+31 Dec 2023
+in €m
+Gross 
+amount
+Netted 
+amounts
+Reported 
+net amount
+Amounts 
+not netted
+Cash 
+collateral
+Net 
+amount
+Gross 
+amount
+Netted 
+amounts
+Reported 
+net amount
+Amounts 
+not netted
+Cash 
+collateral
+Net 
+amount
+Trade payables
+4,665
+193
+4,472
+–
+63
+4,409
+4,249
+124
+4,125
+–
+32
+4,093
+Derivative financial instruments – liabilities
+604
+–
+604
+132
+111
+361
+758
+–
+758
+183
+164
+411
+Total liabilities
+5,269
+193
+5,076
+132
+174
+4,770
+5,007
+124
+4,883
+183
+196
+4,504

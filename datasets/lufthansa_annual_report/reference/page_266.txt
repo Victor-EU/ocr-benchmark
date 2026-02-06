@@ -1,0 +1,125 @@
+266
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+Including both continuing and discontinued operations, the effective tax rate in 2024 was 11% 
+(previous year: 18%). The lower effective tax rate has mainly resulted from tax-free income from 
+investments and foreign income, results of tax audits and the sale of shares and, on the other 
+hand, the non-capitalisation of deferred tax assets on loss carry-forwards.
+Deferred tax liabilities were not recognised on temporary differences in connection with 
+shares in subsidiaries in the amount of EUR 328m (previous year: EUR 153m). This is because 
+these temporary differences are not expected to reverse in the foreseeable future.
+Deferred tax assets and liabilities in 2024 and 2023 were allocable to the following items:
+T110	 DEFERRED TAX ASSETS AND LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Assets
+Liabilities
+Assets
+Liabilities
+Tax loss carry-forwards and tax credits
+2,126
+–
+2,343
+–
+Pension provisions
+1,404
+–
+1,335
+–
+Intangible assets, property, plant and 
+equipment
+–
+1,320
+–
+1,194
+Non-current financial assets
+16
+–
+–
+2
+Fair value measurement of financial 
+instruments
+–
+238
+–
+62
+Provisions for onerous contracts
+29
+–
+49
+–
+Receivables/liabilities/other provisions
+–
+103
+–
+87
+Inventories and spare parts for aircraft
+213
+–
+172
+–
+Assets held for sale
+–
+4
+–
+–
+Other
+–
+–
+–
+–
+Offsetting
+–1,106
+–1,106
+–840
+–840
+2,682
+559
+3,059
+505
+ 
+For companies reporting a tax loss in the reporting year or the prior year, a net surplus of deferrred 
+tax assets over deferred tax liabilities of EUR 2,349m (previous year: EUR 3,011m) was recognised 
+as of 31 December 2024. This surplus is made up of EUR 699m (previous year: EUR 1,068m) 
+in deferred tax assets on deductible temporary differences and of EUR 1,650m (previous year: 
+EUR 1,943m) in deferred tax assets on tax loss carryforwards. Where there is a history of losses, 
+an assessment of whether there would be sufficient taxable income in future was made on the 
+basis of forecasts for taxable income. Deferred tax assets were only recognised to the extent 
+that sufficient future taxable income was deemed probable.
+EUR 2,348m (previous year: EUR 2,956m) of the deferred tax assets related to the tax group 
+of Deutsche Lufthansa AG. The basis for this approach was long-term tax planning based on 
+current corporate planning which also reflects external forecasts, e.g. from the industry 
+­association IATA. The planning assumes that the losses incurred in recent years were due to an 
+accumulation of external factors (pandemic, supply and system partner bottlenecks, wars in 
+Ukraine and the Middle East) whose simultaneous incidence is exceptional and will not be repeated 
+over the next few years. This does not call into question the basic long-term profitability of 
+the industry and in particular the Deutsche Lufthansa AG tax group. Deutsche Lufthansa AG has 
+shown in the past that positive tax results could be achieved over long-term periods. A return 
+to positive tax results is therefore expected from 2026 and in subsequent years. The potential 
+use of this net surplus was assessed on the basis of these external and internal indicators and 
+using various risk scenarios for future tax results. For the significant deferred tax assets on loss 
+carry-forwards the analysis reflects the fact that tax loss carry-fowards do not expire under 
+current tax law, but their use for tax purposes may still be ruled out for other reasons and that 
+uncertainty in this respect increases with the length of the planning period. Deferred tax 
+assets on loss carry-forwards are therefore only recognised to the extent that they are actually 
+expected to be used within ten years of the reporting date.
+A further EUR 217m (previous year: EUR 82m) related to Austrian Airlines companies. For the 
+analysis of the Austrian tax group as well, an individual analysis of the risk situation was imple-
+mented, thereby taking into consideration historical tax results and further corporate plans. 
+Since Austrian Airlines has reported stable positive tax results over the past few years and the 
+reversal of all deferred tax assets would take an extraordinarily long time, the Lufthansa Group 
+continues to assume only partial recoverability in this case also. Here too, a usage period of 
+ten years was assumed for the capitalisation of deferred tax assets after offsetting against 
+existing tax liabilities.
+In addition to recognised deferred tax assets, Group companies have tax loss carry-forwards 
+and temporary differences totalling EUR 5,014m (previous year: EUR 3,746m) for which it has 
+not been possible to recognise any deferred tax assets. Among other things, these amounts 
+include a notional interest deduction on equity for Maltese entities whose use is not considered 
+to be sufficiently certain.

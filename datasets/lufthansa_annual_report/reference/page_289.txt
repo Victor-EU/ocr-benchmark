@@ -1,0 +1,90 @@
+289
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The following table shows how the present value of the defined benefit obligations would have 
+been affected by changes in the relevant actuarial assumptions for the main pension plans 
+described above.
+T144	 CHANGE IN ACTUARIAL ASSUMPTIONS
+Effect on the 
+defined-benefit 
+contribution 
+obligation 
+as of 
+31 Dec 2024 
+in €m
+Change 
+ 
+ 
+ 
+ 
+ 
+in %
+Effect on the 
+defined-benefit 
+contribution 
+obligation 
+as of 
+31 Dec 2023 
+in €m
+Change 
+ 
+ 
+ 
+ 
+ 
+in %
+Present value of the obligation 1)
+20,862
+–
+19,737
+–
+Interest rate
+ 
+Increase by 0.5 percentage points
+19,650
+–5.8
+18,451
+–6.5
+Decrease by 0.5 percentage points
+21,933
++5.1
+20,759
++5.2
+Salary trend
+Increase by 0.5 percentage points
+20,910
++0.2
+19,767
++0.2
+Decrease by 0.5 percentage points
+20,817
+–0.2
+19,684
+–0.2
+Pension trend
+Increase by 0.5 percentage points
+21,086
++1.1
+19,929
++1.0
+Decrease by 0.5 percentage points
+20,851
+–0.1
+19,714
+–0.1
+1)	 Present value of the obligation using the assumptions shown in the “Actuarial assumptions” tables.
+A reduction of 10% in the mortality rates used to calculate the pension obligations increases 
+the life expectancy of the beneficiaries by a given amount depending on their individual ages. 
+It roughly corresponds to an increase of one year in the life expectancy of a male employee 
+who is 55 years old today. A 10% reduction in the mortality rates would therefore increase the 
+present value of the main benefit obligations in Germany and Switzerland by EUR 343m as 
+of 31 December 2024 (previous year: EUR 353m).
+The sensitivity analysis examines changes in one assumption and leaves the other assumptions 
+unchanged compared with the original calculation. The effects of any interaction between the 
+individual assumptions are therefore not taken into account.

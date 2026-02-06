@@ -1,0 +1,15 @@
+{
+  "run_id": "pymupdf_20260130",
+  "phase": "extraction_complete",
+  "extractors_completed": [
+    "E01"
+  ],
+  "extractors_in_progress": null,
+  "current_page": 0,
+  "judgments_completed": {},
+  "checkpoint_time": "2026-01-30T16:04:49.203203",
+  "started_at": "2026-01-30T16:02:32.984589",
+  "estimated_completion": null,
+  "last_error": null,
+  "retry_count": 0
+}

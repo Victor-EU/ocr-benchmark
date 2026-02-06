@@ -1,0 +1,90 @@
+275
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The Lufthansa Group’s leases for properties and aircraft include renewal options and variable 
+lease payments. They are used to achieve the greatest possible flexibility in terms of capacities. 
+Variable lease payments and options that are not sufficiently certain to be exercised are not 
+included in the measurement of lease liabilities. Potential future lease payments for periods after 
+the exercise date of the renewal options are summarised in table T121.
+T121	 DISCLOSURES ON RENEWAL OPTIONS AND VARIABLE LEASE PAYMENTS
+Recognised  
+lease liability  
+(discounted)
+Potential future lease payments not included 
+in lease liabilities (undiscounted payments)
+Recognised  
+lease ­liability  
+(discounted)
+Potential future lease payments not included 
+in lease liabilities (undiscounted payments)
+in €m
+31 Dec 2024
+Payable 
+2025–2029
+Payable 
+after 2029
+Total
+31 Dec 2023
+Payable 
+2024–2028
+Payable 
+after 2028
+Total
+Aircraft
+1,517
+43
+34
+77
+1,136
+73
+54
+127
+Property/operating and 
+office equipment
+1,370
+66
+544
+610
+1,432
+95
+483
+578
+Total
+2,887
+109
+578
+687
+2,568
+168
+537
+705
+Where termination options were in place for individual leases, their exercise was considered 
+unlikely. As a result, additional lease payments were already taken into account in the correspond-
+ing lease liability. 
+Amounts included in the cash flow statement are shown in table T122:
+T122	 CASH OUTFLOWS FOR LEASES
+in €m
+2024
+2023
+Lease expenses from short-term and low-value leases and variable lease 
+­payments not included in the measurement of lease liabilities
+89
+253
+Repayment of the redemption portion of the lease liability
+405
+371
+Interest payments
+112
+90
+Total
+606
+714
+Lease payments are shown as cash flows from financing activities unless they are lease pay-
+ments not included in the measurement of lease liabilities, which are shown as operating cash flow. 
+The maturity analysis of lease liabilities is shown under financial liabilities, ↗ Note 37.

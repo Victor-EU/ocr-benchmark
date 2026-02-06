@@ -1,0 +1,102 @@
+320
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+Derivative financial instruments that do not meet the requirements for applying hedge 
+accounting are measured at fair value through profit or loss. As a rule, these derivatives were 
+originally in an economic hedging relationship with a particular exposure, but the exposure 
+can either not be measured for hedge accounting purposes or no longer exists.
+Fair values are exclusively calculated on the basis of recognised financial and mathematical 
+methods, using publicly available market information.
+Changes in the market values of derivatives that do not qualify as effective hedging transac-
+tions under IFRS 9 can be seen in the income statement and in the overview of other financial 
+items (↗ Note 13).
+Liquidity risk 
+Complex financial planning systems enable Lufthansa to identify its future liquidity position 
+at an early stage. Based on the results of the Group strategy and planning processes, a monthly 
+rolling liquidity plan differentiated by currency is drawn up with a planning horizon of 24 months. 
+This planning method offers an up-to-date picture of anticipated liquidity developments within 
+the Company and corresponding currency effects.
+The Lufthansa Group held unused lines of credit as of 31 December 2024 totalling EUR 2,549m 
+(previous year: EUR 2,097m).
+The Group takes specific and general measures to safeguard and manage its liquidity to avoid 
+any potential liquidity restrictions that could result from exogenous developments. These include 
+the implementation of monitoring on the basis of detailed, rolling short-term cash plans in 
+order to manage liquidity effectively, and the holding of sufficient funds to cover the current 
+financing requirement. Specific liquidity risks resulting from reimbursements for cancelled 
+flights are also analysed and managed. In addition, liquidity is managed in connection with cur-
+rent orders for goods and services. Transparency is ensured across the Group, including 
+through an early warning system and an escalation process for outstanding receivables, and 
+strict approval requirements apply within the order process.
+A maturity analysis for financial liabilities and derivative financial instruments based on undis-
+counted gross cash flows, including the related interest payments, shows the following projected 
+cash inflows and outflows considered from the reporting date of 31 December 2024. As a 
+result of the hedges used there are generally direct connections between the cash inflows and 
+outflows for the derivative financial instruments shown.
+T187	 MATURITY ANALYSIS OF LIABILITIES FROM DERIVATIVE FINANCIAL INSTRUMENTS
+in €m
+From fuel derivatives
+Cash inflow from 
+gross settlement of 
+interest rate and 
+exchange rate 
+­derivatives
+Cash outflow from 
+gross settlement of 
+interest rate and 
+exchange rate 
+­derivatives
+Net
+1st quarter
+–3
+558
+–612
+–57
+Up to 1 year  1) 
+–12
+1,299
+–1,416
+–129
+1–5 years
+–2
+6,018
+–6,466
+–450
+Later
+–
+584
+–584
+–
+1)	 Without payments in 1st quarter.
+T188	 MATURITY ANALYSIS OF LIABILITIES FROM NON-DERIVATIVE FINANCIAL INSTRUMENTS
+in €m
+Outflows
+1st quarter
+–5,878
+Up to 1 year 1) 
+–3,172
+1–5 years
+–8,788
+Later
+–1,600
+1)	 Without payments in 1st quarter.
+Credit risk 
+The sale of passenger travel and freight documents mostly takes place via agencies. These 
+agencies are predominantly connected to national clearing systems for billing passenger and 
+cargo sales. The credit rating of the agencies is reviewed by the responsible clearing systems. 
+Due to the broad diversification, credit risk for the agencies is relatively low worldwide. To fur-
+ther reduce credit risk exposure to the agencies, the Lufthansa Group tracks their payment 
+histories and tries to agree on shorter payment deadlines whenever possible, and with the sup-
+port of the International Air Transport Association (IATA).
+Receivables and liabilities between airlines are offset through bilateral arrangements or via an 
+IATA clearing house, insofar as the contracts underlying the services do not explicitly specify 
+otherwise. Systematic settlement of weekly receivables and liability balances significantly 
+reduces the default risk. Fidelity guarantee insurance also covers partial risks within a certain 
+range. Service contracts occasionally require collateral for miscellaneous transactions. All 
+other contractual relationships are subject to credit rules, which, depending on the type and vol-
+ume of the contract involved, require collateral, credit ratings/references or historical data 

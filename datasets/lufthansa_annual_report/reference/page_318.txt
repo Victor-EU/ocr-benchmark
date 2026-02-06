@@ -1,0 +1,50 @@
+318
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+The market values stated for financial derivatives correspond to the price at which an indepen-
+dent third party would assume the rights and/or obligations from the financial instrument. The 
+fair values of interest rate derivatives correspond to their respective market values, which are 
+measured using appropriate financial and mathematical methods, such as discounting expected 
+future cash flows. Discounting takes market standard interest rates and the residual term of 
+the respective instruments into account. Forward currency transactions and interest rate swaps 
+are individually discounted to the balance sheet date based on their respective forward rates 
+and the appropriate interest rate curve. The market prices of options used to hedge fuel prices 
+are determined using acknowledged option pricing models.
+Depending on the hedged exposure, the Lufthansa Group designates interest rate hedges as 
+both fair value hedges and cash flow hedges and accounts for them accordingly. Interest rate 
+swaps are designated as part of a hedging relationship and are not broken down into individual 
+components. Ineffectiveness in these hedging relationships result largely from different param-
+eters in the hedged item and the hedging instrument and the basis spread in cross currency 
+swaps. Ineffectiveness in fair value hedges and cash flow hedges are recognised and presented 
+as part of the financial result, in other financial items.
+Derivatives used in the context of fuel hedging to hedge future kerosene purchases are desig-
+nated as cash flow hedges. The Lufthansa Group applies the IFRS 9 component approach, using 
+crude oil/gas oil, based on Brent ICE/gas oil ICE, as the designated risk component of the 
+hedging instrument. The hedged item is composed of a global crude oil mix/gas oil mix. The base 
+risk between individual crude oil components/gas oil components in the hedging instrument 
+and the crude oil mix/gas oil mix in the hedged item is reduced by rebalancing the volumes that 
+make up the hedged item on a quarterly basis. In 2024, the quarterly rebalancing factors for 
+adjusting the hedged item for crude oil/gas oil were as follows: 1.011/0.989 (Q1), 1.009/0.991 
+(Q2), 1.007/0.992 (Q3) and 1.007/0.994 (Q4). The Lufthansa Group generally uses options and 
+combinations of options to hedge fuel prices. The intrinsic value of the option is designated 
+as the hedging instrument, so that effective changes in the intrinsic values are recognised in other 
+comprehensive income in the cash flow hedge reserve. The time value of an option is not 
+designated as a hedging instrument and effective changes in the time value are therefore rec-
+ognised as a cost of hedging. Ineffectiveness in fuel price hedges results from the base risk 
+between the crude oil component/gas oil component and the crude oil mix/gas oil mix in the 
+component approach. Ineffectiveness in hedges is recognised and presented as part of the 
+financial result in other financial items.
+The Lufthansa Group applies the spot-to-spot method for exchange rate forward transactions 
+designated in cash flow hedges. The spot component of a forward contract is designated as a 
+hedging instrument and effective value changes are recognised in the cash flow hedge reserve. 
+The other effective components of a forward contract, the forward component and the basis 
+spread are presented in a separate OCI component in line with the legal requirements for the 
+cost of hedging. Ineffectiveness in hedging relationships results from changes in the timing of 
+the planned aircraft purchases. Ineffectiveness is presented as part of the financial result in 
+other financial items (↗ Note 13).

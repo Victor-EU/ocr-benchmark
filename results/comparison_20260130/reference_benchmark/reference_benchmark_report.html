@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reference Benchmark Results - comparison_20260130</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .info-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #e74c3c;
+        }
+        .weights {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        .weight-item {
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+        table {
+            width: 100%;
+            background: white;
+            border-collapse: collapse;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background: #e74c3c;
+            color: white;
+        }
+        tr:hover {
+            background: #f8f9fa;
+        }
+        .reference-row {
+            background: #fff3cd;
+        }
+        .reference-row:hover {
+            background: #ffeeba;
+        }
+        .meta {
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+        .explanation {
+            background: #e8f4f8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Reference Benchmark Results</h1>
+        <p>Run ID: comparison_20260130 | Compared against: Landing AI</p>
+    </div>
+
+    <div class="explanation">
+        <h3>How This Benchmark Works</h3>
+        <p>All extractors are compared against <strong>Landing AI</strong> (the reference/gold standard).</p>
+        <p>The reference extractor always gets a score of <strong>100</strong>. Other extractors are scored based on how similar their output is to the reference.</p>
+        <div class="weights">
+            <div class="weight-item">
+                <strong>Text Metrics:</strong> 30%
+            </div>
+            <div class="weight-item">
+                <strong>Table Metrics:</strong> 10%
+            </div>
+            <div class="weight-item">
+                <strong>LLM Comparison:</strong> 60%
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h2>Reference: Landing AI</h2>
+        <p>Score: <strong>100.0</strong> (by definition)</p>
+        <p>This is the gold standard against which all other extractors are compared.</p>
+    </div>
+
+    <h2>Rankings</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Extractor</th>
+                <th>Final Score</th>
+                <th>Text Metrics</th>
+                <th>Table Metrics</th>
+                <th>LLM Score</th>
+                <th>Std Dev</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr class="reference-row">
+            <td>🥇 1</td>
+            <td>Landing AI (Reference)</td>
+            <td><strong>100.0</strong></td>
+            <td>100.0</td>
+            <td>100.0</td>
+            <td>100.0</td>
+            <td>0.00</td>
+        </tr>
+        
+        <tr class="">
+            <td>🥈 2</td>
+            <td>PyMuPDF</td>
+            <td><strong>70.4</strong></td>
+            <td>40.3</td>
+            <td>67.7</td>
+            <td>86.0</td>
+            <td>11.10</td>
+        </tr>
+        
+        </tbody>
+    </table>
+
+    <div class="meta">
+        <p>Total Pages: 403 | Extractors Compared: 2</p>
+        <p>Total Comparison Cost: $9.88 | Runtime: 19083s</p>
+        <p>Generated at: 2026-01-30T21:34:26.536369</p>
+    </div>
+</body>
+</html>

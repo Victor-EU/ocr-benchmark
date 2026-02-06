@@ -1,0 +1,208 @@
+260
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+4.	 Other revenue
+Table T096 provides a breakdown of other revenue by category (type of service) and geographical 
+distribution.
+T096	 OTHER REVENUE BY AREA OF OPERATIONS 2024
+in €m
+Total
+Europe 1)
+North 
+America 1)
+Central 
+and South 
+America 1)
+Asia and 
+Pacific 1)
+Middle 
+East 1)
+Africa 1)
+MRO
+5,036
+1,535
+1,682
+201
+1,108
+332
+178
+MRO services
+4,281
+Other revenue
+755
+Passenger Airlines
+521
+463
+27
+2
+23
+2
+4
+Logistics
+159
+92
+48
+1
+11
+7
+–
+Additional Businesses 
+and Group Functions
+426
+277
+45
+18
+54
+22
+10
+IT services
+196
+Travel management
+152
+Other
+78
+Total
+6,142
+2,367
+1,802
+222
+1,196
+363
+192
+1)	 Other revenue is allocated according to the original location of sale.
+T096	 OTHER REVENUE BY AREA OF OPERATIONS 2023
+in €m
+Total
+Europe 1)
+North 
+America 1)
+Central 
+and South 
+America 1)
+Asia and 
+Pacific 1)
+Middle 
+East 1)
+Africa 1)
+MRO
+4,389
+1,552
+1,393
+202
+887
+244
+111
+MRO services
+3,710
+Other revenue
+679
+Passenger Airlines
+490
+433
+29
+2
+21
+1
+4
+Logistics
+152
+88
+47
+–
+10
+7
+–
+Additional Businesses 
+and Group Functions
+485
+330
+42
+19
+66
+18
+10
+IT services
+175
+Travel management
+243
+Other
+67
+Total
+5,516
+2,403
+1,511
+223
+984
+270
+125
+1)	 Other revenue is allocated according to the original location of sale.
+MRO services make up the majority of external revenue in the MRO business segment. Other 
+revenue in the MRO business segment – from the sale of material and hiring out material and 
+engines, as well as logistics services – classified as other services.
+Other revenue also includes revenue from customer contracts that are fulfilled over a given 
+period. These are mainly MRO and IT services. 
+5.	 Changes in inventories and work performed by entity and capitalised
+T097	 CHANGES IN INVENTORIES AND OTHER OWN WORK CAPITALISED
+in €m
+2024
+2023
+Increase/decrease in finished goods and work in progress
+49
+42
+Other own work capitalised
+905
+685
+954
+727
+Other own work capitalised relates to aircraft and engine overhauls carried out within the 
+Group. The year-on-year upward trend stems from an increase in the number of capitalisable 
+maintenance events in conjunction with mainly inflation-related price rises.
+6.	 Other operating income
+T098	 OTHER OPERATING INCOME
+in €m
+2024
+2023
+Foreign exchange gains
+918
+1,041
+Income from the reversal of provisions and accruals
+296
+357
+Income from the disposal of non-current assets
+212
+134
+Compensation received for damages
+161
+201
+Services provided by the Group
+43
+33
+Reversal of impairment on receivables
+37
+77
+Rental income
+36
+36
+Staff secondment
+16
+18
+Commission income
+11
+10
+Subsidies
+5
+9
+Income from the reversal of impairment losses on non-current assets
+3
+4
+Other operating income
+494
+493
+2,232
+2,413

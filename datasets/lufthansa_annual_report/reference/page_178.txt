@@ -1,0 +1,137 @@
+178
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 4 
+Emissions from the trans-
+portation and distribution 
+of products and services 
+(Upstream transportation 
+and distribution)
+Total GHG emissions from A) flights operated by external airlines for 
+the Lufthansa Group, B) Lufthansa Express services, C) proportional 
+Scope 1 and Scope 2 emissions at airports and D) upstream transpor-
+tation services for Lufthansa Cargo. 
+The individual items are calculated as follows: A) GHG emissions 
+from flights operated by external airlines for the Lufthansa Group are 
+determined using internal flight operations data, similar to the 
+approach for Scope 1 emissions. B) Emissions resulting from 
+Lufthansa Express services are determined using the parameters: 
+number of passengers carried, length of flight segment, mode of 
+transport and relevant carbon emissions factors (German Environ-
+ment Agency, UBA). C) Scope 1 and Scope 2 emissions for airports 
+are included proportionately in Scope 3 according to the traffic vol-
+umes of the Lufthansa Group airlines. D) Emissions from transportation 
+services are calculated using transported cargo tonne-kilometres as 
+well as the average fuel consumption and the emissions factor for 
+diesel contained in the ISO 14083 standard.
+Emissions for flights operated by external 
+airlines for the Lufthansa Group (A) are 
+calculated in a similar way to the Scope 1 
+method. This means that the measure-
+ment uncertainty is low here. For the 
+other emissions data in this category (B, 
+C and D), data is retrieved from third 
+parties and estimation methods are used, 
+which means there may be measurement 
+uncertainty
+A) High, 
+B to D) 
+Medium
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 5 
+Third-party emissions 
+from the disposal and 
+treatment of waste and 
+wastewater (Waste gener-
+ated in operations)
+The amount of waste generated is multiplied by the relevant emis-
+sions factor per method of disposal / recycling. 
+The various emissions factors are derived from DEFRA. The aver-
+age-data method used is in line with the GHG Protocol’s Technical 
+Guidance.
+In terms of in-flight waste in particular, 
+data availability depends on external 
+service providers, such as catering firms. 
+Therefore, estimation methods have to be 
+used in some cases. This means there is 
+measurement uncertainty
+Medium
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 6 
+Emissions from employ-
+ees travelling for business 
+activities using vehicles 
+that are owned or oper-
+ated by third parties 
+(Business travel)
+Total emissions from A) business flights and B) hotel stays for own 
+employees. 
+The individual items are calculated as follows: A) All business travel 
+by employees on flights not operated by Lufthansa Group airlines are 
+considered, to the extent that the tracking systems used enable this, 
+as the Lufthansa Group’s own flights are already included in Scope 1. 
+These flights are identified based on invoices. A conservative risk 
+premium is also applied to reflect any flights that are not covered. B) 
+Collection of information on hotel stays based on reported hotel 
+invoices. Some of the emissions factors come from service providers 
+and others through the Lufthansa Group’s own data collection based 
+on directly querying the hotels concerned.
+A) It is not currently possible to capture 
+all of the details of flights taken by 
+employees on external airlines. This 
+means there is measurement uncertainty. 
+A risk premium is used to take this into 
+account. B) Hotel stays can be precisely 
+recorded and low measurement uncer-
+tainty is assumed given the specific 
+emissions factors
+A) Medium, 
+B) High
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+(continued)

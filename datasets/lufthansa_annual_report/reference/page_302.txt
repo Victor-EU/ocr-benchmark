@@ -1,0 +1,63 @@
+302
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the segment reporting
+NOTES TO THE SEGMENT REPORTING
+43.	 Notes to the reporting segments and segment data
+Notes to the reporting segments
+As of 31 December 2024, the Lufthansa Group operated in three reporting segments, which 
+constitute its Group activities. The segments are defined in line with the internal reporting and 
+management structure. The airline activities were combined in their respective reporting seg-
+ments based on the similarity between the economic characteristics of the individual airlines, 
+such as network and sales structures, as well as customers and services. The Passenger Air-
+lines segment comprises the network airlines Lufthansa Airlines, SWISS, Austrian Airlines and 
+Brussels Airlines. The Passenger Airlines segment also features the airlines Eurowings, includ-
+ing the equity investment in SunExpress, Discover Airlines and Edelweiss Air, as well as the 
+regional airlines Lufthansa CityLine, Lufthansa City Airlines and Air Dolomiti. Further informa-
+tion about the individual airlines can be found in the Group management report ↗ Passenger 
+Airlines segment.
+The Logistics segment comprises the scheduled airfreight activities of the Lufthansa Cargo group. 
+Lufthansa Cargo is Europe’s leading cargo airline.
+The MRO segment is a leading global provider of maintenance, repair and overhaul services for 
+civil and commercial aircraft and is represented by the Lufthansa Technik group. 
+The business operations of the former Catering segment were sold in October 2023. The 
+business segment was therefore discontinued in the financial year. In the previous year, segment 
+information for this business activity, which was classified as a discontinued operation, was 
+still reported separately as part of segment reporting. Following the sale in the previous year, the 
+comparative figures have been adjusted accordingly, and the financial data previously reported 
+under Catering has been reclassified in the reconciliation column. 
+Business activities not allocated to a reporting segment are presented in table ↗ T162, in the 
+“Additional Businesses and Group Functions” column, along with the income and expenses of 
+central Group functions. They include the income and expenses of Lufthansa Commercial 
+Holding GmbH, the Lufthansa AirPlus group until its sale in July of 2024, the Lufthansa Systems 
+group, the Lufthansa Aviation Training group and other Group companies.
+Notes to segment data and internal management
+The accounting policies of the reporting segments are the same as those described in ↗ Note 2. 
+The Lufthansa Group measures the performance of its segments using both segment result 
+indicators: EBIT and Adjusted EBIT. EBIT is made up of the IFRS operating result and the result 
+from equity investments. Adjusted EBIT is obtained by correcting EBIT for gains and losses on 
+the disposal of assets, impairments and their reversal and earnings attributable to other periods 
+in connection with pension obligations (plan adjustments and plan settlements), expenses 
+for staff-related restructuring measures, material extraordinary legal costs not resulting from normal 
+business operations, material costs in connection with company transactions and material other 
+expenses based on extraordinary external events.
+Sales and revenue between reporting segments are based on arm’s length prices. Administrative 
+services are charged as cost allocations. 
+For information on external traffic revenue, see ↗ Note 3.
+The result of the equity valuation for the segment’s equity investments is part of its segment 
+result. However, from a Group perspective, it is attributed to the financial result rather than the 
+operating result.
+Capital employed largely comprises segment assets, adjusted for derivative financial instru-
+ments, cash and cash equivalents and deferred tax items less non-interest-bearing debt. 
+The reconciliation column includes both the effects of consolidation activities and the amounts 
+resulting from different definitions of segment item contents compared with the correspond-
+ing Group items. Eliminated segment revenue generated with other consolidated segments is 
+shown in the reconciliation column for revenue.
+The amounts in the reconciliation column for Group EBIT include the effects of consolidation 
+activities on profit or loss in which income and expense do not match for two companies at the 
+same amount, or in the same period. 

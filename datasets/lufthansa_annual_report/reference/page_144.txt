@@ -1,0 +1,98 @@
+144
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+ESRS2 – General disclosures
+E5 – Resource use and circular economy
+In addition to the methods and frameworks described in the 
+general approach, no other sites or equipment were analysed 
+with regard to resource use and the circular economy because 
+the Lufthansa Group only operates a very limited number of 
+production processes at its sites. For this reason, a site-based 
+analysis was not a suitable method for the Lufthansa Group to 
+identify material impacts, opportunities and risks. 
+Furthermore, the potential impacts of the Lufthansa Group on 
+resource use and the circular economy were part of the stake-
+holder surveys carried out in 2018 and 2023 where partici-
+pants were able to submit a quantitative assessment on the 
+sustainability-related topic of resource use and the circular 
+economy. Stakeholders were also able to submit qualitative 
+feedback in the form of comments. 
+IRO-2 – Disclosure requirements in ESRS covered by the undertaking’s sustainability statement
+T054	 ESRS 2 IRO-2 | 56 DISCLOSURE REQUIREMENTS (DRS) IN ESRS COVERED BY THE LUFTHANSA GROUP’S SUSTAINABILITY STATEMENT IN 2024
+Standard
+Disclosure requirement
+Chapter/sub-chapter
+ESRS 2
+BP-1
+↗ ESRS 2 General disclosures – General basis for preparation of the sustainability statement
+ESRS 2
+BP-2
+↗ ESRS 2 General disclosures – Disclosures in relation to specific circumstances
+ESRS 2
+GOV-1
+↗ ESRS 2 General disclosures – The role of the administrative, management and supervisory bodies
+ESRS 2
+GOV-2
+↗ ESRS 2 General disclosures – Information provided to and sustainability matters addressed by the undertaking’s administrative, management and supervisory bodies
+ESRS 2
+GOV-3
+↗ ESRS 2 General disclosures – Integration of sustainability-related performance in incentive schemes
+ESRS 2
+GOV-4
+↗ ESRS 2 General disclosures – Statement on due diligence
+ESRS 2
+GOV-5
+↗ ESRS 2 General disclosures – Risk management and internal controls over sustainability reporting
+ESRS 2
+SBM-1
+↗ ESRS 2 General disclosures – Strategy, business model and value chain
+ESRS 2
+SBM-2
+↗ ESRS 2 General disclosures – Interests and views of stakeholders
+ESRS 2
+SBM-3
+↗ ESRS 2 General disclosures – Material impacts, risks and opportunities and their interaction with strategy and business model
+ESRS 2
+IRO-1
+↗ ESRS 2 General disclosures – Description of the processes to identify and assess material impacts, risks and opportunities
+ESRS 2
+IRO-2
+↗ ESRS 2 General disclosures – Disclosure requirements in ESRS covered by the undertaking’s sustainability statement
+ESRS E1
+ESRS 2 GOV-3
+↗ ESRS E1 Climate change – Integration of sustainability-related performance in incentive schemes
+ESRS E1
+E1-1
+↗ ESRS E1 Climate change – Transition plan for climate change mitigation
+ESRS E1
+ESRS 2 SBM-3
+↗ ESRS E1 Climate change – Material impacts, risks and opportunities and their interaction with strategy and business model
+ESRS E1
+ESRS 2 IRO-1
+↗ ESRS E1 Climate change – Description of the processes to identify and assess material climate-related impacts, risks and opportunities
+ESRS E1
+E1-2
+↗ ESRS E1 Climate change – Policies related to climate change mitigation and adaptation
+ESRS E1
+E1-3
+↗ ESRS E1 Climate change – Actions and resources in relation to climate policies
+ESRS E1
+E1-4
+↗ ESRS E1 Climate change – Targets related to climate change mitigation and adaptation
+ESRS E1
+E1-5
+↗ ESRS E1 Climate change – Energy consumption and mix
+ESRS E1
+E1-6
+↗ ESRS E1 Climate change – Gross Scopes 1, 2, 3 and total GHG emissions
+ESRS E1
+E1-7
+↗ ESRS E1 Climate change – GHG removals and GHG mitigation projects financed through carbon credits
+ESRS E1
+E1-9
+↗ ESRS E1 Climate change – Anticipated financial effects

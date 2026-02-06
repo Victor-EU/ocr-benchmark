@@ -1,0 +1,177 @@
+317
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+T184	 DERIVATIVE FINANCIAL INSTRUMENTS USED FOR HEDGING AS OF 31 DEC 2024
+in €m
+Positive 
+market value
+Negative 
+market value
+Change in fair value 
+of hedging 
+­instrument\ – 
+­designated risk
+Change in fair value 
+of hedging 
+­instrument – 
+non-designated risk
+Basis adjustment of 
+hedged items
+OCI – 
+cash flow 
+hedge 
+reserve
+OCI – 
+cost of 
+hedging
+Ineffective portion 
+of hedges – 
+designated risk
+Ineffective portion 
+of hedges – 
+non-designated risk
+Fair value hedge
+Interest rate hedges – interest rate swaps
+90
+–167
+106
+–
+–108
+–
+–
+- 2
+–
+Cash flow hedge
+Fuel hedging – options
+78
+–50
+–39
+–33
+–
+–35
+–37
+–4
+4
+Exchange rate hedging – forwards
+1,386
+–361
+733
+–100
+–
+743
+–54
+–9
+–46
+Interest rate hedges – interest rate swaps
+65
+- 24
+26
+–
+–
+29
+–
+–3
+–
+Total
+1,619
+–602
+826
+–133
+–108
+737
+–91
+–18
+–42
+of which current
+799
+–271
+T184	 DERIVATIVE FINANCIAL INSTRUMENTS USED FOR HEDGING AS OF 31 DEC 2023
+in €m
+Positive 
+market value
+Negative 
+market value
+Change in fair value 
+of hedging 
+­instrument \ – 
+­designated risk
+Change in fair value 
+of hedging 
+­instrument – 
+non-designated risk
+Basis adjustment of 
+hedged items
+OCI – 
+cash flow 
+hedge 
+reserve
+OCI – 
+cost of 
+hedging
+Ineffective portion 
+of hedges – 
+­designated risk
+Ineffective portion 
+of hedges – 
+non-designated risk
+Fair value hedge
+Interest rate hedges – interest rate swaps
+42
+–244
+–42
+–
+41
+–
+–
+–
+0
+Cash flow hedge
+Fuel hedging – options
+164
+–34
+5
+–142
+–
+5
+–138
+–
+–4
+Exchange rate hedging – forwards
+838
+–447
+–433
+–59
+–
+–398
+11
+–35
+–70
+Interest rate hedges – interest rate swaps
+51
+–26
+–52
+–
+–
+–46
+–
+–6
+0
+Total
+1,095
+–751
+–522
+–201
+41
+–439
+–127
+- 41
+–74
+of which current
+436
+–258

@@ -1,0 +1,119 @@
+263
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+No impairment losses were recognised within the scope of other operating expenses (previous 
+year: EUR 32m).
+10.	 Other operating expenses
+T104	 OTHER OPERATING EXPENSES
+in €m
+2024
+2023
+Foreign exchange losses
+1,030
+993
+Staff-related expenses
+1,029
+935
+Rental and maintenance expenses
+655
+617
+Sales commission paid to agencies
+364
+356
+Expenses for computerised distribution systems
+342
+341
+Commissions for credit cards
+327
+281
+Advertising and sales promotions
+324
+281
+Auditing, consulting and legal expenses
+296
+312
+Other services
+236
+206
+Insurance premiums for flight operations
+68
+63
+Impairment on receivables
+61
+61
+Communications costs
+60
+48
+Other taxes
+54
+62
+Losses on disposal of non-current assets
+20
+33
+Other operating expenses
+546
+573
+5,412
+5,162
+In particular, the increase in other operating expenses results from higher sales and marketing 
+costs, as well as a rise in crew travel expenses as flight operations escalated. Higher foreign cur-
+rency losses have also increased other operating expenses.
+Foreign exchange losses (excluding financial liabilities) mainly consist of losses from exchange 
+rate differences between monthly average rates on the transaction date and on the payment date, 
+expenses from exchange rate hedges and foreign exchange losses from measurement at the 
+exchange rate on the closing date. ↗ Note 6. The foreign currency effects of financial liabilities 
+are recognised in other financial items in the context of the net results of exchange rate hedg-
+ing relationships for financial liabilities.
+Staff-related expenses also include travel and training costs for Group employees and the 
+costs of outside staff. 
+Rental and maintenance expenses include, in particular, rent payments for non-capitalised IT 
+equipment and the maintenance thereof in the amount of EUR 337m (previous year: EUR 328m) 
+along with other maintenance expenses for properties of EUR 180m (previous year: EUR 158m).
+The impairment on receivables of EUR 43m (previous year: EUR 32m) mainly related to cus-
+tomer receivables at direct risk of default. Impairments of EUR 8m (previous year: EUR 1m) were 
+also recognised for general default risks applying the expected credit loss model defined in 
+IFRS 9. 
+Of consulting and legal expenses, a total of EUR 15m (previous year: EUR 39m) relates to costs 
+in connection with merger and aquisition transactions.
+11.	 Result from equity investments
+T105	 RESULT FROM EQUITY INVESTMENTS
+in €m
+2024
+2023
+Result of joint ventures accounted for using the equity method
+63
+103
+Result of associated companies accounted for using the equity method
+23
+18
+Result of equity investments accounted for using the equity method
+86
+121
+Dividends from other joint ventures
+7
+8
+Dividends from other associated companies
+2
+2
+Income from profit transfer agreements
+58
+54
+Expenses from loss transfer agreements
+–13
+–16
+Dividends from other equity investments
+49
+44
+Result of other equity investments
+103
+92
+ 
+ 
+189
+213

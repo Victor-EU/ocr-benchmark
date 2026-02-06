@@ -1,0 +1,164 @@
+312
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+Financial assets held at fair value by level of fair value hierarchy
+Tables T172 and T173 show financial assets and liabilities held at fair value by level of fair value 
+hierarchy. The levels are defined as follows:
+	
+— Level 1: Financial instruments traded on active markets, the quoted prices for which are 
+taken for measurement unchanged.
+	
+— Level 2: Measurement is made by means of valuation methods with parameters derived 
+directly or indirectly from observable market data.
+	
+— Level 3: Measurement is made by means of valuation methods with parameters not based 
+exclusively on observable market data.
+In the 2024 and 2023 financial years, the fair value hierarchy for financial assets and liabilities 
+held at fair value was as follows: 
+T172	 FAIR VALUE HIERARCHY OF ASSETS
+in €m
+31 Dec 2024
+31 Dec 2023
+Level 1
+Level 2
+Level 3
+Total
+Level 1
+Level 2
+Level 3
+Total
+Financial assets at fair value through profit and loss
+4,832
+6
+24
+4,862
+5,160
+105
+24
+5,289
+Financial derivatives classified as held for trading
+–
+6
+–
+6
+–
+2
+–
+2
+Securities
+4,832
+–
+–
+4,832
+5,160
+103
+–
+5,263
+Equity investments
+–
+–
+24
+24
+–
+–
+24
+24
+Derivative financial instruments which are an effective part of a hedging relationship
+–
+1,619
+–
+1,619
+–
+1,094
+–
+1,094
+Financial assets at fair value through other comprehensive income
+–
+1,203
+–
+1,203
+–
+1,136
+–
+1,136
+Equity instruments
+–
+–
+–
+–
+–
+–
+–
+–
+Debt instruments
+–
+1,203
+–
+1,203
+–
+1,136
+–
+1,136
+Total assets
+4,832
+2,828
+24
+7,684
+5,160
+2,335
+24
+7,519
+T173	 FAIR VALUE HIERARCHY OF LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Level 1
+Level 2
+Level 3
+Total
+Level 1
+Level 2
+Level 3
+Total
+Financial liabilities at fair value through profit or loss
+–
+–600
+–
+–600
+–
+–643
+–
+–643
+Derivative financial instruments at fair value through profit or loss
+–
+–2
+–
+–2
+–
+–7
+–
+–7
+Derivative financial instruments which are an effective part of a hedging relationship
+–
+–602
+–
+–602
+–
+–751
+–
+–751
+Total liabilities
+–
+–1,204
+–
+–1,204
+–
+–1,401
+–
+–1,401

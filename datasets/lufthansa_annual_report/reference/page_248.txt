@@ -1,0 +1,70 @@
+248
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+Interlining means that the passenger is carried by another airline for one (or more) flight seg-
+ment(s). Only the commission paid by the other airline is recognised as revenue for these flight 
+segments, since the Lufthansa Group acts solely as an agent under these performance obliga-
+tions. If passengers with tickets sold by other airlines are carried partly or fully by the Lufthansa 
+Group, the Lufthansa Group shows the pro rata ticket income received from the other airlines 
+less the commission retained by the ticketing airline as revenue.
+Generally speaking, the Lufthansa Group does not expect to receive any amount if a flight 
+­document is not used (or does not expect the amount to be material). For this reason, it does 
+not anticipate the possibility that documents for a flight segment will not be used. If flight 
+­documents are not used, the expected amount is only recognised as revenue where the proba-
+bility that the passengers will exercise their remaining rights is low, and no later than when 
+the expiry of flight documents is certain and known. This is done on the basis of defined pas-
+senger groups.
+Revenue for award miles is recognised at the point at which the goods and services pur-
+chased with the award miles are transferred. IFRS 15 requires that income from the expiry of 
+miles is recognised in parallel with revenue from performance obligations that do not expire. 
+A period of three years is therefore assumed for revenue recognition; as a rule, the revenue from 
+miles expected to expire is recognised on a straight-line basis over this time. In the period 
+between 2020 and 2022, changes in how passengers redeemed their miles in prior years and 
+the restricted opportunities to use them for flights during the coronavirus pandemic meant 
+that  the realisation rate was adjusted accordingly. 
+Logistics
+Lufthansa Cargo markets the freight capacities of passenger aircraft at Lufthansa Airlines, 
+­Austrian Airlines, Eurowings and Brussels Airlines, and operates a fleet of cargo aircraft. In addi-
+tion to income from standard cargo services, Lufthansa Cargo generates part of its revenue 
+from ancillary services that are closely connected to the freight service.
+In its cargo business, the Lufthansa Group has identified the entire freight service as a distinct 
+performance obligation. The contracting party receives the benefit of the transport service with 
+each transport segment that is completed by the airline. In this case, the customer takes 
+­control of the Company’s output while the carrier provides its service. The corresponding cargo 
+revenue is therefore recognised at the prorated value when the documents for each individual 
+freight segment are used.
+Lufthansa Cargo typically receives the consideration for performing its service once the transport 
+has been carried out. 
+MRO
+The main distinct performance obligations in the MRO business segment are the provision 
+of maintenance and aircraft and engine overhaul services, for which revenue is recognised over 
+time since the condition of IFRS 15.35 (b) is generally met. Profit for these performance obliga-
+tions is recognised on the basis of an input-oriented percentage of completion method, based 
+on the services rendered as a proportion of the total volume of the customer order. Contract 
+assets and contract liabilities are therefore both recognised. In general, the revenue is realised 
+taking into consideration the margin shown in the business plans, which are updated annually. 
+In some cases, contracts in the MRO segment make it necessary not to recognise distinct 
+­services as individual performance obligations but rather as a series, as described in IFRS 15.22 (b).
+Access to Lufthansa Technik’s pool of spare parts and components is another key perfor-
+mance obligation, which is satisfied either over time or at a specific point in time, depending 
+on the contract model agreed. Furthermore, some of the contracts include standby obliga-
+tions that require the recognition of revenue over time. This is particularly the case with com-
+ponent contracts in which remuneration is paid in the form of a fixed rate per hour of flying 
+time. For such contracts, the percentage of completion is primarily measured on the basis of 
+hours invoiced to the customer each month.
+A significant portion of the contracts in the MRO business segment run for several years and 
+therefore have price adjustment clauses. These are only considered in the transaction price where 
+an event (such as a wage increase) triggers a price adjustment. 
+Incremental costs of obtaining a customer contract will only be capitalised if the contract has 
+a term of more than one year.
+Further disclosures on the Lufthansa Group’s revenue from contracts with customers can be 
+found in ↗ Notes 3 and 4.
+Operating expenses are recognised when the product or service is used or the expense arises. 
+Provisions for warranties are generally accounted for when the corresponding revenue is rec-
+ognised, while provisions for onerous contracts are generally set up when they are identified. 

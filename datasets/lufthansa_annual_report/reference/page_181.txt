@@ -1,0 +1,117 @@
+181
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-7 GHG removals and 
+GHG mitigation projects 
+financed through carbon 
+credits
+59
+Carbon credits retired in 
+the current period and 
+carbon credits planned 
+ to be retired in future 
+periods
+The Lufthansa Group surveys its providers that retire carbon credits 
+on behalf of Lufthansa Group airlines on an annual basis to find out 
+the number of carbon credits retired in the reporting year. The amount 
+of retired credits must match the contributions of Lufthansa Group 
+customers for a particular period. The Lufthansa Group receives 
+confirmation of the retired credits from the providers as proof. In 
+respect of carbon credits to be retired in the future, the reported fore-
+cast figure is based on the contributions already made by customers 
+and the respective volume. 
+The number of credits retired in this 
+reporting period is based on primary data 
+from service providers. Accordingly, there 
+is no measurement uncertainty in this 
+respect. As the amount of credits to be 
+retired in the next reporting period will be 
+determined very early on in the new year, 
+the forecast figure may still deviate to a 
+small extent from the later actual figure
+For carbon 
+credits 
+retired in the 
+reporting 
+year: High 
+For carbon 
+credits 
+planned to 
+be retired in 
+the future: 
+Medium 
+No external 
+­validation
+No further action 
+needed
+E2-4 Pollution of air, water 
+and soil
+Company-­
+specific
+Active noise abatement 
+metric
+With respect to noise abatement, the Lufthansa Group determines 
+the impact from modernising the operational Group fleet using as a 
+performance indicator the number of aircraft that meet or exceed 
+what is known as the “minus-ten-decibel criterion” set by the ICAO 
+Chapter 4 standard. This standard requires that all aircraft cumula-
+tively fall below the ICAO Chapter 3 noise limits by a margin of ten 
+decibels or more.  The Corporate Responsibility – Emissions Manage-
+ment department requests noise certificates from the maintenance 
+organisations, compares the noise data for the aircraft with the noise 
+limits defined by the ICAO in Chapter 4 of the Chicago Convention 
+and determines the active noise abatement metric on this basis.
+Precise calculation. Low measurement 
+uncertainty
+High
+No external 
+­validation
+No further action 
+needed
+E5-4 Resource inflows
+Company-­
+specific­
+Replacement of 
+­single-use plastic and 
+single-use aluminium at 
+Passenger Airlines
+As a first step, all items used in the customer experience during 
+passenger flights were identified. These were then classified to 
+determine whether an item was made from single-use plastic or 
+single-use aluminium. The totals from all the items classified as 
+single-use plastic or single-use aluminium form the first part of the 
+performance indicator. As a second step, the passenger airlines are 
+surveyed quarterly to determine how many of the items classified as 
+single-use plastic or single-use aluminium have been replaced with 
+more sustainable alternatives that do not contain single-use plastic or 
+single-use aluminium.
+Precise calculation. Low measurement 
+uncertainty
+High
+No external 
+­validation
+No further action 
+needed
+(continued)

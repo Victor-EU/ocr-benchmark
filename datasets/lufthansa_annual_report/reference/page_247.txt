@@ -1,0 +1,65 @@
+247
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+	
+— Accounting for obligations under customer loyalty schemes and unused flight documents 
+(↗ Note 40) also depends on how customers redeem miles or use tickets. Related estimates 
+are subject to uncertainty and significant in terms of the measurement of miles accounts 
+and the estimate of amounts expected from unused flight documents and miles.
+The aforementioned accounting areas could also be affected by declines in demand for air 
+travel or higher costs due to climate-related factors. In particular, there is uncertainty about the 
+extent to which regulatory efforts in connection with discussions about climate protection 
+could lead to higher costs for the Lufthansa Group or the extent to which the Group can pass 
+on higher costs to the customer. Public debate is currently focused on carbon emissions. In 
+this context, corporate planning has factored in binding costs for emissions trading and sustain-
+able aviation fuel, which were thus included when applying IAS 36 and in the impairment 
+­considerations in relation to deferred tax assets. Other core elements of the drive to reduce carbon 
+emissions include the planned modernisation of the fleet and opportunities to buy carbon off-
+sets when booking tickets. In connection with the planning mentioned above, the assumption is 
+that sufficient quantities of sustainable aviation fuel will be available and that a certain pro­
+portion of customers will make use of carbon offsets. The Lufthansa Group does not currently 
+see any climate-related indications of material changes in the expected useful lives of aircraft 
+and reserve engines. However, the debate about the influence of aviation on climate change could 
+have a negative long-term impact on air travel and thus on planned revenue. To reflect these 
+uncertainties, no explicit assumptions have been made in the corporate planning. Over the medium 
+to long term, however, impairment testing did not consider further market growth assumed 
+by the industry association IATA (forecast up to 2034; as of September 2024); only the effects 
+of inflation were included.
+The measurement method applied to the consolidated financial statements is based on historical 
+cost. Where IFRS accounting standards stipulate that other methods of measurement should 
+be applied, these are used instead and referred to specifically in the following comments on mea-
+suring assets and liabilities.
+Recognition of income and expenses
+Revenue and other operating income are recognised when the service has been provided. 
+Passenger transport and ancillary services
+The Lufthansa Group sells flight tickets and related ancillary services primarily via agents, 
+its own websites or other airlines in the case of interlining. Payments are received by the 
+Lufthansa Group via credit card billing companies, agents or other airlines, generally before 
+the corresponding service is provided. Receivables from the sale of flight tickets and related 
+ancillary services are exclusively amounts payable by the business partners mentioned above.
+The Lufthansa Group initially recognises all ticket sales as liabilities from unused flight docu-
+ments. These are presented as contract liabilities in accordance with IFRS 15. Depending on the 
+terms of the selected fare, the contract liabilities reflect a range of possibilities for refunding 
+services that have not yet been provided. Liabilities include both deferred income for future flights 
+and ancillary services recognised as revenue when the flight documents are used, plus the 
+liabilities for award miles credited to the passenger when the flight documents are used. The 
+Lufthansa Group allocates the transaction price to all of the performance obligations identified 
+on the flight ticket on the basis of individual transaction prices. The individual transaction prices 
+for flight segments are determined under IATA rules, which allocate the total price payable to 
+individual flight segments using what is known as a prorate calculation. The amounts determined 
+in this way correspond to the relative standalone selling price within the meaning of IFRS 15. 
+The standalone selling prices for ancillary services not included in the fare are directly observable 
+prices within the meaning of IFRS 15. It takes 2.5 months on average (previous year: 2.3 months) 
+for a flight coupon to be realised. Two years after the date of a flight at the latest, flight tickets 
+lose their validity. 
+The Lufthansa Group reduces liabilities from unused flight documents and recognises revenue 
+for each flight segment (including related ancillary revenue) when the respective document is 
+used. In the case of tickets covering more than one flight segment, each flight segment is clas-
+sified as a distinct performance obligation: each one is independent and can be distinguished 
+in the context of the contract. 

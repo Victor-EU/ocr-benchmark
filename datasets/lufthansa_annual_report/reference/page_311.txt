@@ -1,0 +1,196 @@
+311
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+T170	 NET RESULT FOR FINANCIAL ASSETS AND LIABILITIES BY MEASUREMENT CATEGORY
+in €m
+2024
+2023
+Interest 
+expenses
+Interest 
+income
+Amorti 
+sation
+Result from 
+valuation 
+and sale
+Currency 
+result
+Net 
+result
+Interest 
+expenses
+Interest 
+income
+Amorti 
+sation
+Result from 
+valuation 
+and sale
+Currency 
+result
+Net 
+result
+Assets at amortised cost
+–
+7
+–26
+–
+24
+5
+–
+7
+17
+–
+–135
+–111
+Assets at fair value without effect on profit and 
+loss (with recycling)
+–3
+31
+–
+25
+1
+54
+–5
+22
+–
+59
+–1
+75
+Assets at fair value without effect on profit and 
+loss (without recycling)
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+Assets at fair value through profit or loss 1)
+–
+103
+–
+78
+–
+181
+–
+135
+–
+73
+–
+208
+Liabilities at amortised cost
+–399
+–
+–
+–
+–153
+–552
+–408
+–
+–
+–
+93
+–315
+Liabilities at fair value through profit or loss
+–12
+–
+–
+43
+–
+31
+–12
+–
+–
+13
+–
+1
+Total
+–414
+141
+–26
+146
+–128
+–281
+–425
+164
+17
+145
+–43
+–142
+1)	 In the previous year, the negative interest income of the money market funds included in this category stemmed from the negative interest rates on money market investments.
+Table T171 shows the carrying amounts and fair values of the individual classes of financial lia-
+bilities. The stated fair values of bonds reflect their market listings (Level 1 of the fair value hier-
+archy). The fair values for other types of financial liabilities have been calculated using the 
+applicable interest rates for the remaining term to maturity and repayment structures at the report-
+ing date based on the available market information (Bloomberg) (Level 2 of the fair value 
+hierarchy). For other assets and liabilities, non-current receivables, trade receivables and cash 
+in hand carried at amortised cost, the carrying amount is deemed to be a reasonable approxi-
+mation of the fair value.
+T171	
+FINANCIAL LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Carrying 
+amount
+Market 
+value
+Carrying 
+amount
+Market value
+Bonds
+6,969
+6,915
+6,224
+6,018
+Commercial paper to banks
+–
+–
+–
+–
+Borrower’s note loans
+395
+409
+1,143
+1,152
+Credit lines
+26
+25
+21
+18
+Aircraft financing
+3,798
+3,932
+3,802
+3,965
+Other financial debt
+148
+123
+185
+192
+Total
+11,336
+11,404
+11,375
+11,345
+Lease liabilities
+2,887
+–
+2,568
+–
+Total
+14,223
+13,943

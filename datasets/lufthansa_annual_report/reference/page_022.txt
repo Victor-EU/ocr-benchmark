@@ -1,0 +1,149 @@
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+022
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Principles of the Group
+Strategies and goals
+Sustainable value creation
+Sustainable value creation requires adequate profitability
+The Lufthansa Group applies a value-based system of man-
+agement. At its core is the return on capital, measured as the 
+adjusted return on capital employed (Adjusted ROCE), where­
+­by the underlying capital base is adjusted for the Group’s cash 
+and cash equivalents. If Adjusted ROCE exceeds the weighted 
+average cost of capital (WACC), this means that the Company 
+is creating value. The Company’s value creation was negative 
+in the 2024 financial year. Adjusted ROCE after tax was 7.2% 
+(previous year: 13.1%), while WACC increased to 8.5% (previ-
+ous year: 8.1%) in the 2024 financial year. The system of cal­
+culating the Adjusted ROCE and WACC will be adjusted in 
+financial year 2025, with the aim of showing the Company’s 
+value creation before tax in future. In the years ahead the 
+declared aim is to achieve an Adjusted ROCE that is at least 
+equal to WACC.
+T008	 CALCULATION OF ADJUSTED ROCE
+in €m
+2024
+2023
+Change 
+in %
+Total revenue
+37,581
+35,442
+6
+Changes in inventories, other own 
+work capitalised and other operat-
+ing income
+3,186
+3,140
+1
+Operating income
+40,767
+38,582
+6
+Operating expenses
+39,225
+36,126
+9
+Result from equity investments
+189
+213
+–11
+EBIT
+1,731
+2,669
+–35
+Adjusted EBIT
+1,645
+2,682
+–39
+Taxes (flat rate of 25% of EBIT)
+–433
+–667
+35
+ROCE 1) in %
+7.6
+13.1
+–5.5 pts
+Adjusted ROCE 2) in %
+7.2
+13.1
+–5.9 pts
+Total assets
+47,052
+45,321
+4
+Non-interest bearing liabilities
+of which liabilities from unused 
+flight documents
+5,183
+4,981
+4
+of which trade payables, other 
+current financial liabilities, other 
+current provisions
+6,751
+6,465
+4
+of which advance payments, 
+deferred income, other non-­
+financial liabilities
+3,714
+3,585
+4
+of which other non-interest 
+­bearing liabilities
+5,079
+5,826
+–13
+of which liquid funds
+8,488
+8,265
+Capital employed
+17,837
+16,199
+10
+Average capital employed
+17,018
+15,334
+11
+WACC in % 3)
+8.5
+8.1
+0.4 pts
+1)	 (EBIT –25% taxes on EBIT)/Average capital employed. 
+2)	
+ (Adjusted EBIT –25% taxes on Adjusted EBIT)/Average capital employed. 
+3)	
+ Internal management metric. Last year’s figures adjusted. 
+ 
+Sustainable value creation requires adequate profitability.  
+This will in turn provide scope for entrepreneurial freedom  
+and en­able key stakeholders – investors in particular – to 
+­participate in the Company’s success. 
+The Company’s profitability is measured on the basis of its 
+Adjusted EBIT margin, i.e. the ratio of Adjusted EBIT to reve-
+nue. Calculating the underlying Adjusted EBIT entails adjust-
+ing EBIT for write-downs and write-backs, earnings effects 
+from disposals of non-current assets, effects of pension plan 
+changes, restructuring expenses in the form of severance pay-
+ments, significant costs of legal procedures and company 
+transactions not arising in the normal course of business and 
+other material non-recurring expenses caused directly by 
+extraordinary external factors. 
+Adjustments were made in the reporting year, in particular due 
+to book gains from the sale of the AirPlus group, sale-and-
+lease-back transactions and impairment losses on equity in­­
+vestments and loans in the MRO segment and aircraft held 
+for sale. ↗ T022 Reconciliation of results.
+Adjusted EBIT came to EUR 1,645m in the 2024 financial year 
+(previous year: EUR 2,682m). The Adjusted EBIT margin was 
+therefore 4.4% (previous year: 7.6%). ↗ Earnings position.
+To increase future profitability the Group initiated comprehen-
+sive measures in 2024, such as a turnaround programme at 
+Lufthansa Airlines and a Group-wide efficiency programme.  
+In addition to the ongoing fleet renewal, the Lufthansa turn-
+around programme constitutes the main lever for improving 

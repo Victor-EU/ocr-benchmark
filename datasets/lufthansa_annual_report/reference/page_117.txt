@@ -1,0 +1,103 @@
+117
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+ESRS2 – General disclosures
+For 2024, the risks were initially identified and evaluated 
+within the relevant reporting and data collection processes, 
+and new IT risks were integrated within the scope of the 
+N-ICS. 
+The Lufthansa Group has established internal control pro-
+cesses in order to strive towards transparency and compliance 
+in the recording and processing of relevant data as part of its 
+sustainability reporting. The preparation of the content is done 
+in an iterative process where the texts and accuracy of the 
+disclosures are reviewed for accuracy. The control processes 
+include agreements with the departments where topic-specific 
+content is developed and coordinated. The results are then 
+consolidated, evaluated and checked for accuracy and compliance 
+in meetings between the committee heads. After various 
+agreements between the committees, heads of corporate 
+functions and iterative adjustment processes, the final sus-
+tainability report is accepted by the Executive Board and 
+Supervisory Board. This multi-stage process aims to ensure 
+that the report is complete and meets the Lufthansa Group’s 
+requirements when it is published. 
+Outlook: sustainability risks become part of the ERM
+From 2025, further ESG-risks will become part of the regular 
+ERM risk assessment process. Depending on the risk assess-
+ment, these risks will be transferred to the N-ICS and subjected 
+to regular supervisory monitoring. The N-ICS is based on the 
+existing financial ICS and generally follows a lifecycle as 
+described below: 
+The Lufthansa Group N-ICS lifecycle involves an annual risk 
+assessment to identify relevant risks of material misinforma-
+tion in the sustainability reporting on the basis of materiality, 
+process complexity and probability of error. The annual risk 
+assessment process focuses in particular on risks within the 
+data collection and reporting processes, as well as risks 
+­connected with IT systems relevant to reporting. The N-ICS is 
+adapted based on the results of the annual risk assessment. 
+The N-ICS lifecycle is fully depicted in the relevant software 
+solution. Material risks were identified through the data col-
+lection and reporting processes. Material risks in the reporting 
+relate to incompleteness or inaccuracies in the report, as well 
+as approvals that have not yet been obtained. In terms of data 
+collection, the material risks relate to incomplete or erroneous 
+collection or aggregation of data. In order to reduce these 
+risks, appropriate review and approval control processes have 
+been designed and implemented for the data collection and 
+reporting process. 
+All components of the N-ICS framework will be subject to 
+regular supervisory checks in the form of an ICS audit. An 
+annual audit plan is established that takes into account the 
+priority and critical nature of the processes or data points. Any 
+instances of limited effectiveness are documented as to-dos 
+with defined responsibilities and deadlines. The companies 
+are responsible for putting this into practice. These activities 
+are monitored at the level of the company and the Group. 
+For the 2024 reporting year, a report on the efficacy of the 
+ICS was primarily issued for the financial ICS. From 2025, the 
+Corporate Internal Control System department will issue a 
+joint report for the financial ICS and N-ICS in the first quarter 
+of the subsequent year. The report provides information to the 
+Executive Board and the Supervisory Board’s Audit Commit-
+tee about the results of the effectiveness testing and the 
+activities still to be completed from the previous reporting 
+period. At a local level, the company’s ICS Officer is responsi-
+ble for internal reporting within the relevant company. The 
+internal reporting provides information to the legal represent-
+atives and the local Supervisory Board about the effective-
+ness of the N-ICS and the activities still to be completed from 
+the previous reporting period. Ideally, this is done in the first 
+quarter of the subsequent year – but this may vary from com-
+pany to company. 
+Strategy
+SBM-1 – Strategy, business model and value chain
+Core elements of the general corporate strategy have an 
+impact on sustainability-related aspects
+The Lufthansa Group offers its customers short-haul, 
+medium-­haul and long-haul flights worldwide. These are 
+­primarily provided by its five biggest passenger airlines, 
+Lufthansa Airlines, SWISS, Austrian Airlines, Brussels Airlines 
+and Eurowings. Customers can also use the services of 
+Lufthansa Cargo to transport goods around the world. Finally, 
+the Lufthansa Group portfolio includes the technical mainte-
+nance of aircraft by Lufthansa Technik and other industrial IT 
+solutions. The Lufthansa Group expanded its product portfolio 
+in 2023 with Green Fares, which enable customers to reduce 
+their flight-related carbon emissions and offset the remaining 
+carbon emissions – thus aiming to achieve higher efficiency in 
+the use of energy and resources. It will also expand its portfo-
+lio of passenger airlines by acquiring a stake in ITA Airways. 
+The Lufthansa Group offers its products and services both to 
+private customers and to corporate customers and is active 
+around the globe. Its multi-hub strategy offers customers of 
+its passenger airlines an extensive route network with the 
+corresponding flexibility in travel. The Eurowings business, 
+by contrast, is focused exclusively on point-to-point traffic 
+on European short-haul and medium-haul routes. 

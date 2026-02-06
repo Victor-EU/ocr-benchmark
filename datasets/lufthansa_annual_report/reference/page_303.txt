@@ -1,0 +1,269 @@
+303
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the segment reporting
+T162	 SEGMENT INFORMATION FOR THE 2024 REPORTING SEGMENTS
+Passenger 
+Airlines
+Logistics
+MRO
+Total reportable 
+operating 
+­segments
+Additional 
+­Businesses and 
+Group Functions
+Reconciliation
+Group 5)
+in €m
+Not allocated
+Consolidation
+External revenue
+28,905
+3,213
+5,036
+37,154
+427
+–
+–
+37,581
+of which traffic revenue
+27,869
+3,054
+–
+30,923
+1
+515
+–
+31,439
+Inter-segment revenue
+785
+50
+2,405
+3,240
+518
+–
+–3,758
+–
+Total revenue
+29,690
+3,263
+7,441
+40,394
+945
+–
+–3,758
+37,581
+Other operating income
+992
+93
+477
+1,562
+2,285
+–
+–886
+2,961
+Total operating income
+30,682
+3,356
+7,918
+41,956
+3,230
+–
+–4,644
+40,542
+Operating expenses
+29,722
+3,147
+7,292
+40,161
+3,465
+–
+–4,529
+39,097
+of which cost of materials and services
+17,761
+2,241
+4,525
+24,527
+450
+–
+–2,584
+22,393
+of which staff costs
+5,997
+443
+1,700
+8,140
+854
+–
+–2
+8,992
+of which depreciation and amortisation
+1,836
+198
+155
+2,189
+104
+–
+44
+2,337
+of which other expenses
+4,128
+265
+912
+5,305
+2,057
+–
+–1,987
+5,375
+Results of equity investments 1)
+86
+42
+9
+137
+62
+–
+1
+200
+of which result of investments accounted for using the equity method
+88
+8
+–11
+85
+12
+–
+–
+97
+Adjusted EBIT 2)
+1,046
+251
+635
+1,932
+–173
+–
+–114
+1,645
+Reconciliation items
+70
+1
+–51
+20
+65
+–
+1
+86
+Impairment losses/gains
+–11
+–
+–27
+–38
+–
+–
+–
+–38
+Effects from pension provisions and restructuring
+–17
+–1
+–9
+–27
+–18
+–
+1
+–44
+Earnings from asset disposal
+94
+–
+1
+95
+96
+–
+1
+192
+Other reconciliation items
+4
+2
+–16
+–10
+–13
+–
+–1
+–24
+EBIT
+1,116
+252
+584
+1,952
+–108
+–
+–113
+1,731
+Other financial result
+–155
+Profit/loss before income taxes
+1,576
+Capital employed 3)
+9,823
+2,271
+4,650
+16,744
+1,334
+–
+–241
+17,837
+of which from investments accounted for using the equity method
+386
+44
+163
+593
+4
+–
+–
+597
+Segment capital expenditure 4)
+3,275
+149
+206
+3,630
+169
+–
+20
+3,819
+of which from investments accounted for using the equity method
+–
+–
+22
+22
+–
+–
+–
+22
+Employees at end of period
+65,172
+4,261
+24,499
+93,932
+7,777
+–
+–
+101,709
+Average number of employees
+63,952
+4,223
+23,789
+91,964
+8,326
+–
+–
+100,290
+1)	 The result from equity investments does not include impairment losses on the carrying amounts of investments accounted for using the equity method. 
+2)	 For the reconciliation from Adjusted EBIT to EBIT, see ↗ T022 in the Group management report.  
+3)	 The capital employed results from total assets adjusted for non-operating items (deferred taxes, positive market values, derivatives), less specific non-interest bearing liabilities (including trade payables and other liabilities and from unused flight documents)  
+and less cash and cash equivalents.
+4)	 Capital expenditure on intangible assets, property, plant and equipment, and loans and equity interests in companies. Capital expenditure is shown without capitalised borrowing costs. 
+5)	 Figures show continuing operations.

@@ -1,0 +1,295 @@
+271
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+18.	 Other intangible assets
+T114	 OTHER INTANGIBLE ASSETS
+in €m
+Concessions, 
+industrial 
+property rights 
+and similarrights 
+and licences 
+to such rights 
+and assets
+Internally 
+­developed 
+­software
+Advance 
+­payments and 
+plant under 
+construction
+Total
+Acquisition costs as of 1 Jan 2023
+1,522
+212
+123
+1,857
+Accumulated amortisation and 
+­impairment
+–1,271
+–196
+–17
+–1,484
+Carrying amount 1 Jan 2023
+251
+16
+106
+373
+Currency translation differences
+4
+–
+–
+4
+Additions due to changes in consolidation
+–
+–
+–
+–
+Additions
+49
+–
+56
+105
+Reclassifications
+52
+3
+–57
+–2
+Disposals due to changes in consolidation
+–
+–
+–
+–
+Disposals
+–
+–
+–
+–
+Reclassifications to assets held for sale
+–37
+–6
+–3
+–46
+Amortisation and impairment
+–85
+–9
+–7
+–101
+Reversals of impairment losses
+–
+–
+–
+–
+Carrying amount 31 Dec 2023
+234
+4
+95
+333
+Acquisitions costs as of 1 Jan 2024
+1,430
+184
+105
+1,719
+Accumulated amortisation and 
+­impairment
+–1,196
+–180
+–10
+–1,386
+Carrying amount 1 Jan 2024
+234
+4
+95
+333
+Currency translation differences
+–1
+–
+–
+–1
+Additions due to changes in consolidation
+–
+–
+–
+–
+Additions
+18
+3
+65
+86
+Reclassifications
+12
+7
+–18
+1
+Disposals due to changes in consolidation
+–
+–
+–
+–
+Disposals
+–1
+–
+–9
+–10
+Reclassifications to assets held for sale
+–2
+–
+–
+–2
+Amortisation and impairment
+–80
+–6
+–
+–86
+Reversals of impairment losses
+–
+–
+–
+–
+Carrying amount 31 Dec 2024
+180
+8
+133
+321
+Acquisition costs as of 31 Dec 2024
+1,448
+193
+143
+1,784
+Accumulated amortisation and 
+­impairment
+–1,268
+–185
+–10
+–1,463
+Non-capitalised research and development costs for intangible assets of EUR 54m (previous 
+year: EUR 56m) were incurred in the period. Firm orders have been placed for intangible assets 
+worth EUR 3m (previous year: EUR 1m), but these are not yet at the economic disposal of the 
+Lufthansa Group.
+19.	 Aircraft and reserve engines including right-of-use assets
+T115	 AIRCRAFT AND RESERVE ENGINES INCLUDING RIGHT-OF-USE ASSETS
+in €m
+Aircraft and reserve 
+engines
+Advance payments for 
+aircraft and reserve 
+engines
+Total
+Acquisition costs as of 1 Jan 2023
+32,791
+2,815
+35,606
+Accumulated depreciation and impairment
+–19,712
+–4
+–19,716
+Carrying amount 1 Jan 2023
+13,079
+2,811
+15,890
+Currency translation differences
+132
+13
+145
+Additions due to changes in consolidation
+–
+–
+–
+Additions
+2,128
+1,661
+3,789
+Reclassifications
+265
+–272
+–7
+Disposals due to changes in consolidation
+–
+–
+–
+Disposals
+–494
+–95
+–589
+Reclassifications to assets held for sale
+–
+–
+–
+Depreciation and impairment
+–1,764
+–
+–1,764
+Reversals of impairment losses
+–
+–
+–
+Carrying amount 31 Dec 2023
+13,346
+4,118
+17,464
+Acquisitions costs as of 1 Jan 2024
+34,249
+4,122
+38,371
+Accumulated depreciation and impairment
+–20,903
+–4
+–20,907
+Carrying amount 1 Jan 2024
+13,346
+4,118
+17,464
+Currency translation differences
+–13
+–2
+–15
+Additions due to changes in consolidation
+–
+–
+–
+Additions
+2,723
+1,200
+3,923
+Reclassifications
+645
+–645
+–
+Disposals due to changes in consolidation
+–
+–
+–
+Disposals
+–78
+–1
+–79
+Reclassifications to assets held for sale
+–584
+–1
+–585
+Depreciation and impairment
+–1,880
+–
+–1,880
+Reversals of impairment losses
+–
+–
+–
+Carrying amount 31 Dec 2024
+14,159
+4,669
+18,828
+Acquisition costs as of 31 Dec 2024
+36,225
+4,672
+40,897
+Accumulated depreciation and impairment
+–22,066
+–3
+–22,069

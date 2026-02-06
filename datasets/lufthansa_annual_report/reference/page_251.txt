@@ -1,0 +1,64 @@
+251
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+When assets are sold or scrapped, the difference between the net proceeds and the net carry-
+ing amount of the assets is recognised as a gain or loss in other operating income or expenses, 
+respectively.
+In addition to the impairment tests for goodwill, slots and brands, individual items of property, 
+plant and equipment and intangible assets are also tested for impairment if they are no longer 
+intended for future use, either because they are damaged, retired or earmarked for sale. In 
+this case, the assets are measured individually in line with the applicable standard (impairment 
+to scrap value, or disposal proceeds less costs to sell). When commercial aircraft are held for 
+service in the Lufthansa Group fleet and there is no immediate intention to sell them, they are 
+combined with the assets of the respective operating unit for the purposes of impairment 
+­testing. The smallest separable CGU in the passenger business is the airlines’ flight operations 
+(e.g. Lufthansa Airlines, SWISS). For the MRO segment, it is the entire MRO operation 
+because of the alliance effects between the MRO business units. The Logistics segment also 
+comprises a single CGU.
+Impairment losses on intangible assets and property, plant and equipment
+The Lufthansa Group tests intangible assets and property, plant and equipment for impairment 
+where events or changes in circumstances indicate that their carrying amounts exceed their 
+“recoverable amount”. The recoverable amount is defined as the higher of an asset’s fair value 
+less costs to sell and the present value of the estimated net future cash flows from continued 
+use of the asset (value in use). Fair value less costs to sell is derived from recently observed 
+market transactions (insofar as they are available) or, in the case of aircraft, from general external 
+information on current market prices. If the recoverable amount for an asset is less than its 
+carrying amount, impairment losses are recognised on the reporting date in addition to depre-
+ciation and amortisation.
+If it is impossible to forecast an expected cash inflow for an individual asset, the cash inflow 
+will be estimated for the next larger group of assets to which cash inflows largely independent 
+of the cash inflows of other assets or groups of assets can be attributed. The calculated stream 
+of cash flows is discounted at an interest rate reflecting the risk involved, with the recoverable 
+amount allocated to the individual assets in proportion to their respective carrying amounts.
+If the reason for an impairment loss recognised in previous years should cease to exist wholly 
+or in part in subsequent periods, the impairment loss is reversed up to the carried forward acqui-
+sition or production costs.
+Repairable spare parts for aircraft
+Spare parts for aircraft which can be regularly repaired on a cost-effective basis are allocated 
+to non-current assets as repairable spare parts.
+The MRO business segment accounts for most of the Group’s repairable spare parts. They 
+are replaced and repaired on an ongoing basis to carry out customer orders and for the Group’s 
+own purposes, and are held in stock to support the Group’s long-term business. The Group’s 
+airlines directly stockpile additional repairable spare parts.
+MRO spare parts and spare parts held by the airlines are both measured at cost less depre­
+ciation. Material in the MRO business segment is depreciated over five to 20 years, depending 
+on the expected useful life of the corresponding aircraft model. Material directly stockpiled 
+by the airlines is depreciated in line with the expected end of the useful life of the respective 
+fleet model and thus their expected remaining useful lives. The rolling average prices of 
+­materials are the starting point for the depreciated carrying amounts.
+Leases 
+The Lufthansa Group is a lessee for certain assets, and property and aircraft in particular. In 
+terms of property, the Group mainly leases airport infrastructure, including hangars, parking and 
+handling spaces, lounges and offices. It also leases other office buildings as well as produc-
+tion and warehouse spaces. In addition, the Group uses aircraft and other operating and office 
+equipment on the basis of leases. To the extent that these contracts include payments for 
+­non-leased components, they are not included when accounting for the right-of-use asset. The 
+Lufthansa Group assesses whether the contract contains a lease at the start of the contract 
+in accordance with IFRS 16, i.e. if the contract conveys the right to control the use of an identified 
+asset for a period of time in exchange for consideration. 

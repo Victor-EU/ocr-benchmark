@@ -1,0 +1,137 @@
+314
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+Principles of the hedging policy
+As an aviation group with worldwide operations, the Lufthansa Group is exposed to exchange 
+rate, interest rate and fuel price movement risks, as well as to credit and liquidity risks. Limiting 
+these risks by means of systematic financial management is part of Company policy.
+Market risk
+The major market and price risks to which the Lufthansa Group is exposed are exchange rate 
+fluctuations between the euro and other currencies, interest rate fluctuations in international 
+money and capital markets, and price fluctuations in the crude oil and oil products markets. 
+The hedging policy for limiting these risks is laid down by the Executive Board and documented 
+by internal Group guidelines. It also provides for the use of financial derivatives. The corre-
+sponding financial transactions are concluded only with first-rate counterparties.
+Foreign exchange risk
+For US dollars, the Lufthansa Group is in a net payer position as regards currency risks from 
+its operating business, since fuel payments are dollar-denominated. There is always a net surplus 
+for other currencies. This is especially true of the Chinese renminbi, the British pound sterling, 
+the Japanese yen and the Indian rupee. Depending on market liquidity, currency risks from pro-
+jected operational exposure are hedged gradually over a period of 24 months by means of 
+forward contracts, which are accounted for as cash flow hedges. At the end of the 2024 financial 
+year, the exposure from operations for the next 24 months was as shown in Table T176. 
+T176	 CURRENCY EXPOSURE, AS OF 2024
+in millions 
+USD
+CNY
+JPY
+GBP
+INR
+Exposure (currency)
+–9,168
+9,869
+145,046
+892
+76,245
+Exposure (EUR at spot rate)
+–8,821
+1,301
+888
+1,077
+858
+Hedges (currency)
+2,662
+–2,906
+–44,521
+–290
+–13,266
+Hedge ratio
+29%
+29%
+31%
+33%
+17%
+Hedging rate
+1.11
+7.73
+155.71
+0.87
+93.10
+50% of currency risks from capital expenditure on aircraft are generally hedged immediately 
+after the contract is signed. The hedging level is reviewed and increased, where necessary, if, 
+over the lifetime of the contract, the exchange rate moves significantly above or below that 
+used to calculate the investment. In the last 24 months before payment, the hedging level is 
+increased in half-yearly steps of 10%, reaching 90% by the end. These investment hedges are 
+therefore also accounted for as cash flow hedges. Capital expenditure on aircraft takes place in 
+US dollars and is hedged in euros or in Swiss francs, depending on the functional currency of 
+the Group company making the purchase. There was no exposure to the Swiss franc as of the 
+reporting date.
+US dollar exposure for capital expenditure as of year-end 2024 was as shown in Table T177, 
+broken down by the hedged currency:
+T177	 USD INVESTMENT EXPOSURE, HEDGED IN EUR
+in millions 
+2025
+2026
+2027
+2028
+2029
+2030
+2031
+2032
+2033
+Exposure from net capital expenditure (USD)
+–4,639
+–3,796
+–2,794
+–2,196
+–1,820
+–1,524
+–652
+–87
+–
+Exposure from net capital expenditure (EUR at spot rate)
+–4,464
+–3,653
+–2,688
+–2,113
+–1,751
+–1,466
+–627
+–84
+–
+Hedges (USD)
+4,079
+2,765
+1,849
+1,314
+936
+804
+326
+44
+–
+Hedge ratio
+88%
+73%
+66%
+60%
+51%
+53%
+50%
+50%
+–
+Hedging rate EUR/USD
+1.18
+1.20
+1.21
+1.17
+1.17
+1.17
+1.19
+1.21
+–

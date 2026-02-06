@@ -1,0 +1,296 @@
+287
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+T141	 PERFORMANCE OBLIGATIONS TO EMPLOYEES
+in €m
+2024
+2023
+Defined- 
+benefit 
+obligations 
+(DBO)
+Fair value of 
+plan assets
+Total
+Effect of 
+asset ceiling
+Net carrying 
+amount for 
+defined- 
+benefit 
+obligations
+Defined- 
+benefit 
+obligations 
+(DBO)
+Fair value of 
+plan assets
+Total
+Effect of 
+asset ceiling
+Net carrying 
+amount for 
+defined- 
+benefit 
+obligations
+Opening balance as of 1 Jan
+19,737
+–17,159
+2,578
+105
+2,683
+17,390
+–15,957
+1,433
+560
+1,993
+Current service costs
+535
+–
+535
+–
+535
+452
+–
+452
+–
+452
+Past service cost/effects of curtailments
+22
+–
+22
+–
+22
+24
+–
+24
+–
+24
+Interest expenses/interest income
+619
+–525
+94
+1
+95
+665
+–599
+66
+12
+78
+Total amount recognised in profit and loss
+1,176
+–525
+651
+1
+652
+1,141
+–599
+542
+12
+554
+Actuarial gains/losses from changes in financial assumptions
+198
+–
+198
+–
+198
+1,431
+–
+1,431
+–
+1,431
+Actuarial gains/losses from changes in demographic assumptions
+4
+–
+4
+–
+4
+–12
+–
+–12
+–
+–12
+Gains/losses from experience adjustments
+296
+–
+296
+–
+296
+231
+–
+231
+–
+231
+Performance of plan assets, without amounts included in interest
+–
+–680
+–680
+5
+–675
+–
+–509
+–509
+–479
+–988
+Total amount recognised in other comprehensive income
+498
+–680
+–182
+5
+–177
+1,650
+–509
+1,141
+–479
+662
+Plan contributions – employees
+168
+–168
+–
+–
+–
+160
+–157
+3
+–
+3
+Plan contributions – employers
+–
+–417
+–417
+–
+–417
+–
+–476
+–476
+–
+–476
+Pension payments
+–669
+518
+–151
+–
+–151
+–662
+630
+–32
+–
+–32
+Settlement payments
+–3
+1
+–2
+–
+–2
+–
+–
+–
+–
+–
+Total amount recognised in the Group cash flow statement
+–504
+–66
+–570
+–
+–570
+–502
+–3
+–505
+–
+–505
+Currency translation differences
+–34
+32
+–2
+–1
+–3
+226
+–240
+–14
+12
+–2
+Changes in the group of consolidated companies
+–12
+4
+–8
+–
+–8
+–169
+147
+–22
+–
+–22
+Other/reclassifications
+1
+–2
+–1
+–
+–1
+1
+2
+3
+–
+3
+Closing balance as of 31 Dec
+20,862
+–18,396
+2,466
+110
+2,576
+19,737
+–17,159
+2,578
+105
+2,683
+of which pension provisions
+–
+–
+–
+–
+2,692
+–
+–
+–
+–
+2,895
+of which present value of non-funded pension obligations
+–
+–
+–
+–
+292
+–
+–
+–
+–
+263
+of which shown under liabilities for disposal
+–
+–
+–
+–
+–
+12
+–4
+8
+–
+8
+of which pension assets
+–
+–
+–
+–
+116
+–
+–
+–
+–
+220
+Interest expenses on pension provisions and interest income on plan assets are shown in the 
+financial result. The current service cost and past service cost are recognised in staff costs.

@@ -1,0 +1,143 @@
+180
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 12 
+Emissions from the dis-
+posal and treatment of 
+sold products using dif-
+ferent methods of waste 
+disposal and treatment 
+(End-of-life treatment of 
+sold products)
+Transport services are the core business activity of the Lufthansa 
+Group. The Lufthansa Group does not sell any products that cause 
+emissions after use that would make a material contribution to the 
+Scope 3 emissions. This category is therefore not material for the 
+Lufthansa Group and the emissions are not calculated.
+n/a
+n/a
+n/a
+n/a
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 13 
+Emissions from the opera-
+tion of assets that the 
+company leases to others 
+(Downstream leased 
+assets)
+Total emissions calculated from the number of flights leased by 
+Lufthansa Group airlines to external airlines, the amount of kerosene 
+consumed and the corresponding emissions factor for kerosene 
+Information on GHG emissions from aircraft leased by Lufthansa 
+Group airlines is collected from internal flight operations data, similar 
+to Scope 1 emissions.
+As information on emissions resulting 
+from leased aircraft is collected in a 
+similar way to Scope 1 emissions, there is 
+only low measurement uncertainty here
+High
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 14 
+Emissions from franchise 
+operations (Franchises)
+This category is not material for the Lufthansa Group; the emissions 
+are therefore not calculated.
+n/a
+n/a
+n/a
+n/a
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 15 
+Emissions from capital 
+expenditure, including 
+equity investments, loans, 
+project finance, managed 
+investments and cus-
+tomer services (Invest-
+ments)
+Total emissions calculated from the proportional Scope 1 and Scope 2 
+emissions of the joint ventures and other non-consolidated Lufthansa 
+Group equity investments. 
+To calculate the emissions attributable to Lufthansa Group invest-
+ments, the Lufthansa Group’s extent of operational control (in per-
+centage terms) of the joint ventures and other non-consolidated 
+equity investments is used. The energy consumption is calculated in 
+a similar way to the methodologies described under Paragraphs 37 
+and 38.
+In principle, a potential measurement 
+uncertainty arises from the collection of 
+the energy data. See also Paragraphs 37 
+and 38
+High
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Total Scope 3 emissions
+Total emissions from the following categories: 
+1. Purchased goods and services 
+2. Capital goods 
+3. Fuel- and energy-related activities 
+4. Upstream transportation and distribution 
+5. Waste generated in operations 
+6. Business travel 
+7. Employee commuting 
+9. Downstream transportation and distribution 
+13. Downstream leased assets 
+15. Investments 
+The percentage of primary data used for all Scope 3 emissions is 
+89.47%. The detailed methodology is also described under the indi-
+vidual categories.
+See individual categories
+See individ-
+ual catego-
+ries.
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+(continued)

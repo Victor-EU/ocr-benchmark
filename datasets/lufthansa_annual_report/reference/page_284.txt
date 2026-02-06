@@ -1,0 +1,72 @@
+284
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+In the Company retirement benefit scheme for ground, cabin and cockpit staff, the obligations 
+from the capital market-oriented components are recognised at the fair value of the correspond-
+ing assets, insofar as the assets exceed the minimum guaranteed amount. Otherwise, they are 
+measured at the accumulated guaranteed contributions, discounted from the retirement date 
+to the valuation date. Plan assets and benefit obligations are presented on a net basis. The 
+service cost corresponds to the employer contributions credited to the contribution accounts.
+Defined-benefit Company pension schemes and transitional pension arrangements for Germany 
+are funded by plan assets, while amounts that have not yet been funded are covered by pension 
+provisions.
+To fund and secure future pension payments and fully finance pension obligations, the 
+Company employs trust arrangements in the form of a two-tiered bilateral contractual trust 
+arrangement (CTA).
+Lufthansa Pension Trust e.V. is the primary asset trustee securing the remaining traditional 
+defined benefit plan components. It is a separate legal entity and is subject to German regulatory 
+requirements. Deutsche Lufthansa AG and the trustees/other trustors agree on contributions 
+and, if such a contribution is determined, make a payment to Lufthansa Pension Trust e.V. 
+Deutsche Lufthansa AG and its subsidiaries Lufthansa Technik AG and Lufthansa Cargo AG are 
+parties to the contractual trust arrangement. The trust assets are largely held by a Maltese 
+corporate vehicle. The Investment Board of Lufthansa Malta Pension Holding decides on the 
+fund’s asset allocation. The asset management itself is delegated to fund management 
+companies, who invest the assets in accordance with the general investment principles defined 
+by the Investment Board.
+Assets to defined contribution fund pension obligations for other German subsidiaries have 
+been invested with Deutsche Treuinvest Stiftung with the same investment strategy.
+The assets covering pension obligations under the defined contribution plans with guaranteed 
+contributions are also managed under a contractual trust arrangement by Deutsche Treuinvest 
+Stiftung as trustee. Capital is invested in what are known as age group funds, whose investment 
+strategy is based on a life cycle model. As employees get older, less and less is invested in asset 
+classes with a higher risk-return profile and a greater percentage in more conservative asset 
+classes. The Company has set up an Investment Committee that is responsible for defining and 
+monitoring the investment strategy, e.g. how the age group funds are composed and how the 
+asset allocation changes over time.
+There are no minimum funding requirements in Germany. The pension contributions for 
+employees calculated in the financial year were transferred in full to the plan assets. A total of 
+EUR 325m (previous year: EUR 420m) was withdrawn from the plan assets for German 
+­pension obligations to cover pension payments made during the current financial year.
+Switzerland
+Pension obligations in Switzerland are largely based on statutory obligations. The retirement 
+benefits are funded via pension funds. In addition to retirement benefits, the plans cover dis-
+ability and surviving dependant persons’ benefits. Beneficiaries can choose between an annuity 
+and a lump sum payment. The retirement age for the plans generally lies between 58 and 65 years. 
+Contributions to the pension funds are made by employers and employees; the Company 
+­contributions must be at least equal to the employee contributions defined in the terms of the 
+plan. Contributions are deducted from the qualifying salary according to a sliding scale. If there 
+is a deficit of plan assets, employer and employee contributions can be increased, a lower return 
+can be determined or other steps permissible by law can be taken. The decision is taken by 
+the trustees of the pension fund concerned. The trustees’ strategies for making good a deficit 
+are based on the report by a pension fund expert and must be presented to the regulatory 
+authority. The approval of the authority is not required, however. 
+Austria
+The pension obligations for employees of Austrian Airlines AG are mostly on a defined contri-
+bution basis and have been outsourced to a pension fund. They consist of retirement, occupa-
+tional disability and surviving dependant persons’ benefits. 
+Obligations under defined benefit plans at Austrian Airlines AG relate to former directors and 
+Executive Board members and others already receiving their pensions. Obligations under defined 
+benefit plans for ground staff are now contribution-free and are determined by converting plan 
+assets into an annuity. As a result of a collective agreement and a legislative change in 2023, the 
+benefits provided by the pension fund will in future depend solely on the pension fund’s 
+investment performance. In this context, Austrian Airlines AG has committed to a final contri-
+bution to the pension fund, which will be paid in instalments until 2033. As of the reporting 
+date, outstanding payments had a present value of EUR 32m. The pension obligation and the 
+associated plan assets will be derecognised when the final instalment is paid.
+There are also entitlements to severance payments when employment comes to an end.

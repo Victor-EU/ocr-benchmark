@@ -1,0 +1,105 @@
+282
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The balance sheet ratios for equity and debt were as follows as of 31 December 2024 and 2023:
+T136	 SHAREHOLDERS’ EQUITY AND LIABILITIES
+31 Dec 2024
+31 Dec 2023
+in €m
+in % 
+of total assets
+in €m
+in % 
+of total assets
+Shareholders’ equity
+11,594
+24.64
+9,709
+21.42
+Liabilities
+35,458
+75.36
+35,612
+78.58
+Total capital
+47,052
+100.0
+45,321
+100.0
+In the 2024 financial year, the equity ratio went up by 3.22 percentage points to 24.64%, 
+­particularly due to the positive consolidated net income.
+Deutsche Lufthansa AG’s Articles of Association do not stipulate any capital requirements.
+34.	 Reserves
+Capital reserves only include the share premium paid on capital increases and a convertible 
+bond that was redeemed in full in previous years. The other reserves consist of other retained 
+earnings.
+The following table shows changes in other neutral reserves in the 2024 financial year:
+T137	 NOTES ON OTHER COMPREHENSIVE INCOME
+in €m
+2024
+2023
+Differences from currency translation
+35
+270
+Profit/loss for the period
+32
+92
+Less reclassification adjustments recognised in profit or loss
+3
+178
+Subsequent measurement of financial assets and liabilities at fair value  
+(with recycling)
+19
+18
+Subsequent measurement of financial assets at fair value (without recycling)
+1
+5
+Profit/loss for the period
+20
+23
+Less reclassification adjustments recognised in profit or loss
+–
+–
+Subsequent measurement of hedges – cash flow hedge reserve
+1,048
+–234
+Subsequent measurement of hedges – costs of hedging
+–79
+–131
+Profit/loss for the period
+975
+–300
+Less reclassification adjustments recognised in profit or loss
+–6
+–65
+Other comprehensive income from financial investments accounted for using 
+the equity method
+13
+–7
+Profit/loss for the period – reclassifiable
+13
+–7
+Profit/loss for the period – non-reclassifiable
+–
+–
+Revaluation of defined-benefit pension plans
+177
+–665
+Other expenses and income recognised directly in equity (with recycling)
+3
+–
+Other expenses and income recognised directly in equity (without recycling)
+–4
+8
+Income taxes on items in other comprehensive income
+–170
+389
+Other comprehensive income after income taxes
+1,043
+–347

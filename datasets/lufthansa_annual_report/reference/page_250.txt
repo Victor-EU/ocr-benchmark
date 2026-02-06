@@ -1,0 +1,138 @@
+250
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+The most important exchange rates used in the consolidated financial statements have devel-
+oped in relation to the euro as follows:
+T093	 EXCHANGE RATES
+2024
+2023
+Balance sheet 
+exchange rate
+Income 
+statement 
+average rate
+Balance sheet 
+exchange rate
+Income 
+statement 
+average rate
+AUD
+0.59900
+0.61056
+0.61779
+0.61193
+CAD
+0.67003
+0.67558
+0.68433
+0.68364
+CHF
+1.06291
+1.04702
+1.07697
+1.02664
+CNY
+0.13181
+0.12815
+0.12727
+0.13023
+GBP
+1.20690
+1.18181
+1.15351
+1.14855
+HKD
+0.12391
+0.11814
+0.11571
+0.11799
+INR
+0.01125
+0.01103
+0.01086
+0.01120
+JPY
+0.00612
+0.00608
+0.00642
+0.00656
+KRW
+0.00065
+0.00068
+0.00070
+0.00071
+NOK
+0.08481
+0.08603
+0.08935
+0.08733
+PLN
+0.23384
+0.23238
+0.23014
+0.21999
+SEK
+0.08727
+0.08746
+0.09004
+0.08701
+USD
+0.96209
+0.92201
+0.90379
+0.92380
+The effects of intra-Group transactions are completely eliminated in the course of consoli­
+dation. Receivables and liabilities between consolidated companies are offset against one another, 
+with intra-Group provisions reversed through profit or loss. Intra-Group profits and losses in 
+non-current assets and inventories are eliminated – generally in connection with the internal resale 
+of aircraft and maintenance inspections. Intra-Group income is set off against the corres­
+ponding expenses. Tax accruals and deferrals are made as required by IAS 12 for temporary 
+differences arising from consolidation.
+Other intangible assets (except goodwill)
+Acquired intangible assets are shown at cost, while internally generated intangible assets 
+from which the Lufthansa Group expects to derive future benefit and which can be measured 
+reliably are capitalised at cost of production and amortised regularly using the straight-line 
+method over an estimated useful life. The cost of production includes all costs directly attribut-
+able to the production process, including borrowing costs as required under IAS 23, as well 
+as appropriate portions of production-related overheads.
+Intangible assets with an indefinite useful life are not amortised but, like goodwill, are sub-
+jected to regular annual impairment tests. These essentially include brands and resellable 
+­take-off and landing rights (slots) acquired individually or as part of company acquisitions. The 
+latter are generally allotted for an indefinite period, provided they are used regularly. 
+Property, plant and equipment
+Tangible assets used in business operations for longer than one year are valued at their 
+­acquisition or production cost less regular straight-line depreciation. The cost of production 
+includes all costs directly attributable to the manufacturing process as well as appropriate 
+­portions of production-related overheads. Borrowing costs closely linked to the financing of 
+the purchase or production of a qualifying asset are also capitalised.
+Key components of property, plant and equipment that have different useful lives are recognised 
+and depreciated separately. Seats and in-flight entertainment systems installed in commercial 
+aircraft are recognised separately. If costs are incurred in connection with regular extensive 
+maintenance work (e.g. overhauling aircraft and major engine overhauls), these costs are recognised 
+as a separate component provided they meet the criteria for recognition. The useful lives and 
+remaining carrying amounts of assets are reviewed regularly and adjusted as necessary in line with 
+the forecast.
+The following useful lives and residual carrying amounts are applied throughout the Group:
+T094	 USEFUL LIVES OF PROPERTY, PLANT AND EQUIPMENT
+Property, plant and equipment
+Useful life
+Buildings
+45 years
+New commercial aircraft and reserve engines
+20 years to a 
+residual value of 5%
+Separable aircraft components and major maintenance events
+3 to 8 years
+Technical equipment and machinery
+8 to 20 years
+Other equipment, operating and office equipment
+3 to 20 years
+Buildings, fixtures and fittings on rented premises depreciate according to the terms of the 
+leases or over a shorter useful life.
+Assets acquired second-hand are depreciated over their expected remaining useful life.

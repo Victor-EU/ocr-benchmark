@@ -1,0 +1,135 @@
+152
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+ESRS2 – General disclosures
+T056	 CALCULATION METHODS IN 2024 – GENERAL DISCLOSURES
+ESRS disclosure requirement
+Paragraph
+Data point/
+metric
+Basis for preparing and describing the parameters used, 
+description of the assumptions and methodology
+Sources of measurement uncertainty,  
+if applicable
+Resulting 
+level of 
+accuracy
+External  
+validation
+Planned measures for accuracy 
+improvement
+GOV-1 – The role of the administrative,  
+management and supervisory bodies
+21a
+Number of 
+executive 
+and non- 
+executive 
+members
+The database used is the list of Executive Board and 
+Supervisory Board members, which is presented in the 
+Qualification Matrix.
+Low uncertainty, as the data for the Execu-
+tive Board and Supervisory Board is stored 
+centrally and HR data is shown in the system.
+High
+None
+No further action needed
+GOV-1 – The role of the administrative,  
+management and supervisory bodies
+21d
+Percentage 
+by gender 
+and other 
+diversity 
+aspects
+The database used is the list of Executive Board and 
+Supervisory Board members, along with further personal 
+information.
+Low uncertainty, as the data for the Execu-
+tive Board and Supervisory Board is stored 
+centrally and HR data is shown in the system.
+High
+None
+No further action needed
+GOV-1 – The role of the administrative,  
+management and supervisory bodies
+21e
+Percentage 
+of independ-
+ent Board 
+members
+The database used is the list of Executive Board and 
+Supervisory Board members, which is presented in the 
+Qualification Matrix.
+Low uncertainty, as the data for the Execu-
+tive Board and Supervisory Board is stored 
+centrally and HR data is shown in the system.
+High
+None
+No further action needed
+GOV-3 – Integration of sustainability-­related 
+performance in incentive schemes
+29d
+Proportion of 
+variable 
+remuneration 
+dependent 
+on sustaina-
+bility-related 
+targets and/
+or impacts
+The database used is the approved remuneration agree-
+ment with regard to sustainability-related targets.
+Low uncertainty, as the contract data is 
+stored centrally and is shown in the systems.
+High
+None
+No further action needed
+SBM-1 – Strategy, business model and  
+value chain
+40a iii)
+Number of 
+employees 
+by geo-
+graphical 
+region
+Employee data collection for the Lufthansa Group, 
+assigned to deployment region for the individual legal 
+entities and/or business units. These figures relate to the 
+number of people. These figures relate to the end of the 
+year in each case (as of 31/12/2024).
+Low uncertainty, as HR data is recorded at 
+the individual company level
+High
+None
+No further action needed
+SBM-1 – Strategy, business model and  
+value chain
+40b
+Breakdown 
+of total 
+revenue by 
+ESRS sector
+This data is based on the Lufthansa Group’s financial 
+statements. Based on this data, this revenue is broken 
+down by ESRS sector/operating segment under IFRS 8.
+Low uncertainty, as financial data for the 
+individual companies is integrated into the 
+system and evaluated centrally for the annual 
+financial statements
+High
+Data from the 
+annual financial 
+statements 
+reviewed by EY  
+as part of the 
+audit of the 
+annual financial 
+statements.
+No further action needed

@@ -1,0 +1,99 @@
+310
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+The category “At fair value through profit or loss” includes derivatives that do not meet the 
+requirements for applying hedge accounting and are therefore accounted for as stand-alone deriv-
+atives. This category also includes equity instruments, consisting of money market funds and 
+equity investments, for which the instrument-specific option of fair value through other compre-
+hensive income without recycling has not been exercised. The debt instruments designated 
+as at fair value through other comprehensive income with recycling relate to the establishment 
+of bond positions as part of the investment of liquidity.
+Financial liabilities by measurement category
+Financial liabilities can be broken down into measurement categories with the following 
+­carrying amounts, whereby the “at fair value through profit or loss” category includes deriva-
+tives that do not meet the requirements for hedge accounting and are therefore recognised as 
+stand-alone derivatives. In addition, the instrument-specific option to designate the convert-
+ible bond issued in 2020 as at fair value through profit or loss was exercised; its fair value as of 
+the reporting date was EUR 600m. The total change of EUR -43m in the market value of the 
+convertible bond was therefore split into a credit risk-induced share of EUR 6m, which is 
+­recognised as an expense in other comprehensive income, and a price-induced share of 
+EUR 49m, which is recognised as income in the trading result. 
+T169	 FINANCIAL LIABILITIES IN THE BALANCE SHEET
+31 Dec 2024
+31 Dec 2023
+in €m
+Liabilities 
+at fair value 
+through profit or loss
+Derivative financial 
+instruments which 
+are an effective part 
+of a hedging 
+­relationship
+Other financial 
+liabilities at cost
+Total
+Liabilities 
+at fair value 
+through profit or loss
+Derivative financial 
+instruments which 
+are an effective part 
+of a hedging 
+­relationship
+Other financial 
+liabilities at cost
+Total
+Financial liabilities (not including IFRS 16 lease liabilities)
+600
+–
+10,737
+11,337
+643
+–
+10,733
+11,376
+Derivative financial instruments
+2
+602
+–
+604
+7
+751
+–
+758
+Trade payables
+–
+–
+4,472
+4,472
+–
+–
+4,125
+4,125
+Other financial liabilities
+–
+–
+1,570
+1,570
+–
+–
+1,835
+1,835
+Total
+602
+602
+16,779
+17,983
+650
+751
+16,693
+18,094
+The net result of the various categories of financial assets and liabilities is made up as shown in 
+Table T170.

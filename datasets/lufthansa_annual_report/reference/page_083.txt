@@ -1,0 +1,110 @@
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+083
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Opportunities and risk report
+Risks at an individual level
+Flight operations risks
+The airlines in the Lufthansa Group are exposed to potential 
+flight and technical operating risks. One of these is the risk of 
+not being able to carry out regular flight operations for technical 
+or external reasons. Another is the risk of an accident, with the 
+possibility of personal injuries and damage to property. This is 
+divided into environmental factors (for example, weather or 
+bird strike), technical factors (such as engine failure), organi-
+sational factors (for instance, contradictory instructions) and 
+the human factor.
+The companies in the Lufthansa Group search for these dangers 
+systematically and in a forward-looking manner in order to man-
+age the resulting risk by means of suitable countermeasures 
+and to increase the level of flight safety further. For example, 
+every single flight made by an airline in the Lufthansa Group is 
+routinely analysed using recorded telemetric data in order to 
+identify any peculiarities at an early stage and to act on them, 
+such as in the context of training courses. Other sources of 
+information, for example, accidents and hazardous situations 
+around the world that come to light, are also analysed and the 
+results integrated into prevention measures where relevant. 
+The established safety management systems are continuously 
+improved and refined with the aim of reducing the risk expo-
+sure of companies in the Lufthansa Group.
+Generally speaking, ongoing dialogue between the airlines in 
+the Lufthansa Group provides an opportunity to consolidate 
+the information gained in an operational setting and factor 
+it into the development of the corresponding standards. A 
+standardised platform for the analysis of flight data relevant 
+to flight safety is currently being implemented.
+Risks in connection with information security in flight opera-
+tions are also taken into account. This concerns the IT systems 
+on board and on the ground that are relevant to a flight event 
+and the associated data exchange processes; it applies both 
+to the Lufthansa Group’s own systems and processes and to 
+supplier processes and products. Information security require-
+ments with a potential impact on the safety of civil aviation 
+are described in new regulations (Part IS – Information Secu-
+rity). They take effect in the medium term and will be satisfied 
+in full by the Lufthansa Group companies.
+Cyber and IT risks
+Cyber risks are all risks to which computer and information 
+networks, ground and in-flight IT infrastructure as well as all 
+IT-enabled commercial and production processes are exposed 
+as a result of sabotage, espionage or other criminal acts. If 
+established security measures fail, the Lufthansa Group may 
+suffer reputational damage and be obliged to make payment 
+on the basis of contractual and statutory claims by customers, 
+contract partners and public authorities. A loss of income is 
+also conceivable if operating systems should fail.
+The business processes in the Lufthansa Group are supported 
+by IT components in virtually all areas. The use of IT inevitably 
+entails risks for the stability of business processes and for the 
+availability, confidentiality and integrity of information and 
+data. Such risks can ultimately not be fully eliminated.
+The number of cyberattacks continues to increase worldwide 
+and are becoming more professional. This is borne out by the 
+Group’s experience of security incidents and by information 
+from other companies and public agencies. At the same time, 
+the digitalisation of business processes in the Lufthansa 
+Group is increasing, meaning that the potential effects of 
+cyberattacks and the corresponding risk potential may also 
+continue to escalate.
+The Lufthansa Group monitors the IT security situation across 
+the Group, the industry, and worldwide on an ongoing basis. 
+On this basis, the Lufthansa Group takes various measures to 
+strengthen its IT security. Technological tools are continuously 
+refined to prevent and respond quickly to cyberattacks, pro-
+cesses are adapted to changing risk scenarios and the new 
+hybrid working practices, and awareness training is carried out 
+regularly to strengthen cyber resilience in the Lufthansa 
+Group. This also includes the mitigation of new risks arising 
+from the digitalisation of aircraft. In line with the current risk 
+assessment, measures have been and are defined in various 
+core areas of the Group that also include partners and provid-
+ers of the Lufthansa Group when they are implemented in the 
+IT systems and processes. The results of these actions are 
+already making a positive contribution to reducing risks. 
+The Lufthansa Group also monitors its own cybersecurity 
+­performance as well as that of the individual subsidiaries and 
+key service providers using an external, neutral cybersecurity 
+rating. This makes it possible to compare the Group’s security 
+level with that of other industry participants and sectors.
+IT risk and IT security processes are organised across seg-
+ments. The status of IT risks and IT security is compiled annu-
+ally, consolidated at Group level and discussed by the Risk 
+Management Committee of the Lufthansa Group. The 
+Lufthansa Group’s information security management system 
+(ISMS) for core processes (including passenger check-in, 
+­frequent flyer programme, Logistics, MRO and IT) is certified 
+in accordance with ISO 27001. The risk and security manage-
+ment systems and selected other measures are also reviewed 
+regularly by the Internal Audit department.
+The Lufthansa Group sources most of its IT infrastructure 
+from external service providers. The operational and commer-
+cial risks involved in this kind of outsourcing by nature are 
+assessed and managed on a continuous basis.
+Risks of breaching data protection regulations
+Protecting the privacy of its customers, employees, share-
+holders and suppliers is a subject that is important and 
+self-evident for the Lufthansa Group. With a view to meeting 

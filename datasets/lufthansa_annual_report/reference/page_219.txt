@@ -1,0 +1,122 @@
+219
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+S4 – Consumers and end-users
+T076	 CALCULATION METHODS IN 2024 – SOCIAL
+ESRS disclosure requirement
+Para-
+graph
+Data point/metric
+Basis for preparing and describing the parameters used, description  
+of the assumptions and methodology
+Sources of measurement  
+uncertainty, if applicable
+Resulting  
+accuracy level
+External 
+validation
+Planned actions to improve 
+accuracy, if applicable
+S1-17 – Incidents, complaints 
+and severe human rights 
+impacts 
+103a
+Total number of inci-
+dents of discrimination, 
+including harassment, 
+reported in the reporting 
+period
+The Human Rights Department collects and evaluates relevant data 
+across the Group using various communication and reporting systems. 
+These figures relate to the number of incidents as of the reporting date 
+(31.12.2024).
+Low uncertainty, as data is 
+directly captured through system 
+integration
+High
+None
+No further action needed
+S1-17 – Incidents, complaints 
+and severe human rights 
+impacts 
+103b
+Number of complaints 
+submitted through 
+channels for employees 
+(including grievance 
+mechanisms)
+The Human Rights Department collects and evaluates relevant data 
+across the Group using various communication and reporting systems. 
+These figures relate to the number of incidents as of the reporting date 
+(31.12.2024).
+Low uncertainty, as data is 
+directly captured through system 
+integration
+High
+None
+No further action needed
+S1-17 – Incidents, complaints 
+and severe human rights 
+impacts 
+103c
+Total amount of material 
+fines, penalties and 
+compensation for dam-
+ages as a result of 
+the incidents and com-
+plaints disclosed above
+Data collection based on information provided by individual legal entities. 
+Relevant terms have been centrally defined and standardised across the 
+Group to ensure consistent collection. Data collection includes both legal 
+disputes and other relevant matters assigned to specific legal entities.
+Low uncertainty, as legal notices 
+are addressed directly to individ-
+ual legal entities and collected 
+accordingly
+High
+None
+No further action needed
+S1-17 – Incidents, complaints 
+and severe human rights 
+impacts 
+104a
+Total number of severe 
+human rights incidents 
+related to the workforce
+The Human Rights Department collects and evaluates relevant data 
+across the Group using various communication and reporting systems. 
+These figures relate to the number of incidents as of the reporting date 
+(31.12.2024).
+Low uncertainty, as data is 
+directly captured through system 
+integration
+High
+None
+No further action needed
+S1-17 – Incidents, complaints 
+and severe human rights 
+impacts 
+104b
+Total amount of fines, 
+penalties and compen-
+sation for damages as a 
+result of severe human 
+rights incidents related 
+to the workforce
+Data collection based on information provided by individual legal entities. 
+Relevant terms have been centrally defined and standardised across the 
+Group to ensure consistent collection. Data collection includes both legal 
+disputes and other relevant matters assigned to specific legal entities.
+Low uncertainty, as legal notices 
+are addressed directly to individ-
+ual legal entities and collected 
+accordingly
+High
+None
+No further action needed
+(continued)

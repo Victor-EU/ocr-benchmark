@@ -1,0 +1,123 @@
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+075
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Opportunities and risk report
+Opportunities and risk management
+and effective management and monitoring instruments into 
+account. A methodological distinction is made between quali-
+tative and quantitative risks. Regardless of the risk type, 
+objective criteria or figures derived from past experience are 
+used for the evaluation wherever possible. Risk measurement 
+thus forms the basis for aggregating similar individual risks 
+into a consolidated risk. Suitable instruments for risk manage-
+ment are defined with the aim of proactively limiting the risk 
+position. Continuous risk monitoring identifies changes in 
+individual risks and any required adjustments to risk manage-
+ment at an early stage. Steps necessary to manage and moni-
+tor risks are initiated as required. Steps, in this sense, mean 
+clearly defined activities with a fixed duration, responsibility 
+and time frame, which serve to develop control instruments.
+Qualitative risks are mostly long-term developments with po­­
+ten­tially adverse consequences for the Lufthansa Group. As 
+concrete information is often not available, these risks cannot 
+or cannot yet be quantified. In the context of qualitative risks, 
+the risk management process involves a strategic approach to 
+uncertainty. In order to evaluate such risks as systematically 
+as possible in spite of this, estimates are made about their 
+significance and their magnitude. Significance describes the 
+potential impact of the individual risk – for example, on the 
+Group’s reputation, business model or earnings. The estimate 
+of magnitude assesses how pronounced or intense the signals 
+are that indicate a potential risk to the Lufthansa Group or a 
+specific company. Chart ↗ C21 Lufthansa risk evaluation for quali-
+tative and quantitative risks shows the different categories used.
+Quantitative risks are those whose potential effect on earn-
+ings can be estimated. A distinction is made between differ-
+ent probabilities of occurrence. The extent of loss is given as 
+the potential monetary impact on adjusted EBIT. Depending 
+on the type of risk, this may relate either to infrequent event 
+risks, such as an IT failure following a cyberattack, or to risks 
+arising from deviations from planned business developments, 
+due to fuel price volatility, for instance. Quantitative risks 
+therefore form the basis for the overarching verification of 
+potential deviations from plans and forecasts. The thresholds 
+for classifying the monetary Adjusted EBIT effect are defined 
+centrally and validated annually for the Lufthansa Group and 
+the Group companies according to standardised criteria.
+The individual qualitative and quantitative risks are divided 
+into classes A, B, C, D and other risks to assess their material-
+ity. In accordance with DRS 20, all quantitative A and B risks 
+as well as all qualitative A and B risks that are at least of a 
+“substantial” significance and a “high” magnitude count as 
+material risks for the Lufthansa Group. ↗ C21 Lufthansa risk 
+evaluation for qualitative and quantitative risks.
+Risks for the Lufthansa Group that meet this materiality crite-
+rion are presented in a table in the order of their significance 
+for the Lufthansa Group in the section ↗ Risks at an individual 
+level, and are described in detail below. In some cases, similar 
+risks are shown here in a more aggregated form than that 
+used for internal management purposes. Unless stated other-
+wise, all the operating segments in the Lufthansa Group are 
+exposed to a greater or lesser degree to the risks described.
+Description of risk-bearing capacity
+The Lufthansa Group’s risk management system includes a 
+concept for calculating its risk-bearing capacity. It entails 
+comparing an indicator of risk-bearing capacity based on 
+liquidity with the aggregated top risks per quarter in order to 
+ensure that sufficient funds are available to cover the risk. 
+­The top quantitative risks are weighted and aggregated on 
+the basis of the risk value. The top qualitative risks are also 
+factored into the measurement model and assessed on an 
+aggregate basis. This presentation is part of the quarterly 
+reporting to the Executive Board. This procedure is based on 
+the standard IDW 304 as amended.
+Use of the European Sustainability Reporting Standards in 
+risk management
+The Lufthansa Group changed the framework for its sustain-
+ability reporting to the European Sustainability Reporting 
+Standards (ESRS) in the 2024 financial year. By moving 
+from the Global Reporting Initiative (GRI) to the ESRS, the 
+Lufthansa Group meets the stricter regulatory requirements 
+and complies with the new European standards. The ESRS 
+framework requires detailed disclosures on how companies 
+deal with sustainability risks and opportunities. By adopting 
+these standards, the Lufthansa Group underlines its commit-
+ment to sustainable development and responsible corporate 
+governance. The switch improves the measurement of 
+­sustainability-related business risks and opportunities and 
+C21	
+LUFTHANSA RISK EVALUATION FOR QUALITATIVE  
+AND QUANTITATIVE RISKS
+	
+  A risks 
+  B risks 
+  C risks 
+  D risks
+Magnitude/  
+Probability of occurence
+Significance/ 
+Extent of damage in €m
+extreme/
+≥ 50 %
+high /
+≥ 30 < 50 %
+medium/
+≥ 20 < 30 %
+negligible/
+≥ 2 < 10 %
+low/
+≥ 10 < 20 %
+immaterial/
+≥ 32,5 < 65
+low/
+≥ 65 < 162.5
+moderate/
+≥ 162.5 < 325
+substantial/
+≥ 325 < 650
+critical/
+≥ 650

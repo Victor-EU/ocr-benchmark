@@ -1,0 +1,4088 @@
+{
+  "run_id": "comparison_20260130",
+  "benchmark_name": "Reference Benchmark (vs Landing AI)",
+  "reference_extractor_id": "E06",
+  "reference_extractor_name": "Landing AI",
+  "rankings": [
+    {
+      "extractor_id": "E06",
+      "extractor_name": "Landing AI",
+      "rank": 1,
+      "final_score": 100.0,
+      "mean_text_metrics": 100.0,
+      "mean_table_metrics": 100.0,
+      "mean_llm_score": 100.0,
+      "page_scores": [],
+      "score_std_dev": 0.0,
+      "min_page_score": 0.0,
+      "max_page_score": 0.0,
+      "median_page_score": 0.0,
+      "total_pages": 403,
+      "successful_comparisons": 403,
+      "total_comparison_time_ms": 0.0,
+      "total_comparison_cost_usd": 0.0,
+      "is_reference": true
+    },
+    {
+      "extractor_id": "E01",
+      "extractor_name": "PyMuPDF",
+      "rank": 2,
+      "final_score": 70.44758057793653,
+      "mean_text_metrics": 40.32899067748905,
+      "mean_table_metrics": 67.74193548387096,
+      "mean_llm_score": 85.95781637717121,
+      "page_scores": [
+        {
+          "page_number": 1,
+          "extractor_id": "E01",
+          "text_metrics_score": 6.372691646097821,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 60,
+          "final_score": 47.91180749382934,
+          "comparison_time_ms": 16556.145,
+          "estimated_cost_usd": 0.0119175
+        },
+        {
+          "page_number": 2,
+          "extractor_id": "E01",
+          "text_metrics_score": 19.69923614893716,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 66.30977084468114,
+          "comparison_time_ms": 27133.245,
+          "estimated_cost_usd": 0.020950999999999997
+        },
+        {
+          "page_number": 3,
+          "extractor_id": "E01",
+          "text_metrics_score": 4.913125585749629,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 81,
+          "final_score": 50.07393767572489,
+          "comparison_time_ms": 37434.742999999995,
+          "estimated_cost_usd": 0.032851000000000005
+        },
+        {
+          "page_number": 4,
+          "extractor_id": "E01",
+          "text_metrics_score": 9.2114263336404,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 54.963427900092114,
+          "comparison_time_ms": 30553.088,
+          "estimated_cost_usd": 0.025480000000000003
+        },
+        {
+          "page_number": 5,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.49619689132209,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 80,
+          "final_score": 65.64885906739663,
+          "comparison_time_ms": 26153.214,
+          "estimated_cost_usd": 0.0197295
+        },
+        {
+          "page_number": 6,
+          "extractor_id": "E01",
+          "text_metrics_score": 31.865390540597787,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 71.15961716217933,
+          "comparison_time_ms": 18072.409,
+          "estimated_cost_usd": 0.0155295
+        },
+        {
+          "page_number": 7,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.760634933623,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 80.4281904800869,
+          "comparison_time_ms": 31622.138,
+          "estimated_cost_usd": 0.025088
+        },
+        {
+          "page_number": 8,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.68998321253159,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 71.70699496375947,
+          "comparison_time_ms": 27797.465,
+          "estimated_cost_usd": 0.020132
+        },
+        {
+          "page_number": 9,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.68496345304563,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.40548903591369,
+          "comparison_time_ms": 23688.71,
+          "estimated_cost_usd": 0.023906749999999997
+        },
+        {
+          "page_number": 10,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.058794587846,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 67.9176383763538,
+          "comparison_time_ms": 36763.584,
+          "estimated_cost_usd": 0.032991
+        },
+        {
+          "page_number": 11,
+          "extractor_id": "E01",
+          "text_metrics_score": 46.54944224501402,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 73,
+          "final_score": 67.7648326735042,
+          "comparison_time_ms": 40980.321,
+          "estimated_cost_usd": 0.027755000000000002
+        },
+        {
+          "page_number": 12,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.114538795674896,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 79.63436163870247,
+          "comparison_time_ms": 19741.172,
+          "estimated_cost_usd": 0.02013375
+        },
+        {
+          "page_number": 13,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.89559130456157,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 61.76867739136847,
+          "comparison_time_ms": 26197.226000000002,
+          "estimated_cost_usd": 0.02575125
+        },
+        {
+          "page_number": 14,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.332288538479766,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 61.599686561543926,
+          "comparison_time_ms": 34828.792,
+          "estimated_cost_usd": 0.02550625
+        },
+        {
+          "page_number": 15,
+          "extractor_id": "E01",
+          "text_metrics_score": 55.83629970796945,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 79.55088991239083,
+          "comparison_time_ms": 23298.009000000002,
+          "estimated_cost_usd": 0.01827
+        },
+        {
+          "page_number": 16,
+          "extractor_id": "E01",
+          "text_metrics_score": 44.033598697847324,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 78.4100796093542,
+          "comparison_time_ms": 24894.263,
+          "estimated_cost_usd": 0.0194565
+        },
+        {
+          "page_number": 17,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.19529855922037,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 80.25858956776611,
+          "comparison_time_ms": 28670.69,
+          "estimated_cost_usd": 0.0243915
+        },
+        {
+          "page_number": 18,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.25052338525951,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 72.47515701557785,
+          "comparison_time_ms": 35688.388000000006,
+          "estimated_cost_usd": 0.0240205
+        },
+        {
+          "page_number": 19,
+          "extractor_id": "E01",
+          "text_metrics_score": 73.40200145926103,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 85.42060043777832,
+          "comparison_time_ms": 25243.596,
+          "estimated_cost_usd": 0.02430575
+        },
+        {
+          "page_number": 20,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.98352940107751,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 83.19505882032325,
+          "comparison_time_ms": 27928.0,
+          "estimated_cost_usd": 0.02403275
+        },
+        {
+          "page_number": 21,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.03969983838914,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 80,
+          "final_score": 71.51190995151674,
+          "comparison_time_ms": 36612.896,
+          "estimated_cost_usd": 0.02946475
+        },
+        {
+          "page_number": 22,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.63002646606875,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 61.68900793982062,
+          "comparison_time_ms": 27289.451,
+          "estimated_cost_usd": 0.023226000000000004
+        },
+        {
+          "page_number": 23,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.71707228560754,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.11512168568225,
+          "comparison_time_ms": 25152.561999999998,
+          "estimated_cost_usd": 0.022484
+        },
+        {
+          "page_number": 24,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.24102617017486,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 65.77230785105246,
+          "comparison_time_ms": 26623.948,
+          "estimated_cost_usd": 0.025572749999999998
+        },
+        {
+          "page_number": 25,
+          "extractor_id": "E01",
+          "text_metrics_score": 37.94756964272916,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 61.784270892818746,
+          "comparison_time_ms": 24518.370000000003,
+          "estimated_cost_usd": 0.0196035
+        },
+        {
+          "page_number": 26,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.9352601785638015,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 51.580578053569134,
+          "comparison_time_ms": 33663.355,
+          "estimated_cost_usd": 0.02942275
+        },
+        {
+          "page_number": 27,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.419134488959635,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 79.7257403466879,
+          "comparison_time_ms": 33549.297000000006,
+          "estimated_cost_usd": 0.025844000000000002
+        },
+        {
+          "page_number": 28,
+          "extractor_id": "E01",
+          "text_metrics_score": 68.5616008781491,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 83.36848026344472,
+          "comparison_time_ms": 20788.277000000002,
+          "estimated_cost_usd": 0.01994475
+        },
+        {
+          "page_number": 29,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.66156716543055,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 77.39847014962916,
+          "comparison_time_ms": 35598.144,
+          "estimated_cost_usd": 0.032088
+        },
+        {
+          "page_number": 30,
+          "extractor_id": "E01",
+          "text_metrics_score": 67.8291575153021,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 84.34874725459063,
+          "comparison_time_ms": 28736.78,
+          "estimated_cost_usd": 0.0240345
+        },
+        {
+          "page_number": 31,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.94575231744863,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 79.88372569523459,
+          "comparison_time_ms": 24506.15,
+          "estimated_cost_usd": 0.021665
+        },
+        {
+          "page_number": 32,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.58443209531838,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 80.07532962859551,
+          "comparison_time_ms": 30521.742,
+          "estimated_cost_usd": 0.023051000000000002
+        },
+        {
+          "page_number": 33,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.182408487350788,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 57.95472254620523,
+          "comparison_time_ms": 24386.674,
+          "estimated_cost_usd": 0.02546775
+        },
+        {
+          "page_number": 34,
+          "extractor_id": "E01",
+          "text_metrics_score": 26.680561404361505,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 76,
+          "final_score": 53.60416842130845,
+          "comparison_time_ms": 46256.765999999996,
+          "estimated_cost_usd": 0.03245725
+        },
+        {
+          "page_number": 35,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.57709694599598,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 67.9731290837988,
+          "comparison_time_ms": 30700.232,
+          "estimated_cost_usd": 0.0249095
+        },
+        {
+          "page_number": 36,
+          "extractor_id": "E01",
+          "text_metrics_score": 46.2595550442294,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 66.67786651326881,
+          "comparison_time_ms": 28083.363999999998,
+          "estimated_cost_usd": 0.025632250000000002
+        },
+        {
+          "page_number": 37,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.72976332338638,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.41892899701591,
+          "comparison_time_ms": 32560.237,
+          "estimated_cost_usd": 0.02657025
+        },
+        {
+          "page_number": 38,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.17151916062727,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 93,
+          "final_score": 84.75145574818818,
+          "comparison_time_ms": 30229.371,
+          "estimated_cost_usd": 0.02624125
+        },
+        {
+          "page_number": 39,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.054956417105274,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 65.11648692513158,
+          "comparison_time_ms": 24165.218,
+          "estimated_cost_usd": 0.022513750000000003
+        },
+        {
+          "page_number": 40,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.286997786133064,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 66.38609933583992,
+          "comparison_time_ms": 37011.172,
+          "estimated_cost_usd": 0.030103500000000002
+        },
+        {
+          "page_number": 41,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.02411746941678,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 63.30723524082504,
+          "comparison_time_ms": 28153.587000000003,
+          "estimated_cost_usd": 0.023688
+        },
+        {
+          "page_number": 42,
+          "extractor_id": "E01",
+          "text_metrics_score": 28.74043698550015,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 80,
+          "final_score": 56.62213109565005,
+          "comparison_time_ms": 34790.745,
+          "estimated_cost_usd": 0.026755750000000002
+        },
+        {
+          "page_number": 43,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.333349461857004,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 56.5000048385571,
+          "comparison_time_ms": 37531.221000000005,
+          "estimated_cost_usd": 0.02994425
+        },
+        {
+          "page_number": 44,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.316675780595084,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 62.795002734178524,
+          "comparison_time_ms": 38829.026,
+          "estimated_cost_usd": 0.02669975
+        },
+        {
+          "page_number": 45,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.38517031448967,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 80,
+          "final_score": 54.4155510943469,
+          "comparison_time_ms": 42555.384,
+          "estimated_cost_usd": 0.029459500000000003
+        },
+        {
+          "page_number": 46,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.457943026263347,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 63,
+          "final_score": 51.537382907879,
+          "comparison_time_ms": 30190.17,
+          "estimated_cost_usd": 0.021797999999999998
+        },
+        {
+          "page_number": 47,
+          "extractor_id": "E01",
+          "text_metrics_score": 17.76920984457821,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 76,
+          "final_score": 50.93076295337347,
+          "comparison_time_ms": 27981.804,
+          "estimated_cost_usd": 0.023794749999999996
+        },
+        {
+          "page_number": 48,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.83993495277586,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 70,
+          "final_score": 52.75198048583276,
+          "comparison_time_ms": 30783.327,
+          "estimated_cost_usd": 0.02739275
+        },
+        {
+          "page_number": 49,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.337519173694453,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 58.001255752108335,
+          "comparison_time_ms": 32283.929999999997,
+          "estimated_cost_usd": 0.02435475
+        },
+        {
+          "page_number": 50,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.76729706693833,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 77.1301891200815,
+          "comparison_time_ms": 53525.784,
+          "estimated_cost_usd": 0.0199955
+        },
+        {
+          "page_number": 51,
+          "extractor_id": "E01",
+          "text_metrics_score": 31.080725345529387,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 62.724217603658815,
+          "comparison_time_ms": 28964.02,
+          "estimated_cost_usd": 0.025063500000000002
+        },
+        {
+          "page_number": 52,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.551508951273085,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.06545268538193,
+          "comparison_time_ms": 28390.063000000002,
+          "estimated_cost_usd": 0.023981999999999996
+        },
+        {
+          "page_number": 53,
+          "extractor_id": "E01",
+          "text_metrics_score": 16.399777734354664,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 55.9199333203064,
+          "comparison_time_ms": 32744.754,
+          "estimated_cost_usd": 0.027881000000000003
+        },
+        {
+          "page_number": 54,
+          "extractor_id": "E01",
+          "text_metrics_score": 30.922506593937488,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 60.87675197818125,
+          "comparison_time_ms": 43216.013,
+          "estimated_cost_usd": 0.033857250000000005
+        },
+        {
+          "page_number": 55,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.35862914566039,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 61.607588743698116,
+          "comparison_time_ms": 42229.964,
+          "estimated_cost_usd": 0.032926250000000004
+        },
+        {
+          "page_number": 56,
+          "extractor_id": "E01",
+          "text_metrics_score": 66.91161586066492,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 85.27348475819947,
+          "comparison_time_ms": 21551.693,
+          "estimated_cost_usd": 0.021255500000000004
+        },
+        {
+          "page_number": 57,
+          "extractor_id": "E01",
+          "text_metrics_score": 37.70193621168572,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 62.910580863505714,
+          "comparison_time_ms": 37867.341,
+          "estimated_cost_usd": 0.02989
+        },
+        {
+          "page_number": 58,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.60991156414724,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 93,
+          "final_score": 82.78297346924417,
+          "comparison_time_ms": 19680.935999999998,
+          "estimated_cost_usd": 0.0193305
+        },
+        {
+          "page_number": 59,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.00329697135183,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 63.60098909140555,
+          "comparison_time_ms": 42192.702,
+          "estimated_cost_usd": 0.031626
+        },
+        {
+          "page_number": 60,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.354248460000825,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 62.20627453800025,
+          "comparison_time_ms": 23465.807,
+          "estimated_cost_usd": 0.023443
+        },
+        {
+          "page_number": 61,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.34132543797203,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 64.00239763139162,
+          "comparison_time_ms": 32797.384,
+          "estimated_cost_usd": 0.0288085
+        },
+        {
+          "page_number": 62,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.47160039902221,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 93,
+          "final_score": 85.44148011970665,
+          "comparison_time_ms": 26175.782000000003,
+          "estimated_cost_usd": 0.019768
+        },
+        {
+          "page_number": 63,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.627740947172036,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 65.58832228415162,
+          "comparison_time_ms": 31466.65,
+          "estimated_cost_usd": 0.024496500000000004
+        },
+        {
+          "page_number": 64,
+          "extractor_id": "E01",
+          "text_metrics_score": 66.65901581448557,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.99770474434567,
+          "comparison_time_ms": 23124.041999999998,
+          "estimated_cost_usd": 0.021036750000000003
+        },
+        {
+          "page_number": 65,
+          "extractor_id": "E01",
+          "text_metrics_score": 15.49999193252534,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 56.249997579757604,
+          "comparison_time_ms": 27260.974000000002,
+          "estimated_cost_usd": 0.02410625
+        },
+        {
+          "page_number": 66,
+          "extractor_id": "E01",
+          "text_metrics_score": 22.399855577411067,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 56.51995667322332,
+          "comparison_time_ms": 36895.448000000004,
+          "estimated_cost_usd": 0.025247250000000002
+        },
+        {
+          "page_number": 67,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.03760470616638,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 63.91128141184991,
+          "comparison_time_ms": 25429.623,
+          "estimated_cost_usd": 0.026493250000000003
+        },
+        {
+          "page_number": 68,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.92772396148503,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 81.07831718844551,
+          "comparison_time_ms": 28592.049,
+          "estimated_cost_usd": 0.0245735
+        },
+        {
+          "page_number": 69,
+          "extractor_id": "E01",
+          "text_metrics_score": 69.46345955229474,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 84.23903786568842,
+          "comparison_time_ms": 17851.79,
+          "estimated_cost_usd": 0.01918875
+        },
+        {
+          "page_number": 70,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.8050184111885,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 62.341505523356545,
+          "comparison_time_ms": 28987.263,
+          "estimated_cost_usd": 0.02405025
+        },
+        {
+          "page_number": 71,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.39726200857581,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 63.119178602572745,
+          "comparison_time_ms": 32552.963,
+          "estimated_cost_usd": 0.022813
+        },
+        {
+          "page_number": 72,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.84749751308735,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 79.8542492539262,
+          "comparison_time_ms": 23547.053,
+          "estimated_cost_usd": 0.01790075
+        },
+        {
+          "page_number": 73,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.658644990653737,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 77,
+          "final_score": 53.29759349719612,
+          "comparison_time_ms": 45614.749,
+          "estimated_cost_usd": 0.028882
+        },
+        {
+          "page_number": 74,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.10692517390983,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 77.83207755217295,
+          "comparison_time_ms": 39405.259999999995,
+          "estimated_cost_usd": 0.02897825
+        },
+        {
+          "page_number": 75,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.642235378262285,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 69.59267061347867,
+          "comparison_time_ms": 34219.633,
+          "estimated_cost_usd": 0.025410000000000002
+        },
+        {
+          "page_number": 76,
+          "extractor_id": "E01",
+          "text_metrics_score": 46.74424918828242,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 76.82327475648472,
+          "comparison_time_ms": 26508.991,
+          "estimated_cost_usd": 0.019473999999999998
+        },
+        {
+          "page_number": 77,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.46062771427886,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 80.33818831428366,
+          "comparison_time_ms": 40781.994,
+          "estimated_cost_usd": 0.02974825
+        },
+        {
+          "page_number": 78,
+          "extractor_id": "E01",
+          "text_metrics_score": 24.361008006008742,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 70.70830240180263,
+          "comparison_time_ms": 33702.996,
+          "estimated_cost_usd": 0.0264355
+        },
+        {
+          "page_number": 79,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.2810287787888,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.88430863363664,
+          "comparison_time_ms": 22812.839,
+          "estimated_cost_usd": 0.01841525
+        },
+        {
+          "page_number": 80,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.78130640469439,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 79.23439192140832,
+          "comparison_time_ms": 27372.617000000002,
+          "estimated_cost_usd": 0.02482025
+        },
+        {
+          "page_number": 81,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.79320475080123,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 81.03796142524037,
+          "comparison_time_ms": 24338.663,
+          "estimated_cost_usd": 0.01996225
+        },
+        {
+          "page_number": 82,
+          "extractor_id": "E01",
+          "text_metrics_score": 57.43895308536749,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.83168592561024,
+          "comparison_time_ms": 24930.06,
+          "estimated_cost_usd": 0.01870575
+        },
+        {
+          "page_number": 83,
+          "extractor_id": "E01",
+          "text_metrics_score": 49.19511702825374,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 78.15853510847612,
+          "comparison_time_ms": 33233.554,
+          "estimated_cost_usd": 0.0277235
+        },
+        {
+          "page_number": 84,
+          "extractor_id": "E01",
+          "text_metrics_score": 69.8046754993683,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 84.94140264981048,
+          "comparison_time_ms": 27757.756,
+          "estimated_cost_usd": 0.022806000000000003
+        },
+        {
+          "page_number": 85,
+          "extractor_id": "E01",
+          "text_metrics_score": 67.359507479262,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 83.0078522437786,
+          "comparison_time_ms": 22010.945,
+          "estimated_cost_usd": 0.021575749999999998
+        },
+        {
+          "page_number": 86,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.79479550293837,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 84.03843865088152,
+          "comparison_time_ms": 26946.465,
+          "estimated_cost_usd": 0.02355325
+        },
+        {
+          "page_number": 87,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.939872454652786,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.28196173639583,
+          "comparison_time_ms": 22509.802,
+          "estimated_cost_usd": 0.019671749999999998
+        },
+        {
+          "page_number": 88,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.67981001138642,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.80394300341592,
+          "comparison_time_ms": 21637.494,
+          "estimated_cost_usd": 0.017471999999999998
+        },
+        {
+          "page_number": 89,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.685860764396768,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 74.10575822931902,
+          "comparison_time_ms": 26272.135,
+          "estimated_cost_usd": 0.023532249999999998
+        },
+        {
+          "page_number": 90,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.07369522898547,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 78.42210856869565,
+          "comparison_time_ms": 30724.414,
+          "estimated_cost_usd": 0.026635
+        },
+        {
+          "page_number": 91,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.91565231574853,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.77469569472456,
+          "comparison_time_ms": 26128.058,
+          "estimated_cost_usd": 0.0197645
+        },
+        {
+          "page_number": 92,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.77362748438919,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 68.03208824531676,
+          "comparison_time_ms": 36695.634,
+          "estimated_cost_usd": 0.025318999999999998
+        },
+        {
+          "page_number": 93,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.399313525126146,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 69.51979405753784,
+          "comparison_time_ms": 31190.983,
+          "estimated_cost_usd": 0.02546425
+        },
+        {
+          "page_number": 94,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.5799991539943,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 93,
+          "final_score": 74.67399974619829,
+          "comparison_time_ms": 18590.714,
+          "estimated_cost_usd": 0.015099
+        },
+        {
+          "page_number": 95,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.56039697676765,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 76.7681190930303,
+          "comparison_time_ms": 20736.733999999997,
+          "estimated_cost_usd": 0.0193445
+        },
+        {
+          "page_number": 96,
+          "extractor_id": "E01",
+          "text_metrics_score": 22.85745185234208,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 69.65723555570261,
+          "comparison_time_ms": 32099.286,
+          "estimated_cost_usd": 0.024675
+        },
+        {
+          "page_number": 97,
+          "extractor_id": "E01",
+          "text_metrics_score": 68.13194297614939,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 85.03958289284482,
+          "comparison_time_ms": 22386.964,
+          "estimated_cost_usd": 0.019067999999999998
+        },
+        {
+          "page_number": 98,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.44696839898644,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 84.83409051969593,
+          "comparison_time_ms": 24852.653,
+          "estimated_cost_usd": 0.0204855
+        },
+        {
+          "page_number": 99,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.94858371896078,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.08457511568824,
+          "comparison_time_ms": 26943.518,
+          "estimated_cost_usd": 0.021964249999999998
+        },
+        {
+          "page_number": 100,
+          "extractor_id": "E01",
+          "text_metrics_score": 32.82151011468516,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 73.84645303440556,
+          "comparison_time_ms": 27409.068000000003,
+          "estimated_cost_usd": 0.018816
+        },
+        {
+          "page_number": 101,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.70595933527644,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 75.61178780058293,
+          "comparison_time_ms": 34682.265,
+          "estimated_cost_usd": 0.026094250000000003
+        },
+        {
+          "page_number": 102,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.588319435399825,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 75,
+          "final_score": 65.07649583061995,
+          "comparison_time_ms": 43538.184,
+          "estimated_cost_usd": 0.03248
+        },
+        {
+          "page_number": 103,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.44096293142536,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 75,
+          "final_score": 55.632288879427605,
+          "comparison_time_ms": 41135.542,
+          "estimated_cost_usd": 0.02951375
+        },
+        {
+          "page_number": 104,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.92056346561796,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 79,
+          "final_score": 65.17616903968539,
+          "comparison_time_ms": 39318.314,
+          "estimated_cost_usd": 0.026438999999999997
+        },
+        {
+          "page_number": 105,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.617594826065414,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 75.88527844781962,
+          "comparison_time_ms": 20438.379,
+          "estimated_cost_usd": 0.01690675
+        },
+        {
+          "page_number": 106,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.83893840749685,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 78.05168152224905,
+          "comparison_time_ms": 27989.147,
+          "estimated_cost_usd": 0.02305625
+        },
+        {
+          "page_number": 107,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.34907633785674,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 79.70472290135702,
+          "comparison_time_ms": 24669.339,
+          "estimated_cost_usd": 0.022813000000000003
+        },
+        {
+          "page_number": 108,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.321286221151176,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 57.396385866345355,
+          "comparison_time_ms": 25146.494,
+          "estimated_cost_usd": 0.0255605
+        },
+        {
+          "page_number": 109,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.81484341146684,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 66,
+          "final_score": 54.044453023440056,
+          "comparison_time_ms": 32336.035000000003,
+          "estimated_cost_usd": 0.03089625
+        },
+        {
+          "page_number": 110,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.508522752726565,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 70,
+          "final_score": 55.15255682581797,
+          "comparison_time_ms": 38451.563,
+          "estimated_cost_usd": 0.03001075
+        },
+        {
+          "page_number": 111,
+          "extractor_id": "E01",
+          "text_metrics_score": 8.814911786606725,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 74,
+          "final_score": 47.044473535982014,
+          "comparison_time_ms": 48959.521,
+          "estimated_cost_usd": 0.033960500000000005
+        },
+        {
+          "page_number": 112,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.73060571182493,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 78.91918171354747,
+          "comparison_time_ms": 23253.965999999997,
+          "estimated_cost_usd": 0.01987825
+        },
+        {
+          "page_number": 113,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.33865997651668,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.701597992955,
+          "comparison_time_ms": 32176.636000000002,
+          "estimated_cost_usd": 0.0211365
+        },
+        {
+          "page_number": 114,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.01626437565405,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 73.30487931269622,
+          "comparison_time_ms": 24629.162,
+          "estimated_cost_usd": 0.02139375
+        },
+        {
+          "page_number": 115,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.704992944952973,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 64.51149788348589,
+          "comparison_time_ms": 35629.066,
+          "estimated_cost_usd": 0.03285975
+        },
+        {
+          "page_number": 116,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.93409770259146,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.18022931077743,
+          "comparison_time_ms": 24512.181,
+          "estimated_cost_usd": 0.02191
+        },
+        {
+          "page_number": 117,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.64044947991015,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.39213484397305,
+          "comparison_time_ms": 24957.650999999998,
+          "estimated_cost_usd": 0.022616999999999998
+        },
+        {
+          "page_number": 118,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.72820906115346,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 77.71846271834605,
+          "comparison_time_ms": 29047.1,
+          "estimated_cost_usd": 0.02152675
+        },
+        {
+          "page_number": 119,
+          "extractor_id": "E01",
+          "text_metrics_score": 43.939670912640864,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 72.98190127379226,
+          "comparison_time_ms": 29033.947,
+          "estimated_cost_usd": 0.0223405
+        },
+        {
+          "page_number": 120,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.78838631289633,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 78.33651589386889,
+          "comparison_time_ms": 17560.128,
+          "estimated_cost_usd": 0.016786000000000002
+        },
+        {
+          "page_number": 121,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.19432836964084,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 73.05829851089226,
+          "comparison_time_ms": 27488.744,
+          "estimated_cost_usd": 0.0218015
+        },
+        {
+          "page_number": 122,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.00923506012785,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 76.00277051803835,
+          "comparison_time_ms": 30359.010000000002,
+          "estimated_cost_usd": 0.021645750000000002
+        },
+        {
+          "page_number": 123,
+          "extractor_id": "E01",
+          "text_metrics_score": 32.10967358793659,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 70.63290207638099,
+          "comparison_time_ms": 32626.15,
+          "estimated_cost_usd": 0.021623000000000003
+        },
+        {
+          "page_number": 124,
+          "extractor_id": "E01",
+          "text_metrics_score": 36.821738445965885,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 74.44652153378976,
+          "comparison_time_ms": 34867.356,
+          "estimated_cost_usd": 0.02508275
+        },
+        {
+          "page_number": 125,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.27897156597409,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 71.58369146979223,
+          "comparison_time_ms": 26045.73,
+          "estimated_cost_usd": 0.02049425
+        },
+        {
+          "page_number": 126,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.79255349170297,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 77.1377660475109,
+          "comparison_time_ms": 34291.411,
+          "estimated_cost_usd": 0.022415749999999998
+        },
+        {
+          "page_number": 127,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.52094147479846,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 71.05628244243954,
+          "comparison_time_ms": 33817.318,
+          "estimated_cost_usd": 0.024258500000000002
+        },
+        {
+          "page_number": 128,
+          "extractor_id": "E01",
+          "text_metrics_score": 24.57365410970824,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 68.97209623291248,
+          "comparison_time_ms": 29757.670000000002,
+          "estimated_cost_usd": 0.02545725
+        },
+        {
+          "page_number": 129,
+          "extractor_id": "E01",
+          "text_metrics_score": 27.57033490257515,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 71.07110047077254,
+          "comparison_time_ms": 34587.418,
+          "estimated_cost_usd": 0.02665425
+        },
+        {
+          "page_number": 130,
+          "extractor_id": "E01",
+          "text_metrics_score": 37.02774407407823,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 73.30832322222346,
+          "comparison_time_ms": 27073.948,
+          "estimated_cost_usd": 0.02099125
+        },
+        {
+          "page_number": 131,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.407085326713364,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 73.12212559801401,
+          "comparison_time_ms": 36280.092000000004,
+          "estimated_cost_usd": 0.02668925
+        },
+        {
+          "page_number": 132,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.439757624244,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 74.9319272872732,
+          "comparison_time_ms": 54766.798,
+          "estimated_cost_usd": 0.039406500000000004
+        },
+        {
+          "page_number": 133,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.59664610052595,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 72.87899383015778,
+          "comparison_time_ms": 33346.221,
+          "estimated_cost_usd": 0.02443
+        },
+        {
+          "page_number": 134,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.58191948796171,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 71.97457584638852,
+          "comparison_time_ms": 34539.028,
+          "estimated_cost_usd": 0.024668000000000002
+        },
+        {
+          "page_number": 135,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.00911409805258,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 71.20273422941577,
+          "comparison_time_ms": 43559.828,
+          "estimated_cost_usd": 0.031164
+        },
+        {
+          "page_number": 136,
+          "extractor_id": "E01",
+          "text_metrics_score": 32.36423431103038,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 70.10927029330911,
+          "comparison_time_ms": 29630.9,
+          "estimated_cost_usd": 0.0244125
+        },
+        {
+          "page_number": 137,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.72731241906799,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 72.6181937257204,
+          "comparison_time_ms": 33360.83,
+          "estimated_cost_usd": 0.0231455
+        },
+        {
+          "page_number": 138,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.25284436580794,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 74.57585330974239,
+          "comparison_time_ms": 28631.796000000002,
+          "estimated_cost_usd": 0.023666999999999997
+        },
+        {
+          "page_number": 139,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.541528511890114,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 69.26245855356703,
+          "comparison_time_ms": 29997.767,
+          "estimated_cost_usd": 0.024849999999999997
+        },
+        {
+          "page_number": 140,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.68553719158011,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 83.40566115747403,
+          "comparison_time_ms": 25627.739999999998,
+          "estimated_cost_usd": 0.021274750000000002
+        },
+        {
+          "page_number": 141,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.99130475093369,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 76.29739142528011,
+          "comparison_time_ms": 36726.655999999995,
+          "estimated_cost_usd": 0.026988500000000002
+        },
+        {
+          "page_number": 142,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.331873699658836,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 76.99956210989765,
+          "comparison_time_ms": 22616.034,
+          "estimated_cost_usd": 0.0197015
+        },
+        {
+          "page_number": 143,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.28927066121622,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 76.38678119836487,
+          "comparison_time_ms": 31534.254,
+          "estimated_cost_usd": 0.02457525
+        },
+        {
+          "page_number": 144,
+          "extractor_id": "E01",
+          "text_metrics_score": 27.067927365485517,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 67.92037820964565,
+          "comparison_time_ms": 30489.712,
+          "estimated_cost_usd": 0.023899749999999997
+        },
+        {
+          "page_number": 145,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.457281907604546,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 66.83718457228136,
+          "comparison_time_ms": 28667.529,
+          "estimated_cost_usd": 0.024520999999999998
+        },
+        {
+          "page_number": 146,
+          "extractor_id": "E01",
+          "text_metrics_score": 26.170824467243794,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 70.65124734017314,
+          "comparison_time_ms": 23423.07,
+          "estimated_cost_usd": 0.01915025
+        },
+        {
+          "page_number": 147,
+          "extractor_id": "E01",
+          "text_metrics_score": 31.160680730741344,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 69.14820421922241,
+          "comparison_time_ms": 32370.439,
+          "estimated_cost_usd": 0.023224250000000002
+        },
+        {
+          "page_number": 148,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.80204557537471,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 81,
+          "final_score": 70.84061367261242,
+          "comparison_time_ms": 34843.93,
+          "estimated_cost_usd": 0.027942250000000002
+        },
+        {
+          "page_number": 149,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.79472534851486,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 68.13841760455446,
+          "comparison_time_ms": 276720.15800000005,
+          "estimated_cost_usd": 0.02576
+        },
+        {
+          "page_number": 150,
+          "extractor_id": "E01",
+          "text_metrics_score": 31.34575195924616,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 80,
+          "final_score": 67.40372558777385,
+          "comparison_time_ms": 3921164.926,
+          "estimated_cost_usd": 0.02612225
+        },
+        {
+          "page_number": 151,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.671025880732813,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 68.70130776421985,
+          "comparison_time_ms": 39845.642,
+          "estimated_cost_usd": 0.02780225
+        },
+        {
+          "page_number": 152,
+          "extractor_id": "E01",
+          "text_metrics_score": 30.81505245390084,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 72.64451573617025,
+          "comparison_time_ms": 24038.544,
+          "estimated_cost_usd": 0.017339
+        },
+        {
+          "page_number": 153,
+          "extractor_id": "E01",
+          "text_metrics_score": 72.70072636818453,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 85.21021791045536,
+          "comparison_time_ms": 31458.754,
+          "estimated_cost_usd": 0.02166675
+        },
+        {
+          "page_number": 154,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.099511185660965,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 79.62985335569829,
+          "comparison_time_ms": 30420.453999999998,
+          "estimated_cost_usd": 0.02064125
+        },
+        {
+          "page_number": 155,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.157598519844235,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 70,
+          "final_score": 63.74727955595327,
+          "comparison_time_ms": 30217.953,
+          "estimated_cost_usd": 0.0237475
+        },
+        {
+          "page_number": 156,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.372768295880945,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 80.61183048876428,
+          "comparison_time_ms": 20345.716,
+          "estimated_cost_usd": 0.0189875
+        },
+        {
+          "page_number": 157,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.140210143615256,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 79.94206304308457,
+          "comparison_time_ms": 29364.447,
+          "estimated_cost_usd": 0.0220395
+        },
+        {
+          "page_number": 158,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.649495206009625,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 81,
+          "final_score": 74.69484856180289,
+          "comparison_time_ms": 28727.485,
+          "estimated_cost_usd": 0.0216965
+        },
+        {
+          "page_number": 159,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.03386853804213,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 80.81016056141264,
+          "comparison_time_ms": 29605.702999999998,
+          "estimated_cost_usd": 0.0211855
+        },
+        {
+          "page_number": 160,
+          "extractor_id": "E01",
+          "text_metrics_score": 72.07500658532402,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 85.6225019755972,
+          "comparison_time_ms": 29377.974,
+          "estimated_cost_usd": 0.020734
+        },
+        {
+          "page_number": 161,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.56354970966276,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 83.36906491289884,
+          "comparison_time_ms": 25861.051,
+          "estimated_cost_usd": 0.02123275
+        },
+        {
+          "page_number": 162,
+          "extractor_id": "E01",
+          "text_metrics_score": 44.64763981942773,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 77.99429194582832,
+          "comparison_time_ms": 29971.415,
+          "estimated_cost_usd": 0.021115500000000002
+        },
+        {
+          "page_number": 163,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.282183633859898,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 59.88465509015796,
+          "comparison_time_ms": 34939.636999999995,
+          "estimated_cost_usd": 0.0273525
+        },
+        {
+          "page_number": 164,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.653117272834784,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 61.39593518185043,
+          "comparison_time_ms": 30052.051,
+          "estimated_cost_usd": 0.02707425
+        },
+        {
+          "page_number": 165,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.30396256497163,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 70.69118876949149,
+          "comparison_time_ms": 29913.191000000003,
+          "estimated_cost_usd": 0.021574
+        },
+        {
+          "page_number": 166,
+          "extractor_id": "E01",
+          "text_metrics_score": 69.79259710138625,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 84.33777913041587,
+          "comparison_time_ms": 29181.712,
+          "estimated_cost_usd": 0.024053750000000002
+        },
+        {
+          "page_number": 167,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.608673935526014,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.0826021806578,
+          "comparison_time_ms": 23719.463,
+          "estimated_cost_usd": 0.02148475
+        },
+        {
+          "page_number": 168,
+          "extractor_id": "E01",
+          "text_metrics_score": 55.3486475815887,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.20459427447662,
+          "comparison_time_ms": 22787.199,
+          "estimated_cost_usd": 0.01958075
+        },
+        {
+          "page_number": 169,
+          "extractor_id": "E01",
+          "text_metrics_score": 69.19913671496404,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 85.95974101448921,
+          "comparison_time_ms": 28715.95,
+          "estimated_cost_usd": 0.02034375
+        },
+        {
+          "page_number": 170,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.35552782458532,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 74,
+          "final_score": 66.80665834737559,
+          "comparison_time_ms": 41193.926,
+          "estimated_cost_usd": 0.02888025
+        },
+        {
+          "page_number": 171,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.26770367025561,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 82.08031110107669,
+          "comparison_time_ms": 34430.571,
+          "estimated_cost_usd": 0.021349999999999997
+        },
+        {
+          "page_number": 172,
+          "extractor_id": "E01",
+          "text_metrics_score": 67.27595815863219,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 84.78278744758966,
+          "comparison_time_ms": 21148.155,
+          "estimated_cost_usd": 0.020468
+        },
+        {
+          "page_number": 173,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.56544143923058,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.56963243176918,
+          "comparison_time_ms": 26986.099,
+          "estimated_cost_usd": 0.01932525
+        },
+        {
+          "page_number": 174,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.15082565711628,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 76.64524769713488,
+          "comparison_time_ms": 22821.782,
+          "estimated_cost_usd": 0.02064125
+        },
+        {
+          "page_number": 175,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.59519073843013,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 82.47855722152903,
+          "comparison_time_ms": 27254.569,
+          "estimated_cost_usd": 0.022795500000000003
+        },
+        {
+          "page_number": 176,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.50357561516626,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.95107268454987,
+          "comparison_time_ms": 27739.537,
+          "estimated_cost_usd": 0.02320675
+        },
+        {
+          "page_number": 177,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.6879408497469,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 76.20638225492407,
+          "comparison_time_ms": 26699.808,
+          "estimated_cost_usd": 0.02328375
+        },
+        {
+          "page_number": 178,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.46253321180005,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 78.53875996354,
+          "comparison_time_ms": 33154.58,
+          "estimated_cost_usd": 0.02639875
+        },
+        {
+          "page_number": 179,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.599214400273226,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 77.67976432008197,
+          "comparison_time_ms": 36546.734000000004,
+          "estimated_cost_usd": 0.02616425
+        },
+        {
+          "page_number": 180,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.32613121878039,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 76.39783936563411,
+          "comparison_time_ms": 33462.288,
+          "estimated_cost_usd": 0.0251825
+        },
+        {
+          "page_number": 181,
+          "extractor_id": "E01",
+          "text_metrics_score": 20.59615324437654,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 67.17884597331296,
+          "comparison_time_ms": 36927.249,
+          "estimated_cost_usd": 0.030856
+        },
+        {
+          "page_number": 182,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.220486359206284,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 76.36614590776188,
+          "comparison_time_ms": 24466.623,
+          "estimated_cost_usd": 0.020389250000000005
+        },
+        {
+          "page_number": 183,
+          "extractor_id": "E01",
+          "text_metrics_score": 55.65738417025602,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.69721525107681,
+          "comparison_time_ms": 32796.413,
+          "estimated_cost_usd": 0.02455075
+        },
+        {
+          "page_number": 184,
+          "extractor_id": "E01",
+          "text_metrics_score": 69.09566196156409,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 85.32869858846922,
+          "comparison_time_ms": 21568.867000000002,
+          "estimated_cost_usd": 0.01934975
+        },
+        {
+          "page_number": 185,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.688742954402414,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 83.70662288632072,
+          "comparison_time_ms": 22497.395999999997,
+          "estimated_cost_usd": 0.0195685
+        },
+        {
+          "page_number": 186,
+          "extractor_id": "E01",
+          "text_metrics_score": 9.267258058034956,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 51.98017741741048,
+          "comparison_time_ms": 22425.902000000002,
+          "estimated_cost_usd": 0.0209965
+        },
+        {
+          "page_number": 187,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.0096808993317445,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 77,
+          "final_score": 58.30290426979952,
+          "comparison_time_ms": 32108.809,
+          "estimated_cost_usd": 0.029533
+        },
+        {
+          "page_number": 188,
+          "extractor_id": "E01",
+          "text_metrics_score": 5.947630609833439,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 80,
+          "final_score": 59.78428918295003,
+          "comparison_time_ms": 37825.977,
+          "estimated_cost_usd": 0.03362275
+        },
+        {
+          "page_number": 189,
+          "extractor_id": "E01",
+          "text_metrics_score": 6.756026108923317,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 81,
+          "final_score": 60.626807832676995,
+          "comparison_time_ms": 41750.659,
+          "estimated_cost_usd": 0.031444
+        },
+        {
+          "page_number": 190,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.83955420957129,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 77.75186626287137,
+          "comparison_time_ms": 32130.768000000004,
+          "estimated_cost_usd": 0.02162825
+        },
+        {
+          "page_number": 191,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.22773871054574,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 84.16832161316373,
+          "comparison_time_ms": 30247.405,
+          "estimated_cost_usd": 0.02135
+        },
+        {
+          "page_number": 192,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.30549967754092,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.39164990326228,
+          "comparison_time_ms": 24869.335,
+          "estimated_cost_usd": 0.01942675
+        },
+        {
+          "page_number": 193,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.98844287684273,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 83.19653286305282,
+          "comparison_time_ms": 25311.703999999998,
+          "estimated_cost_usd": 0.017668
+        },
+        {
+          "page_number": 194,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.52657900468534,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 80.3579737014056,
+          "comparison_time_ms": 34077.227,
+          "estimated_cost_usd": 0.020368249999999997
+        },
+        {
+          "page_number": 195,
+          "extractor_id": "E01",
+          "text_metrics_score": 68.84701169567371,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 85.85410350870211,
+          "comparison_time_ms": 30756.784,
+          "estimated_cost_usd": 0.02305275
+        },
+        {
+          "page_number": 196,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.39515710774305,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 81.51854713232291,
+          "comparison_time_ms": 28846.129999999997,
+          "estimated_cost_usd": 0.021649250000000002
+        },
+        {
+          "page_number": 197,
+          "extractor_id": "E01",
+          "text_metrics_score": 19.558925827362504,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 58.667677748208746,
+          "comparison_time_ms": 32318.537,
+          "estimated_cost_usd": 0.026218500000000006
+        },
+        {
+          "page_number": 198,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.863513298883866,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 80.75905398966515,
+          "comparison_time_ms": 22519.015,
+          "estimated_cost_usd": 0.0193655
+        },
+        {
+          "page_number": 199,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.24390090836891,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 77.57317027251068,
+          "comparison_time_ms": 32979.628,
+          "estimated_cost_usd": 0.0220185
+        },
+        {
+          "page_number": 200,
+          "extractor_id": "E01",
+          "text_metrics_score": 57.29055176179651,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.78716552853895,
+          "comparison_time_ms": 20441.76,
+          "estimated_cost_usd": 0.01829625
+        },
+        {
+          "page_number": 201,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.79674596279867,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 81.6390237888396,
+          "comparison_time_ms": 28751.646,
+          "estimated_cost_usd": 0.0223615
+        },
+        {
+          "page_number": 202,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.86630676281316,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 84.05989202884395,
+          "comparison_time_ms": 31647.754,
+          "estimated_cost_usd": 0.022008
+        },
+        {
+          "page_number": 203,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.2303455043316,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 83.86910365129947,
+          "comparison_time_ms": 31059.201999999997,
+          "estimated_cost_usd": 0.02189775
+        },
+        {
+          "page_number": 204,
+          "extractor_id": "E01",
+          "text_metrics_score": 64.7120819047864,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 84.61362457143592,
+          "comparison_time_ms": 22736.363,
+          "estimated_cost_usd": 0.019649
+        },
+        {
+          "page_number": 205,
+          "extractor_id": "E01",
+          "text_metrics_score": 73.10454670667728,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 85.93136401200319,
+          "comparison_time_ms": 25582.805,
+          "estimated_cost_usd": 0.020702500000000002
+        },
+        {
+          "page_number": 206,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.283175535249235,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 80.88495266057477,
+          "comparison_time_ms": 33358.736,
+          "estimated_cost_usd": 0.0240415
+        },
+        {
+          "page_number": 207,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.21311143775327,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 80.86393343132598,
+          "comparison_time_ms": 19114.515,
+          "estimated_cost_usd": 0.01935675
+        },
+        {
+          "page_number": 208,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.98372480001219,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 79.59511744000366,
+          "comparison_time_ms": 32404.978999999996,
+          "estimated_cost_usd": 0.02438625
+        },
+        {
+          "page_number": 209,
+          "extractor_id": "E01",
+          "text_metrics_score": 67.6779255502531,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 84.30337766507593,
+          "comparison_time_ms": 26681.687,
+          "estimated_cost_usd": 0.02065525
+        },
+        {
+          "page_number": 210,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.94633658345569,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 81.0839009750367,
+          "comparison_time_ms": 26498.538,
+          "estimated_cost_usd": 0.0232855
+        },
+        {
+          "page_number": 211,
+          "extractor_id": "E01",
+          "text_metrics_score": 57.19323984697588,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 80.55797195409276,
+          "comparison_time_ms": 28408.498000000003,
+          "estimated_cost_usd": 0.021426999999999998
+        },
+        {
+          "page_number": 212,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.632274908918745,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 79.48968247267563,
+          "comparison_time_ms": 24853.303,
+          "estimated_cost_usd": 0.02076375
+        },
+        {
+          "page_number": 213,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.410443420792376,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 81.5231330262377,
+          "comparison_time_ms": 32039.212,
+          "estimated_cost_usd": 0.023379999999999998
+        },
+        {
+          "page_number": 214,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.06975667001459,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 83.52092700100438,
+          "comparison_time_ms": 33589.282,
+          "estimated_cost_usd": 0.02301775
+        },
+        {
+          "page_number": 215,
+          "extractor_id": "E01",
+          "text_metrics_score": 68.60898810919436,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 83.38269643275831,
+          "comparison_time_ms": 22167.661,
+          "estimated_cost_usd": 0.018781
+        },
+        {
+          "page_number": 216,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.89345571707117,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 76.86803671512135,
+          "comparison_time_ms": 18293.721999999998,
+          "estimated_cost_usd": 0.013147750000000001
+        },
+        {
+          "page_number": 217,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.63033187006645,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 75.88909956101993,
+          "comparison_time_ms": 24578.583,
+          "estimated_cost_usd": 0.021077000000000002
+        },
+        {
+          "page_number": 218,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.689587561922146,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 75.00687626857663,
+          "comparison_time_ms": 23947.341,
+          "estimated_cost_usd": 0.022627500000000002
+        },
+        {
+          "page_number": 219,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.97240008268226,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 75.69172002480468,
+          "comparison_time_ms": 26862.452,
+          "estimated_cost_usd": 0.023633750000000002
+        },
+        {
+          "page_number": 220,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.68264312171598,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 80.4047929365148,
+          "comparison_time_ms": 18915.623,
+          "estimated_cost_usd": 0.01919225
+        },
+        {
+          "page_number": 221,
+          "extractor_id": "E01",
+          "text_metrics_score": 71.45484552195471,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 86.03645365658642,
+          "comparison_time_ms": 26940.938,
+          "estimated_cost_usd": 0.020132
+        },
+        {
+          "page_number": 222,
+          "extractor_id": "E01",
+          "text_metrics_score": 43.32948940837603,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 73.9988468225128,
+          "comparison_time_ms": 30074.355,
+          "estimated_cost_usd": 0.02234925
+        },
+        {
+          "page_number": 223,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.413279067083316,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 78.52398372012499,
+          "comparison_time_ms": 28928.324,
+          "estimated_cost_usd": 0.020833749999999998
+        },
+        {
+          "page_number": 224,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.29817787923776,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 79.08945336377133,
+          "comparison_time_ms": 26540.145,
+          "estimated_cost_usd": 0.01989225
+        },
+        {
+          "page_number": 225,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.387799926838575,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 79.11633997805157,
+          "comparison_time_ms": 31328.113999999998,
+          "estimated_cost_usd": 0.020352500000000003
+        },
+        {
+          "page_number": 226,
+          "extractor_id": "E01",
+          "text_metrics_score": 72.72657051734527,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 87.01797115520358,
+          "comparison_time_ms": 25165.130999999998,
+          "estimated_cost_usd": 0.01924825
+        },
+        {
+          "page_number": 227,
+          "extractor_id": "E01",
+          "text_metrics_score": 71.4284892214136,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 93,
+          "final_score": 87.22854676642407,
+          "comparison_time_ms": 20939.394,
+          "estimated_cost_usd": 0.019722499999999997
+        },
+        {
+          "page_number": 228,
+          "extractor_id": "E01",
+          "text_metrics_score": 58.899679204230864,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.26990376126926,
+          "comparison_time_ms": 25631.557,
+          "estimated_cost_usd": 0.01991675
+        },
+        {
+          "page_number": 229,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.19376756989936,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 63.15813027096981,
+          "comparison_time_ms": 32777.816999999995,
+          "estimated_cost_usd": 0.02652125
+        },
+        {
+          "page_number": 230,
+          "extractor_id": "E01",
+          "text_metrics_score": 44.30467144870358,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 76.69140143461107,
+          "comparison_time_ms": 23774.251,
+          "estimated_cost_usd": 0.0188545
+        },
+        {
+          "page_number": 231,
+          "extractor_id": "E01",
+          "text_metrics_score": 57.664647485889,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 80.6993942457667,
+          "comparison_time_ms": 23419.045000000002,
+          "estimated_cost_usd": 0.019629749999999998
+        },
+        {
+          "page_number": 232,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.8243208536305,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 81.64729625608915,
+          "comparison_time_ms": 25709.487,
+          "estimated_cost_usd": 0.022468250000000002
+        },
+        {
+          "page_number": 233,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.452616986929236,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 73.13578509607876,
+          "comparison_time_ms": 25421.055,
+          "estimated_cost_usd": 0.019873000000000002
+        },
+        {
+          "page_number": 234,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.20749727393382,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.66224918218015,
+          "comparison_time_ms": 26683.748,
+          "estimated_cost_usd": 0.0193025
+        },
+        {
+          "page_number": 235,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.977111827652262,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 55.79313354829567,
+          "comparison_time_ms": 45910.849,
+          "estimated_cost_usd": 0.03388
+        },
+        {
+          "page_number": 236,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.783812191237374,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 90,
+          "final_score": 66.83514365737122,
+          "comparison_time_ms": 28522.380999999998,
+          "estimated_cost_usd": 0.02596825
+        },
+        {
+          "page_number": 237,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.207562914020215,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 60.362268874206066,
+          "comparison_time_ms": 43326.743,
+          "estimated_cost_usd": 0.029888249999999998
+        },
+        {
+          "page_number": 238,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.81006746020261,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 77.74302023806078,
+          "comparison_time_ms": 30125.833,
+          "estimated_cost_usd": 0.01982575
+        },
+        {
+          "page_number": 239,
+          "extractor_id": "E01",
+          "text_metrics_score": 28.467425337964773,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 71.34022760138943,
+          "comparison_time_ms": 23867.321,
+          "estimated_cost_usd": 0.01720775
+        },
+        {
+          "page_number": 240,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.932275554748994,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 53.979682666424694,
+          "comparison_time_ms": 46476.337,
+          "estimated_cost_usd": 0.036827
+        },
+        {
+          "page_number": 241,
+          "extractor_id": "E01",
+          "text_metrics_score": 6.127262725412983,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 77,
+          "final_score": 48.03817881762389,
+          "comparison_time_ms": 38906.604,
+          "estimated_cost_usd": 0.03737475
+        },
+        {
+          "page_number": 242,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.38608764955121,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 51.41582629486536,
+          "comparison_time_ms": 46147.72,
+          "estimated_cost_usd": 0.03533075
+        },
+        {
+          "page_number": 243,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.091014259088134,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 54.327304277726434,
+          "comparison_time_ms": 48611.82,
+          "estimated_cost_usd": 0.036365
+        },
+        {
+          "page_number": 244,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.652114115618474,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 80.99563423468554,
+          "comparison_time_ms": 34506.076,
+          "estimated_cost_usd": 0.02693425
+        },
+        {
+          "page_number": 245,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.373595808967764,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 76.71207874269032,
+          "comparison_time_ms": 36319.543000000005,
+          "estimated_cost_usd": 0.026999000000000002
+        },
+        {
+          "page_number": 246,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.72157922214672,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.71647376664401,
+          "comparison_time_ms": 29239.059,
+          "estimated_cost_usd": 0.01946875
+        },
+        {
+          "page_number": 247,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.36973618285315,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 82.71092085485594,
+          "comparison_time_ms": 21464.144,
+          "estimated_cost_usd": 0.01700825
+        },
+        {
+          "page_number": 248,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.29809419164089,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 83.28942825749226,
+          "comparison_time_ms": 23600.958,
+          "estimated_cost_usd": 0.01926225
+        },
+        {
+          "page_number": 249,
+          "extractor_id": "E01",
+          "text_metrics_score": 57.23343211938649,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 82.37002963581594,
+          "comparison_time_ms": 26789.222999999998,
+          "estimated_cost_usd": 0.0204995
+        },
+        {
+          "page_number": 250,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.763305040772824,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 57.52899151223184,
+          "comparison_time_ms": 29855.784,
+          "estimated_cost_usd": 0.02583175
+        },
+        {
+          "page_number": 251,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.582242714555335,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 83.6746728143666,
+          "comparison_time_ms": 22012.283,
+          "estimated_cost_usd": 0.01754725
+        },
+        {
+          "page_number": 252,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.143373425269516,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 78.44301202758085,
+          "comparison_time_ms": 18262.0,
+          "estimated_cost_usd": 0.016163
+        },
+        {
+          "page_number": 253,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.16686542072918,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 78.15005962621876,
+          "comparison_time_ms": 25675.612999999998,
+          "estimated_cost_usd": 0.019782
+        },
+        {
+          "page_number": 254,
+          "extractor_id": "E01",
+          "text_metrics_score": 49.945636702665446,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 78.38369101079962,
+          "comparison_time_ms": 23729.022,
+          "estimated_cost_usd": 0.01967525
+        },
+        {
+          "page_number": 255,
+          "extractor_id": "E01",
+          "text_metrics_score": 49.06483894682723,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 78.11945168404816,
+          "comparison_time_ms": 26952.755,
+          "estimated_cost_usd": 0.019923749999999997
+        },
+        {
+          "page_number": 256,
+          "extractor_id": "E01",
+          "text_metrics_score": 55.42754056431372,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 81.22826216929411,
+          "comparison_time_ms": 24660.034,
+          "estimated_cost_usd": 0.018137
+        },
+        {
+          "page_number": 257,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.73260779446884,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.51978233834066,
+          "comparison_time_ms": 23564.205,
+          "estimated_cost_usd": 0.019152000000000002
+        },
+        {
+          "page_number": 258,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.884624836612986,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 80.4653874509839,
+          "comparison_time_ms": 31992.448,
+          "estimated_cost_usd": 0.023681
+        },
+        {
+          "page_number": 259,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.186520383981339,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 57.0559561151944,
+          "comparison_time_ms": 26008.41,
+          "estimated_cost_usd": 0.02291975
+        },
+        {
+          "page_number": 260,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.124769699034696,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 80,
+          "final_score": 51.63743090971041,
+          "comparison_time_ms": 46767.381,
+          "estimated_cost_usd": 0.033929
+        },
+        {
+          "page_number": 261,
+          "extractor_id": "E01",
+          "text_metrics_score": 28.32141518666839,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 58.89642455600051,
+          "comparison_time_ms": 36434.378000000004,
+          "estimated_cost_usd": 0.024122
+        },
+        {
+          "page_number": 262,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.048871640358875,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 55.21466149210766,
+          "comparison_time_ms": 36741.626,
+          "estimated_cost_usd": 0.030555
+        },
+        {
+          "page_number": 263,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.752143284427024,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 57.525642985328105,
+          "comparison_time_ms": 40715.507000000005,
+          "estimated_cost_usd": 0.02905525
+        },
+        {
+          "page_number": 264,
+          "extractor_id": "E01",
+          "text_metrics_score": 31.153044911448404,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 59.14591347343452,
+          "comparison_time_ms": 39331.073000000004,
+          "estimated_cost_usd": 0.028796250000000002
+        },
+        {
+          "page_number": 265,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.23087610564027,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 63.06926283169208,
+          "comparison_time_ms": 40167.1,
+          "estimated_cost_usd": 0.0306635
+        },
+        {
+          "page_number": 266,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.245062018891325,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 66.9735186056674,
+          "comparison_time_ms": 31497.332,
+          "estimated_cost_usd": 0.026876499999999998
+        },
+        {
+          "page_number": 267,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.794126130689584,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 65.93823783920688,
+          "comparison_time_ms": 28960.05,
+          "estimated_cost_usd": 0.02220225
+        },
+        {
+          "page_number": 268,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.86380585848281,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 62.95914175754484,
+          "comparison_time_ms": 31083.547,
+          "estimated_cost_usd": 0.029281
+        },
+        {
+          "page_number": 269,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.04476569398188,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.81342970819456,
+          "comparison_time_ms": 25206.658,
+          "estimated_cost_usd": 0.018980499999999997
+        },
+        {
+          "page_number": 270,
+          "extractor_id": "E01",
+          "text_metrics_score": 8.149022562221242,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 60,
+          "final_score": 38.44470676866637,
+          "comparison_time_ms": 39710.466,
+          "estimated_cost_usd": 0.033799499999999996
+        },
+        {
+          "page_number": 271,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.005204286814632,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 55.80156128604439,
+          "comparison_time_ms": 28104.005,
+          "estimated_cost_usd": 0.02877175
+        },
+        {
+          "page_number": 272,
+          "extractor_id": "E01",
+          "text_metrics_score": 55.57580939356243,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 68.27274281806874,
+          "comparison_time_ms": 26097.062,
+          "estimated_cost_usd": 0.022051750000000002
+        },
+        {
+          "page_number": 273,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.66952149277301,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 50.9008564478319,
+          "comparison_time_ms": 34858.66,
+          "estimated_cost_usd": 0.03051475
+        },
+        {
+          "page_number": 274,
+          "extractor_id": "E01",
+          "text_metrics_score": 20.399591184222267,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 52.91987735526668,
+          "comparison_time_ms": 30528.167,
+          "estimated_cost_usd": 0.025774
+        },
+        {
+          "page_number": 275,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.265070305797938,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 57.37952109173938,
+          "comparison_time_ms": 26208.100000000002,
+          "estimated_cost_usd": 0.021504
+        },
+        {
+          "page_number": 276,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.214805907066458,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 55.56444177211994,
+          "comparison_time_ms": 37338.502,
+          "estimated_cost_usd": 0.03023475
+        },
+        {
+          "page_number": 277,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.720065863407697,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 54.21601975902231,
+          "comparison_time_ms": 35329.388,
+          "estimated_cost_usd": 0.0286405
+        },
+        {
+          "page_number": 278,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.816135253486497,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 60.54484057604595,
+          "comparison_time_ms": 28253.041,
+          "estimated_cost_usd": 0.022127
+        },
+        {
+          "page_number": 279,
+          "extractor_id": "E01",
+          "text_metrics_score": 24.493654853945547,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 58.94809645618366,
+          "comparison_time_ms": 33559.525,
+          "estimated_cost_usd": 0.025007500000000002
+        },
+        {
+          "page_number": 280,
+          "extractor_id": "E01",
+          "text_metrics_score": 15.057691558943114,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 56.71730746768293,
+          "comparison_time_ms": 41092.219,
+          "estimated_cost_usd": 0.025992750000000002
+        },
+        {
+          "page_number": 281,
+          "extractor_id": "E01",
+          "text_metrics_score": 68.10439093708136,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 84.43131728112441,
+          "comparison_time_ms": 32357.137000000002,
+          "estimated_cost_usd": 0.02466975
+        },
+        {
+          "page_number": 282,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.651350175346153,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 55.99540505260384,
+          "comparison_time_ms": 40114.913,
+          "estimated_cost_usd": 0.032170250000000004
+        },
+        {
+          "page_number": 283,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.97589965636256,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 63.89276989690877,
+          "comparison_time_ms": 32470.875,
+          "estimated_cost_usd": 0.023982000000000003
+        },
+        {
+          "page_number": 284,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.93414487702245,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.18024346310673,
+          "comparison_time_ms": 21768.207,
+          "estimated_cost_usd": 0.01933925
+        },
+        {
+          "page_number": 285,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.918131594938433,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 55.17543947848153,
+          "comparison_time_ms": 38094.006,
+          "estimated_cost_usd": 0.02763075
+        },
+        {
+          "page_number": 286,
+          "extractor_id": "E01",
+          "text_metrics_score": 15.732336982369766,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 57.519701094710925,
+          "comparison_time_ms": 34044.82,
+          "estimated_cost_usd": 0.021623
+        },
+        {
+          "page_number": 287,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.878852359297797,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 80,
+          "final_score": 50.36365570778934,
+          "comparison_time_ms": 38654.112,
+          "estimated_cost_usd": 0.030637249999999998
+        },
+        {
+          "page_number": 288,
+          "extractor_id": "E01",
+          "text_metrics_score": 16.624892590034428,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 55.38746777701033,
+          "comparison_time_ms": 52114.91,
+          "estimated_cost_usd": 0.033134500000000004
+        },
+        {
+          "page_number": 289,
+          "extractor_id": "E01",
+          "text_metrics_score": 24.159101375950424,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 57.64773041278512,
+          "comparison_time_ms": 17475.058,
+          "estimated_cost_usd": 0.01551375
+        },
+        {
+          "page_number": 290,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.907804073617633,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 76,
+          "final_score": 50.07234122208529,
+          "comparison_time_ms": 35236.123,
+          "estimated_cost_usd": 0.030831500000000005
+        },
+        {
+          "page_number": 291,
+          "extractor_id": "E01",
+          "text_metrics_score": 49.285171556303744,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 67.58555146689112,
+          "comparison_time_ms": 26748.231,
+          "estimated_cost_usd": 0.02284975
+        },
+        {
+          "page_number": 292,
+          "extractor_id": "E01",
+          "text_metrics_score": 22.452967341756654,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 56.53589020252699,
+          "comparison_time_ms": 34655.972,
+          "estimated_cost_usd": 0.028414750000000003
+        },
+        {
+          "page_number": 293,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.586918927526936,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 65.67607567825809,
+          "comparison_time_ms": 41432.899999999994,
+          "estimated_cost_usd": 0.033404
+        },
+        {
+          "page_number": 294,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.888500391905744,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 54.86655011757173,
+          "comparison_time_ms": 33317.453,
+          "estimated_cost_usd": 0.0262815
+        },
+        {
+          "page_number": 295,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.65353162504765,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 62.89605948751429,
+          "comparison_time_ms": 34773.799,
+          "estimated_cost_usd": 0.02749425
+        },
+        {
+          "page_number": 296,
+          "extractor_id": "E01",
+          "text_metrics_score": 70.52622767973028,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 85.15786830391909,
+          "comparison_time_ms": 29062.847999999998,
+          "estimated_cost_usd": 0.02403625
+        },
+        {
+          "page_number": 297,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.522163522668878,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 79,
+          "final_score": 51.75664905680066,
+          "comparison_time_ms": 40306.579,
+          "estimated_cost_usd": 0.0319515
+        },
+        {
+          "page_number": 298,
+          "extractor_id": "E01",
+          "text_metrics_score": 26.642747472519353,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 73.1928242417558,
+          "comparison_time_ms": 38885.816,
+          "estimated_cost_usd": 0.02947
+        },
+        {
+          "page_number": 299,
+          "extractor_id": "E01",
+          "text_metrics_score": 28.07889093546393,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 60.02366728063918,
+          "comparison_time_ms": 30128.207,
+          "estimated_cost_usd": 0.02462075
+        },
+        {
+          "page_number": 300,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.11356522005487,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 66.33406956601647,
+          "comparison_time_ms": 29170.295,
+          "estimated_cost_usd": 0.023005499999999998
+        },
+        {
+          "page_number": 301,
+          "extractor_id": "E01",
+          "text_metrics_score": 16.77065388148433,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 89,
+          "final_score": 58.431196164445296,
+          "comparison_time_ms": 22745.698999999997,
+          "estimated_cost_usd": 0.01521625
+        },
+        {
+          "page_number": 302,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.71012994223464,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.41303898267039,
+          "comparison_time_ms": 34128.613000000005,
+          "estimated_cost_usd": 0.027980750000000002
+        },
+        {
+          "page_number": 303,
+          "extractor_id": "E01",
+          "text_metrics_score": 9.639202084922642,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 75,
+          "final_score": 47.89176062547679,
+          "comparison_time_ms": 51182.321,
+          "estimated_cost_usd": 0.03597825
+        },
+        {
+          "page_number": 304,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.745772379036758,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 80,
+          "final_score": 51.223731713711025,
+          "comparison_time_ms": 53630.532,
+          "estimated_cost_usd": 0.03876425
+        },
+        {
+          "page_number": 305,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.94144055296499,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 57.282432165889496,
+          "comparison_time_ms": 30153.778,
+          "estimated_cost_usd": 0.0218645
+        },
+        {
+          "page_number": 306,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.93471009808718,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 58.78041302942615,
+          "comparison_time_ms": 37548.952,
+          "estimated_cost_usd": 0.025256
+        },
+        {
+          "page_number": 307,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.128442668865,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 63.0385328006595,
+          "comparison_time_ms": 35634.738,
+          "estimated_cost_usd": 0.025914000000000003
+        },
+        {
+          "page_number": 308,
+          "extractor_id": "E01",
+          "text_metrics_score": 9.21091286700208,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 75,
+          "final_score": 47.763273860100625,
+          "comparison_time_ms": 40121.057,
+          "estimated_cost_usd": 0.03347575
+        },
+        {
+          "page_number": 309,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.205901766822,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 52.8617705300466,
+          "comparison_time_ms": 30370.82,
+          "estimated_cost_usd": 0.028472499999999998
+        },
+        {
+          "page_number": 310,
+          "extractor_id": "E01",
+          "text_metrics_score": 28.477095971111268,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 60.14312879133338,
+          "comparison_time_ms": 23461.948,
+          "estimated_cost_usd": 0.01995
+        },
+        {
+          "page_number": 311,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.924262302558489,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 53.37727869076754,
+          "comparison_time_ms": 48569.276000000005,
+          "estimated_cost_usd": 0.0356405
+        },
+        {
+          "page_number": 312,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.249593158473223,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 56.47487794754196,
+          "comparison_time_ms": 37946.857,
+          "estimated_cost_usd": 0.025193
+        },
+        {
+          "page_number": 313,
+          "extractor_id": "E01",
+          "text_metrics_score": 11.818248361858622,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 65.74547450855758,
+          "comparison_time_ms": 33271.168000000005,
+          "estimated_cost_usd": 0.02594725
+        },
+        {
+          "page_number": 314,
+          "extractor_id": "E01",
+          "text_metrics_score": 26.229902909265935,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 73.06897087277977,
+          "comparison_time_ms": 33955.935,
+          "estimated_cost_usd": 0.02931425
+        },
+        {
+          "page_number": 315,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.95468255751195,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 68.18640476725358,
+          "comparison_time_ms": 45035.686,
+          "estimated_cost_usd": 0.028630000000000003
+        },
+        {
+          "page_number": 316,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.5647533233935,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 77.06942599701804,
+          "comparison_time_ms": 25075.586000000003,
+          "estimated_cost_usd": 0.01965425
+        },
+        {
+          "page_number": 317,
+          "extractor_id": "E01",
+          "text_metrics_score": 8.472419898921478,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 64.74172596967644,
+          "comparison_time_ms": 28683.492000000002,
+          "estimated_cost_usd": 0.024142999999999998
+        },
+        {
+          "page_number": 318,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.77079046330789,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 80.73123713899236,
+          "comparison_time_ms": 30148.351000000002,
+          "estimated_cost_usd": 0.01974875
+        },
+        {
+          "page_number": 319,
+          "extractor_id": "E01",
+          "text_metrics_score": 9.393083947931853,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 66.81792518437956,
+          "comparison_time_ms": 45230.627,
+          "estimated_cost_usd": 0.0339955
+        },
+        {
+          "page_number": 320,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.24669617443314,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 65.17400885232995,
+          "comparison_time_ms": 46720.608,
+          "estimated_cost_usd": 0.028357
+        },
+        {
+          "page_number": 321,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.999891955390474,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 79.89996758661714,
+          "comparison_time_ms": 19680.424,
+          "estimated_cost_usd": 0.01696975
+        },
+        {
+          "page_number": 322,
+          "extractor_id": "E01",
+          "text_metrics_score": 10.78815366954672,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 63.63644610086401,
+          "comparison_time_ms": 30450.209000000003,
+          "estimated_cost_usd": 0.024129
+        },
+        {
+          "page_number": 323,
+          "extractor_id": "E01",
+          "text_metrics_score": 16.15795034802802,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 65,
+          "final_score": 43.8473851044084,
+          "comparison_time_ms": 42600.101,
+          "estimated_cost_usd": 0.03331825
+        },
+        {
+          "page_number": 324,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.94842244883903,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 67.48452673465171,
+          "comparison_time_ms": 30549.140000000003,
+          "estimated_cost_usd": 0.024298749999999997
+        },
+        {
+          "page_number": 325,
+          "extractor_id": "E01",
+          "text_metrics_score": 75.2864187519416,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 85.38592562558247,
+          "comparison_time_ms": 22248.376,
+          "estimated_cost_usd": 0.01984675
+        },
+        {
+          "page_number": 326,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.75180915410593,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 86,
+          "final_score": 70.42554274623178,
+          "comparison_time_ms": 39984.358,
+          "estimated_cost_usd": 0.028458499999999998
+        },
+        {
+          "page_number": 327,
+          "extractor_id": "E01",
+          "text_metrics_score": 34.96647561874271,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 63.28994268562281,
+          "comparison_time_ms": 33712.876000000004,
+          "estimated_cost_usd": 0.023282
+        },
+        {
+          "page_number": 328,
+          "extractor_id": "E01",
+          "text_metrics_score": 27.218797418526155,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 71.56563922555785,
+          "comparison_time_ms": 28853.235,
+          "estimated_cost_usd": 0.024211250000000004
+        },
+        {
+          "page_number": 329,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.695269172198412,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 66.00858075165952,
+          "comparison_time_ms": 39416.674,
+          "estimated_cost_usd": 0.030366
+        },
+        {
+          "page_number": 330,
+          "extractor_id": "E01",
+          "text_metrics_score": 52.96018416906732,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 79.88805525072019,
+          "comparison_time_ms": 22692.072,
+          "estimated_cost_usd": 0.0169365
+        },
+        {
+          "page_number": 331,
+          "extractor_id": "E01",
+          "text_metrics_score": 11.11403821619515,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 53.134211464858545,
+          "comparison_time_ms": 31611.043999999998,
+          "estimated_cost_usd": 0.0288015
+        },
+        {
+          "page_number": 332,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.554032251461644,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 79,
+          "final_score": 51.166209675438495,
+          "comparison_time_ms": 63180.297000000006,
+          "estimated_cost_usd": 0.04039875000000001
+        },
+        {
+          "page_number": 333,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.382678968481635,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 90,
+          "final_score": 68.21480369054449,
+          "comparison_time_ms": 29993.690000000002,
+          "estimated_cost_usd": 0.02388225
+        },
+        {
+          "page_number": 334,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.798548164881947,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 72,
+          "final_score": 57.03956444946458,
+          "comparison_time_ms": 34006.853,
+          "estimated_cost_usd": 0.032322500000000004
+        },
+        {
+          "page_number": 335,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.475438800145547,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 80,
+          "final_score": 62.34263164004366,
+          "comparison_time_ms": 47720.125,
+          "estimated_cost_usd": 0.03813775
+        },
+        {
+          "page_number": 336,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.440151152795464,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 60.53204534583864,
+          "comparison_time_ms": 42575.248999999996,
+          "estimated_cost_usd": 0.03523975
+        },
+        {
+          "page_number": 337,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.155748629543496,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 66.74672458886305,
+          "comparison_time_ms": 42351.222,
+          "estimated_cost_usd": 0.032921
+        },
+        {
+          "page_number": 338,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.06150209513968,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 65.2184506285419,
+          "comparison_time_ms": 40804.382,
+          "estimated_cost_usd": 0.02880675
+        },
+        {
+          "page_number": 339,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.371110776828578,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 61.411333233048566,
+          "comparison_time_ms": 40747.774,
+          "estimated_cost_usd": 0.036722
+        },
+        {
+          "page_number": 340,
+          "extractor_id": "E01",
+          "text_metrics_score": 15.163383176914477,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 66.14901495307434,
+          "comparison_time_ms": 47830.449,
+          "estimated_cost_usd": 0.03650325
+        },
+        {
+          "page_number": 341,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.291312773357689,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 67.08739383200731,
+          "comparison_time_ms": 25547.629,
+          "estimated_cost_usd": 0.022592499999999998
+        },
+        {
+          "page_number": 342,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.42291163026129,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 67.72687348907839,
+          "comparison_time_ms": 22040.842,
+          "estimated_cost_usd": 0.0150395
+        },
+        {
+          "page_number": 343,
+          "extractor_id": "E01",
+          "text_metrics_score": 56.54771427940254,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 77.36431428382076,
+          "comparison_time_ms": 35957.926,
+          "estimated_cost_usd": 0.02427775
+        },
+        {
+          "page_number": 344,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.21456638669165,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.9643699160075,
+          "comparison_time_ms": 28132.123,
+          "estimated_cost_usd": 0.022244249999999997
+        },
+        {
+          "page_number": 345,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.41349647610155,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 81.52404894283046,
+          "comparison_time_ms": 20096.908,
+          "estimated_cost_usd": 0.018870249999999998
+        },
+        {
+          "page_number": 346,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.17588662907093,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 82.95276598872128,
+          "comparison_time_ms": 23535.896999999997,
+          "estimated_cost_usd": 0.021346499999999997
+        },
+        {
+          "page_number": 347,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.046641000557194,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 78.11399230016715,
+          "comparison_time_ms": 32236.853000000003,
+          "estimated_cost_usd": 0.024545499999999998
+        },
+        {
+          "page_number": 348,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.638894267285465,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 80.09166828018564,
+          "comparison_time_ms": 24702.75,
+          "estimated_cost_usd": 0.0195195
+        },
+        {
+          "page_number": 349,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.735439305214086,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 81.32063179156422,
+          "comparison_time_ms": 23897.769,
+          "estimated_cost_usd": 0.018721500000000002
+        },
+        {
+          "page_number": 350,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.554684574145206,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 80.06640537224357,
+          "comparison_time_ms": 31480.463,
+          "estimated_cost_usd": 0.022008000000000003
+        },
+        {
+          "page_number": 351,
+          "extractor_id": "E01",
+          "text_metrics_score": 62.91819419717317,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 82.27545825915195,
+          "comparison_time_ms": 30875.98,
+          "estimated_cost_usd": 0.0218645
+        },
+        {
+          "page_number": 352,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.85099054554275,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 84,
+          "final_score": 72.65529716366282,
+          "comparison_time_ms": 22637.482,
+          "estimated_cost_usd": 0.017332
+        },
+        {
+          "page_number": 353,
+          "extractor_id": "E01",
+          "text_metrics_score": 63.433458919628585,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.03003767588858,
+          "comparison_time_ms": 27558.060999999998,
+          "estimated_cost_usd": 0.021603750000000005
+        },
+        {
+          "page_number": 354,
+          "extractor_id": "E01",
+          "text_metrics_score": 50.07150634147329,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 81,
+          "final_score": 73.62145190244199,
+          "comparison_time_ms": 32327.255,
+          "estimated_cost_usd": 0.023702
+        },
+        {
+          "page_number": 355,
+          "extractor_id": "E01",
+          "text_metrics_score": 33.05405662446247,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 66.71621698733874,
+          "comparison_time_ms": 27777.645,
+          "estimated_cost_usd": 0.02289
+        },
+        {
+          "page_number": 356,
+          "extractor_id": "E01",
+          "text_metrics_score": 32.19304006212187,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 61.857912018636554,
+          "comparison_time_ms": 37940.214,
+          "estimated_cost_usd": 0.032079250000000004
+        },
+        {
+          "page_number": 357,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.387199139858783,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 56.21615974195763,
+          "comparison_time_ms": 45329.46599999999,
+          "estimated_cost_usd": 0.031169250000000003
+        },
+        {
+          "page_number": 358,
+          "extractor_id": "E01",
+          "text_metrics_score": 30.683040873284902,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 58.404912261985466,
+          "comparison_time_ms": 36454.554000000004,
+          "estimated_cost_usd": 0.026299000000000003
+        },
+        {
+          "page_number": 359,
+          "extractor_id": "E01",
+          "text_metrics_score": 26.83431068119611,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 57.250293204358826,
+          "comparison_time_ms": 41580.468,
+          "estimated_cost_usd": 0.0255675
+        },
+        {
+          "page_number": 360,
+          "extractor_id": "E01",
+          "text_metrics_score": 20.333420147020714,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 81,
+          "final_score": 54.70002604410622,
+          "comparison_time_ms": 31798.136,
+          "estimated_cost_usd": 0.028152249999999997
+        },
+        {
+          "page_number": 361,
+          "extractor_id": "E01",
+          "text_metrics_score": 25.675480127352674,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 83,
+          "final_score": 57.5026440382058,
+          "comparison_time_ms": 51238.121,
+          "estimated_cost_usd": 0.03041325
+        },
+        {
+          "page_number": 362,
+          "extractor_id": "E01",
+          "text_metrics_score": 37.108857211020585,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 57.932657163306175,
+          "comparison_time_ms": 32169.553999999996,
+          "estimated_cost_usd": 0.023894500000000003
+        },
+        {
+          "page_number": 363,
+          "extractor_id": "E01",
+          "text_metrics_score": 35.49776205363352,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 57.44932861609006,
+          "comparison_time_ms": 40288.311,
+          "estimated_cost_usd": 0.0265335
+        },
+        {
+          "page_number": 364,
+          "extractor_id": "E01",
+          "text_metrics_score": 36.64136700345434,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 84,
+          "final_score": 61.392410101036305,
+          "comparison_time_ms": 31523.359,
+          "estimated_cost_usd": 0.02550975
+        },
+        {
+          "page_number": 365,
+          "extractor_id": "E01",
+          "text_metrics_score": 38.44838370443167,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 85,
+          "final_score": 72.5345151113295,
+          "comparison_time_ms": 28780.587,
+          "estimated_cost_usd": 0.023576
+        },
+        {
+          "page_number": 366,
+          "extractor_id": "E01",
+          "text_metrics_score": 60.16755759129395,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.65026727738818,
+          "comparison_time_ms": 27332.638,
+          "estimated_cost_usd": 0.020275500000000002
+        },
+        {
+          "page_number": 367,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.972365802785724,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 87,
+          "final_score": 61.19170974083571,
+          "comparison_time_ms": 37823.183,
+          "estimated_cost_usd": 0.03253075
+        },
+        {
+          "page_number": 368,
+          "extractor_id": "E01",
+          "text_metrics_score": 65.50889702935508,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 83.65266910880652,
+          "comparison_time_ms": 24570.219,
+          "estimated_cost_usd": 0.02093
+        },
+        {
+          "page_number": 369,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.74743215223314,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 77.12422964566994,
+          "comparison_time_ms": 27234.516,
+          "estimated_cost_usd": 0.019013750000000003
+        },
+        {
+          "page_number": 370,
+          "extractor_id": "E01",
+          "text_metrics_score": 11.511972649227136,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 88,
+          "final_score": 56.25359179476814,
+          "comparison_time_ms": 31106.908,
+          "estimated_cost_usd": 0.024732749999999998
+        },
+        {
+          "page_number": 371,
+          "extractor_id": "E01",
+          "text_metrics_score": 17.41691713416751,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 54.42507514025025,
+          "comparison_time_ms": 42717.920999999995,
+          "estimated_cost_usd": 0.0335755
+        },
+        {
+          "page_number": 372,
+          "extractor_id": "E01",
+          "text_metrics_score": 18.16982174037253,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 56.45094652211176,
+          "comparison_time_ms": 30928.492,
+          "estimated_cost_usd": 0.024559499999999998
+        },
+        {
+          "page_number": 373,
+          "extractor_id": "E01",
+          "text_metrics_score": 42.940401874995324,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 81,
+          "final_score": 61.4821205624986,
+          "comparison_time_ms": 33347.71,
+          "estimated_cost_usd": 0.025042500000000002
+        },
+        {
+          "page_number": 374,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.34107263626128,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 82.40232179087839,
+          "comparison_time_ms": 26788.345,
+          "estimated_cost_usd": 0.02198175
+        },
+        {
+          "page_number": 375,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.03771538397523,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 85,
+          "final_score": 53.11131461519257,
+          "comparison_time_ms": 38124.475,
+          "estimated_cost_usd": 0.033958749999999996
+        },
+        {
+          "page_number": 376,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.61450719238867,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 77.6843521577166,
+          "comparison_time_ms": 16537.443,
+          "estimated_cost_usd": 0.014528500000000001
+        },
+        {
+          "page_number": 377,
+          "extractor_id": "E01",
+          "text_metrics_score": 12.462667485126195,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 79,
+          "final_score": 51.13880024553786,
+          "comparison_time_ms": 33885.281,
+          "estimated_cost_usd": 0.028171500000000002
+        },
+        {
+          "page_number": 378,
+          "extractor_id": "E01",
+          "text_metrics_score": 11.286511503502256,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 52.58595345105067,
+          "comparison_time_ms": 30966.878999999997,
+          "estimated_cost_usd": 0.02826775
+        },
+        {
+          "page_number": 379,
+          "extractor_id": "E01",
+          "text_metrics_score": 23.951421115592392,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 69.98542633467771,
+          "comparison_time_ms": 23318.487999999998,
+          "estimated_cost_usd": 0.016016
+        },
+        {
+          "page_number": 380,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.158968395745326,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 66,
+          "final_score": 51.6476905187236,
+          "comparison_time_ms": 31515.655,
+          "estimated_cost_usd": 0.02436
+        },
+        {
+          "page_number": 381,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.531874498800974,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 78,
+          "final_score": 70.4595623496403,
+          "comparison_time_ms": 44549.245,
+          "estimated_cost_usd": 0.02628675
+        },
+        {
+          "page_number": 382,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.78234135678113,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 74.73470240703433,
+          "comparison_time_ms": 54259.268,
+          "estimated_cost_usd": 0.0327495
+        },
+        {
+          "page_number": 383,
+          "extractor_id": "E01",
+          "text_metrics_score": 54.40405628465751,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 82,
+          "final_score": 75.52121688539725,
+          "comparison_time_ms": 34230.634000000005,
+          "estimated_cost_usd": 0.025035500000000002
+        },
+        {
+          "page_number": 384,
+          "extractor_id": "E01",
+          "text_metrics_score": 48.68343699430403,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 79,
+          "final_score": 72.0050310982912,
+          "comparison_time_ms": 45213.758,
+          "estimated_cost_usd": 0.031031000000000003
+        },
+        {
+          "page_number": 385,
+          "extractor_id": "E01",
+          "text_metrics_score": 45.75354624630795,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 82,
+          "final_score": 62.92606387389238,
+          "comparison_time_ms": 35229.880000000005,
+          "estimated_cost_usd": 0.02529975
+        },
+        {
+          "page_number": 386,
+          "extractor_id": "E01",
+          "text_metrics_score": 53.98508446885516,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 77.79552534065655,
+          "comparison_time_ms": 31473.587,
+          "estimated_cost_usd": 0.02410275
+        },
+        {
+          "page_number": 387,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.46288518435783,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 64,
+          "final_score": 50.83886555530735,
+          "comparison_time_ms": 31962.314,
+          "estimated_cost_usd": 0.024465
+        },
+        {
+          "page_number": 388,
+          "extractor_id": "E01",
+          "text_metrics_score": 59.91925938912217,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 81.97577781673665,
+          "comparison_time_ms": 30029.601,
+          "estimated_cost_usd": 0.02070425
+        },
+        {
+          "page_number": 389,
+          "extractor_id": "E01",
+          "text_metrics_score": 51.42470890277434,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 79.4274126708323,
+          "comparison_time_ms": 33093.187999999995,
+          "estimated_cost_usd": 0.0216755
+        },
+        {
+          "page_number": 390,
+          "extractor_id": "E01",
+          "text_metrics_score": 49.72887072500495,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 76.51866121750149,
+          "comparison_time_ms": 28398.95,
+          "estimated_cost_usd": 0.0231595
+        },
+        {
+          "page_number": 391,
+          "extractor_id": "E01",
+          "text_metrics_score": 61.33449690583996,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 92,
+          "final_score": 83.60034907175199,
+          "comparison_time_ms": 28129.22,
+          "estimated_cost_usd": 0.022393
+        },
+        {
+          "page_number": 392,
+          "extractor_id": "E01",
+          "text_metrics_score": 4.4957120739194085,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 81,
+          "final_score": 49.94871362217582,
+          "comparison_time_ms": 36636.882999999994,
+          "estimated_cost_usd": 0.03599575
+        },
+        {
+          "page_number": 393,
+          "extractor_id": "E01",
+          "text_metrics_score": 7.96976284574257,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 63,
+          "final_score": 40.19092885372277,
+          "comparison_time_ms": 61710.222,
+          "estimated_cost_usd": 0.059703000000000006
+        },
+        {
+          "page_number": 394,
+          "extractor_id": "E01",
+          "text_metrics_score": 14.498591130185964,
+          "table_metrics_score": 0.0,
+          "llm_comparison_score": 78,
+          "final_score": 51.14957733905579,
+          "comparison_time_ms": 33481.383,
+          "estimated_cost_usd": 0.025956
+        },
+        {
+          "page_number": 395,
+          "extractor_id": "E01",
+          "text_metrics_score": 37.09582626374545,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 91,
+          "final_score": 75.72874787912363,
+          "comparison_time_ms": 29317.812,
+          "estimated_cost_usd": 0.01944775
+        },
+        {
+          "page_number": 396,
+          "extractor_id": "E01",
+          "text_metrics_score": 40.95552766830156,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 89,
+          "final_score": 75.68665830049046,
+          "comparison_time_ms": 27063.636,
+          "estimated_cost_usd": 0.02063075
+        },
+        {
+          "page_number": 397,
+          "extractor_id": "E01",
+          "text_metrics_score": 47.78055218948894,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 75.93416565684669,
+          "comparison_time_ms": 19179.475,
+          "estimated_cost_usd": 0.015799
+        },
+        {
+          "page_number": 398,
+          "extractor_id": "E01",
+          "text_metrics_score": 13.123112373943258,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 83,
+          "final_score": 63.736933712182974,
+          "comparison_time_ms": 28539.682,
+          "estimated_cost_usd": 0.02338525
+        },
+        {
+          "page_number": 399,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.5742313509031,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 87,
+          "final_score": 74.07226940527093,
+          "comparison_time_ms": 34615.031,
+          "estimated_cost_usd": 0.023842
+        },
+        {
+          "page_number": 400,
+          "extractor_id": "E01",
+          "text_metrics_score": 39.19843339062933,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 90,
+          "final_score": 75.75953001718881,
+          "comparison_time_ms": 33664.676,
+          "estimated_cost_usd": 0.0251335
+        },
+        {
+          "page_number": 401,
+          "extractor_id": "E01",
+          "text_metrics_score": 21.57146642990948,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 69.27143992897284,
+          "comparison_time_ms": 32077.564000000002,
+          "estimated_cost_usd": 0.0242865
+        },
+        {
+          "page_number": 402,
+          "extractor_id": "E01",
+          "text_metrics_score": 29.18697608085525,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 88,
+          "final_score": 71.55609282425658,
+          "comparison_time_ms": 32094.735,
+          "estimated_cost_usd": 0.02202025
+        },
+        {
+          "page_number": 403,
+          "extractor_id": "E01",
+          "text_metrics_score": 41.616446795791504,
+          "table_metrics_score": 100.0,
+          "llm_comparison_score": 86,
+          "final_score": 74.08493403873746,
+          "comparison_time_ms": 36293.840000000004,
+          "estimated_cost_usd": 0.0278985
+        }
+      ],
+      "score_std_dev": 11.096669385630333,
+      "min_page_score": 38.44470676866637,
+      "max_page_score": 87.22854676642407,
+      "median_page_score": 72.6181937257204,
+      "total_pages": 403,
+      "successful_comparisons": 403,
+      "total_comparison_time_ms": 16745272.295999996,
+      "total_comparison_cost_usd": 9.878639749999998,
+      "is_reference": false
+    }
+  ],
+  "total_pages": 403,
+  "extractors_compared": 2,
+  "weights": {
+    "text_metrics": 0.3,
+    "table_metrics": 0.1,
+    "llm_comparison": 0.6
+  },
+  "started_at": "2026-01-30T16:16:23.077046",
+  "completed_at": "2026-01-30T21:34:26.517305",
+  "total_runtime_seconds": 19083.440259,
+  "total_comparison_cost_usd": 9.878639749999998
+}

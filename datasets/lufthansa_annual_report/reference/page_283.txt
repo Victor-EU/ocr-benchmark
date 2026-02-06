@@ -1,0 +1,130 @@
+283
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+T138	 NOTE ON INCOME TAXES RECOGNISED FOR OTHER COMPREHENSIVE INCOME
+2024
+2023
+in €m
+Amount before 
+income taxes
+Tax expenses/ 
+Tax income
+Amount after 
+income taxes
+Amount before 
+income taxes
+Tax expenses/ 
+Tax income
+Amount after 
+income taxes
+Differences from currency translation
+35
+–
+35
+270
+–
+270
+Subsequent measurement of financial assets and liabilities at fair value (with recycling)
+19
+–3
+16
+18
+–10
+8
+Subsequent measurement of financial assets at fair value (without recycling)
+1
+–
+1
+5
+–
+5
+Subsequent measurement of hedges – cash flow hedge reserve
+1,048
+–259
+789
+–234
+58
+–176
+Subsequent measurement of hedges – costs of hedging
+–79
+19
+–60
+–131
+31
+–100
+Other comprehensive income from equity investments accounted for using the equity method – reclassifiable
+13
+–
+13
+–7
+–
+–7
+Revaluation of defined-benefit pension plans
+177
+67
+244
+–665
+310
+–355
+Other expenses and income recognised directly in equity (with recycling)
+3
+–
+3
+–
+–
+–
+Other expenses and income recognised directly in equity (without recycling)
+–4
+6
+2
+8
+–
+8
+Other comprehensive income
+1,213
+–170
+1,043
+–736
+389
+–347
+The overall change in shareholders' equity is shown in table ↗ T088 Consolidated statement of 
+changes in shareholders’ equity.
+35.	 Pension provisions
+The Lufthansa Group’s pension obligations comprise both defined benefit and defined contri-
+bution plans and include both obligations to make current payments and entitlements to future 
+pension payments.
+In addition to various actuarial risks such as interest rate risk, life-expectancy risk and the risk 
+of salary increases, the pension plans expose the Group primarily to financial risks in connection 
+with plan assets.
+Obligations under defined benefit pension plans for employees of the Lufthansa Group related 
+mostly to pension obligations in Germany, Switzerland, Austria and the USA. Various commitments 
+have been made to different groups of employees.
+Germany
+Between 2015 and 2017, all employee groups transitioned from defined benefit plans to 
+defined contribution plans with a capital guarantee during the vesting period. Specific regula-
+tions and transition dates differ for the various employee groups (ground staff, cockpit and 
+cabin crew), but pension entitlements accrued under the previous schemes up to the respective 
+transition dates have been retained unchanged. Under the new system, each employee has 
+an individual contribution account, to which the employing company regularly credits contri­
+butions based on salary levels. The value of the contribution account depends on the performance 
+of specially designated age-group funds, in which contributions are generally fully funded. The 
+Company guarantees the preservation of contributions for ground and cabin crew employees, 
+while cockpit crew members receive a minimum return equal to the guaranteed interest rate 
+of life insurers (currently 1% per year). Employees may also make voluntary contributions to their 
+accounts. When an employee reaches retirement age, the accumulated balance is converted 
+into an annuity on the basis of the applicable BilMoG interest rate in accordance with Section 
+253 Paragraph 2 HGB, subject to a pension adjustment of 1% per annum. Employees in all 
+three professional groups also have the option to receive their pension assets as a lump sum or 
+in instalments.
+In addition to their retirement benefits, cockpit crew members are additionally entitled to a 
+transitional pension arrangement covering the period from the end of their active in-flight service 
+until the beginning of their statutory/Company pension plans. Transitional benefits depend on 
+the number of years of service and the final salary before retirement (final salary plan). Contri-
+butions to the individual pension accounts continue to be credited while transitional benefits 
+are being received. Since 2021, the projected average retirement age for pilots has been 60. 

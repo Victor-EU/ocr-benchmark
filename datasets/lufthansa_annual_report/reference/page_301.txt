@@ -1,0 +1,34 @@
+301
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+42.	 Current advance payments received, deferred income and  
+other non-financial liabilities
+T161	 CURRENT ADVANCE PAYMENTS RECEIVED, DEFERRED INCOME AND OTHER NON-FINANCIAL LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Liabilities for other taxes
+281
+355
+Accrued expense for holiday, flexible working hours and overtime
+290
+262
+Advance payments received
+18
+14
+Deferred income
+45
+45
+Other non-financial liabilities
+75
+46
+709
+722
+Other non-financial liabilities also include the current portion of obligations under share-based 
+remuneration agreements measured at fair value (↗ Note 39).

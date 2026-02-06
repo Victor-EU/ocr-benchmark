@@ -1,0 +1,131 @@
+176
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+AR 43
+Biogenic Scope 1­ 
+­emissions
+The combustion of sustainable aviation fuel in flight operations gives 
+rise to biogenic emissions. The method for calculating the volume of 
+sustainable aviation fuel is described in Sections 37 and 38 of this 
+table. The volume of biogenic emissions is the product of the amount 
+of sustainable aviation fuel consumed, multiplied by the correspond-
+ing emissions factors. For more information on emissions factors in 
+Scope 1, see Section 48a.
+Low uncertainty, as based on primary 
+data
+High
+Carbon data 
+­validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+48b
+Percentage of Scope 1 
+GHG emissions covered 
+by the EU ETS
+Based on the data collected regarding Scope 1 GHG emissions, the 
+Lufthansa Group calculates the percentage of emissions covered by 
+the EU ETS as follows: 
+Percentage of Scope 1 GHG emissions from regulated emissions 
+trading schemes = (Scope 1 GHG emissions from regulated emissions 
+trading schemes in tonnes * 100) / Total Scope 1 GHG emissions in 
+tonnes 
+The amount of Scope 1 GHG emissions that fall under the EU ETS is 
+recorded monthly by Risk Controlling and covers all of the Lufthansa 
+Group’s consolidated companies for CSRD purposes.
+For all Scope 1 emissions, please see the 
+description from Paragraph 47, ESRS E1. 
+The percentage of Scope 1 GHG emis-
+sions from regulated emissions trading 
+schemes is based on primary data col-
+lected by Risk Controlling. Therefore, the 
+measurement uncertainty is considered 
+low
+High
+Carbon data 
+­validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+49
+Scope 2 emissions 
+­(location-based and 
+market-based)
+Scope 2 includes all GHG emissions resulting from purchased elec-
+tricity, heating and cooling, especially from their use in buildings. As 
+with Scope 1, all companies identified as relevant for the CSRD report 
+were included in the calculation. In addition, in keeping with Para-
+graph 46 under ESRS E1, there was a review of the existence of 
+operational control for companies not included, for example in the 
+case of joint ventures and joint operations. The review found no such 
+operational control. 
+The Scope 2 GHG emissions were calculated using both the loca-
+tion-based and market-based method. 
+The emissions factors published by the International Energy Agency 
+(IEA) were used as a standard source for the location-based Scope 2 
+emissions. Emissions factors provided by the Department for Envi-
+ronment, Food and Rural Affairs (DEFRA) were used for district heat-
+ing and cooling. 
+In principle, the market-based Scope 2 emissions are determined 
+with the help of the guarantees of origin for green electricity. How-
+ever, the retired credits are not yet available at the time of reporting. 
+Therefore, the share of purchased electricity covered by guarantees 
+of origin is estimated on the basis of contractual agreements. Based 
+on the agreements, the Lufthansa Group currently assumes a share of 
+approx. 60%.  For all market-based Scope 2 emissions without guar-
+antees of origin for green power, the Lufthansa Group uses the emis-
+sions factors from the International Energy Agency (IEA), as for the 
+location-based method.
+In principle, there is also the potential for 
+measurement uncertainty for Scope 2 
+given how the energy data is collected. In 
+addition, the share of guarantees of origin 
+is estimated based on contractual data 
+at the time of reporting for the market-­
+based Scope 2 emissions. This means 
+there is measurement uncertainty
+Location-­
+based: high; 
+market-­
+based given 
+estimations 
+of two input 
+factors: 
+medium
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+(continued)

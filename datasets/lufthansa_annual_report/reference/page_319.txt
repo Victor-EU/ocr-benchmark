@@ -1,0 +1,232 @@
+319
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Other disclosures
+The Lufthansa Group uses the hypothetical derivative method to calculate changes in the value 
+of hedged items designated as being part of a hedging relationship.
+T185	 DESIGNATED HEDGED ITEMS IN HEDGING RELATIONSHIPS
+in €m
+2024
+2023
+Carrying amount of 
+liabilities
+Change in fair value of 
+hedged items – 
+­designated risk
+Change in fair value of 
+hedged items – 
+non-designated risk
+Base adjustment of 
+hedged items from fair 
+value hedges – 
+­cumulative
+Carrying amount of 
+liabilities
+Change in fair value of 
+hedged items – 
+­designated risk
+Change in fair value of 
+hedged items – 
+non-designated risk
+Base adjustment of 
+hedged items from fair 
+value hedges – 
+­cumulative
+Fair value hedge
+Interest rate hedges – interest rate swaps
+–4,247
+–108
+–
+70
+–4,204
+41
+–
+295
+Cash flow hedge
+Fuel hedging – options
+–
+35
+37
+–
+–
+–5
+138
+–
+Exchange rate hedging – forwards
+–
+–818
+44
+–
+–
+518
+–21
+–
+Interest rate hedges – interest rate swaps
+–
+–29
+–
+–
+–
+54
+–
+–
+Total
+–4,247
+–920
+81
+70
+–4,204
+608
+117
+295
+T186	 STATEMENT OF EQUITY RECONCILIATION FOR CASH FLOW HEDGES
+in €m
+2024
+2023
+As of 
+1 Jan 2024
+Gains or losses 
+from effective 
+hedging 
+relationships
+Reclassification 
+to 
+profit or loss
+Reclassification 
+to acquisition 
+costs of 
+inventories
+Reclassification 
+to acquisition 
+costs of 
+aircraft
+As of 
+31 Dec 2024
+As of 
+1 Jan 2023
+Gains or losses 
+from effective 
+hedging 
+relationships
+Reclassification 
+to profit or loss
+Reclassification 
+to acquisition 
+costs of 
+inventories
+Reclassification 
+to acquisition 
+costs of 
+aircraft
+As of 
+31 Dec 2023
+OCI – cash flow hedge reserve
+486
+1,040
+–6
+–98
+–144
+1,278
+853
+–178
+–65
+–12
+–112
+486
+Fuel hedging – options
+16
+64
+–
+–98
+–
+–18
+11
+17
+–
+–12
+–
+16
+Exchange rate hedging – forwards
+475
+989
+–6
+–
+–144
+1,314
+840
+–188
+–65
+–
+–112
+475
+Interest rate hedges – interest rate 
+swaps
+–5
+–13
+–
+–
+–
+–18
+2
+–7
+–
+–
+–
+–5
+OCI – cost of hedging
+378
+–79
+–
+–
+–
+299
+509
+–131
+–
+–
+–
+378
+Fuel hedging – options
+–183
+–25
+–
+–
+–
+–208
+–41
+–142
+–
+–
+–
+–183
+Exchange rate hedging – forwards
+561
+–54
+–
+–
+–
+507
+550
+11
+–
+–
+–
+561
+Total
+864
+961
+–6
+–98
+–144
+1,577
+1,362
+–309
+–65
+–12
+–112
+864

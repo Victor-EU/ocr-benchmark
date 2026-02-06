@@ -1,0 +1,18 @@
+{
+  "source_pdf": "Lufthansa annual report.pdf",
+  "total_pages": 403,
+  "successful_pages": 403,
+  "failed_pages": [],
+  "total_processing_time_seconds": 11088.895820856094,
+  "average_time_per_page_seconds": 27.515870523216115,
+  "config": {
+    "device": "cpu",
+    "force_full_page_ocr": true,
+    "ocr_lang": [
+      "en",
+      "de"
+    ],
+    "num_threads": 4
+  },
+  "processed_at": "2026-01-31T13:19:54.020615"
+}

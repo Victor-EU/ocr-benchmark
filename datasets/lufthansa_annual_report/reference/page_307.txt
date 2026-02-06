@@ -1,0 +1,70 @@
+307
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated cash flow statement
+Additional information on the cash flow statement
+Cash flow from operating activities
+Cash flow from operating activities is derived from profit/loss before income taxes using the 
+indirect method. It is adjusted for non-cash income and expenses as well as changes in trade 
+working capital and in other assets/liabilities that are not attributable to investing or financing 
+activities. Cash flows related to pension obligations are shown entirely in cash flow from oper-
+ating activities. They also include payments received from the CTA plan assets that can be 
+called up to equalise pension payments.
+In the current financial year, the Group primarily recognised the following non-cash income and 
+expenses:
+T166
+SIGNIFICANT NON-CASH INCOME AND EXPENSES
+in €m
+2024
+2023
+Result of miscellaneous financial items
+6
+8
+Impairment on receivables
+63
+151
+Reversal of impairment on receivables
+–37
+–87
+Income from the reversal of provisions and accruals
+–296
+–360
+Adjustments to retirement and transitional benefit systems
+20
+24
+Total
+–244
+–264
+Trade working capital consists of changes in the carrying amounts of inventories, trade pay-
+ables and other liabilities, contract assets and down payments, other current assets and other 
+current liabilities, contract liabilities as well as current deferred income and prepaid expenses. 
+Other assets/liabilities mainly include corrections between pension expenses and payments, 
+changes in other provisions, accruals/deferrals and corrections for non-cash effects from currency 
+translation.
+The expiration of repo agreements for emissions certificates resulted in outflows of EUR 200m 
+in the financial year (previous year: EUR 0m). 
+Cash flow from investing (and cash management) activities
+Cash flows from investing and financing activities are calculated on the basis of payments.
+Investing cash flow results mainly from capital expenditure and disinvestments in non-current 
+assets. 
+A total of 15 passenger aircraft were sold and leased back in the financial year. These transac-
+tions generated total inflows of EUR 761m (previous year: EUR 690m from sale-and-leaseback 
+transactions).
+Additionally, the sale of the AirPlus Group resulted in a cash inflow of EUR 376m. As part of the 
+transaction, assets amounting to EUR 1,510m (of which EUR 1,439m were current and EUR 71m 
+were non-current) and liabilities amounting to EUR 1,155m (of which EUR 1,137m were current 
+and EUR 18m were non-current) were transferred to the buyer. Of the assets transferred, EUR 263m 
+related to cash and cash equivalents.
+Financing cash flow
+Financing cash flow also includes capital repayments and interest payments for lease liabilities. 
+In the financial year, Deutsche Lufthansa AG issued one EUR 750m euro bond and two EUR 500m 
+euro bonds, refinancing two maturing euro bonds with a nominal amount of EUR 500m each as 
+well as three promissory notes with a total nominal amount of EUR 750m. In addition, EUR 381m 
+was raised through aircraft financing, while EUR 527m was repaid.
+Financial liabilities and the instruments used to hedge them changed as follows in the 
+financial year:

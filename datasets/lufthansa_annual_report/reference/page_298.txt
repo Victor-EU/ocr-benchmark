@@ -1,0 +1,114 @@
+298
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+T156	 FAIR VALUE OF OPTION RIGHTS AND VIRTUAL SHARES AS OF 31 DEC 2023
+Number of 
+options/virtual 
+shares
+Fair value per 
+option/virtual 
+share in €
+Proportional 
+vested benefit
+Total fair value 
+in €
+Executive Board
+Virtual shares 2020
+571,106
+5.11
+90%
+2,636,592
+Virtual shares 2021
+957,126
+12.00
+100%
+11,485,512
+Virtual shares 2022
+1,084,286
+8.78
+100%
+9,520,031
+Virtual shares 2023
+863,873
+8.92
+100%
+7,705,747
+Managers
+Options 2020
+2,140
+4,422
+77%
+7,286,572
+Options 2021
+1,807
+4,692
+51%
+4,324,006
+Option rights 2023
+2,163,130
+7.77
+33%
+5,602,507
+Total options and virtual shares
+5,643,468
+48,560,967
+of which options
+3,947
+of which virtual shares
+3,476,391
+of which option rights
+2,163,130
+The fair value of equity-settled share commitments for the 2023 and 2024 programmes was 
+EUR 13.9m (previous year: EUR 5.6m) and was measured based on a valuation model. At the time 
+of the award the model used an expected weighted volatility of 43% for 2023 and 37% for 2024 
+and a price of EUR 8.94 for 2023 and EUR 7.23 for 2024 for the Lufthansa share. The expected 
+volatility was derived from historic volatilities. A risk-free interest rate of 2.96% for 2023 and 
+2.60% for 2024 was applied for the model. Assumptions for correlations between the Lufthansa 
+share price and the performance of the NYSE Arca Global Airline Index were based on historical 
+share and index performance.
+Staff turnover of 6.69% is assumed when accounting for the liability resulting from the valua-
+tion of options, with the result that the recognised liability is less than the calculated fair value. 
+The measurement of option rights and virtual shares therefore results in an obligation of 
+EUR 26.3m as of the reporting date (previous year: EUR 41.5m), of which EUR 14.1m (previous 
+year: EUR 33.1m) is shown under non-current liabilities. The payout for expired virtual share 
+options of EUR 1.1m in the reporting year reduced the liability. The proportion of commitments 
+intended to be settled by equity instruments increases shareholders’ equity by EUR 8.3m 
+(previous year: EUR 5.6m) to a total of EUR 13.9m. Changes in the value of options or virtual 
+shares/option rights and the granting of additional virtual shares/option rights during the financial 
+year resulted in a total reduction in staff costs of EUR 6.2m.
+The weighted average share prices at the calculation date (except in the TSR programme for 
+the Executive Board) were used in the Monte Carlo simulation. As stated in the terms of the 
+programme, these are 50-day averages for Deutsche Lufthansa AG shares and the shares of 
+competitors included in the peer group basket. The volatilities and correlations used are 
+­forecasts for a specific date and maturity on the basis of current market estimates.
+The parameters used by the external service provider for the notional airline peer group basket 
+for the 2021 option package are shown in the following table:
+T157	 REFERENCE PRICE
+Options 2021
+Lufthansa
+EUR
+6.99
+Air France-KLM
+EUR
+4.10
+IAG
+GBP
+157.32
+Ryanair
+EUR
+16.40
+easyJet
+GBP
+625.16
+Turkish Airlines
+EUR
+1.73
+WIZZair
+GBP
+4,237.54

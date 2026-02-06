@@ -1,0 +1,165 @@
+benchmark:
+  name: "OCR Financial Document Benchmark"
+  version: "1.0.0"
+
+document:
+  source_pdf: "Lufthansa annual report.pdf"
+  page_dpi: 300
+  # Process all 403 pages
+  page_range:
+    start: 1
+    end: null  # null = all pages (403 total)
+
+extractors:
+  # Enable/disable individual extractors
+  E01_pymupdf:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: full_pdf
+  E02_tesseract:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: page_images
+    config:
+      lang: "eng+deu"
+      oem: 3
+      psm: 3
+  E03_docling:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: full_pdf
+    config:
+      # OCR Configuration
+      do_ocr: true
+      ocr_backend: "easyocr"  # Options: easyocr, tesseract, tesseract_cli, rapidocr, ocrmac
+      force_full_page_ocr: false  # Set true for scanned documents
+      ocr_lang: ["en", "de"]  # Languages for OCR (German for Lufthansa report)
+      # Table Extraction
+      do_table_structure: true
+      table_mode: "accurate"  # Options: fast, accurate
+      do_cell_matching: true
+      # Accelerator
+      device: "auto"  # Options: auto, cpu, cuda, mps
+      num_threads: 4
+  E04_paddle:
+    enabled: false  # Requires GPU and paddleocr installation
+    input_mode: page_images
+    config:
+      device: "cpu"
+  E05_llamaparse:
+    enabled: false  # No API key provided
+    input_mode: full_pdf
+    config:
+      result_type: "markdown"
+  E06_landing:
+    enabled: true  # Running Landing AI extraction
+    input_mode: full_pdf
+  E07_gpt:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: batched_pages
+    config:
+      model: "gpt-5.2"
+      batch_size: 10
+      detail: "high"
+      reasoning_effort: "high"  # none, low, medium, high, xhigh
+  E08_gemini_flash:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: batched_pages  # Uses page images like GPT
+    config:
+      model: "gemini-2.0-flash-exp"
+      batch_size: 20
+      dpi: 150
+  E09_gemini_pro:
+    enabled: false  # Disabled - running Landing AI only
+    input_mode: batched_pages  # Uses page images like GPT
+    config:
+      model: "gemini-1.5-pro"
+      batch_size: 25
+      dpi: 150
+
+judges:
+  J01_gpt:
+    enabled: true
+    model: "gpt-5.2"
+    reasoning_effort: "high"  # Use thinking for thorough evaluation
+    excluded_extractors: ["E07"]
+    reduced_weight_extractors: []
+  J02_gemini:
+    enabled: true
+    model: "gemini-3-pro"
+    thinking_level: "high"  # Use thinking for thorough evaluation
+    excluded_extractors: ["E09"]
+    reduced_weight_extractors: ["E08"]
+
+evaluation:
+  dimensions:
+    text_completeness:
+      weight: 0.25
+      scale: [1, 10]
+    text_accuracy:
+      weight: 0.25
+      scale: [1, 10]
+    table_extraction:
+      weight: 0.20
+      scale: [1, 10]
+      na_value: 7  # If no tables on page
+    layout_understanding:
+      weight: 0.20
+      scale: [1, 10]
+    structure_bonus:
+      weight: 0.10
+      scale: [0, 3]
+
+execution:
+  # Concurrency
+  local_extractors_parallel: 4
+  api_extractors_parallel: 2
+  judge_parallel: 3  # Increased for 4030 judgments
+
+  # Rate limits (requests per minute)
+  rate_limits:
+    openai: 500
+    google: 60
+    llama_cloud: 30
+    landing_ai: 60
+
+  # Checkpointing (more frequent for long runs)
+  checkpoint_interval: 25  # pages - checkpoint every 25 pages
+  resume_on_failure: true
+
+  # Timeouts (increased for large document with chunked processing)
+  extraction_timeout_seconds: 1800  # 30 minutes per extractor for 403 pages
+  judging_timeout_seconds: 180  # 3 minutes per judgment
+
+output:
+  results_dir: "results"
+  save_raw_responses: true
+  generate_sample_comparisons: true
+  sample_comparison_pages: [1, 50, 100, 150, 200, 250, 300, 350, 400]  # Pages across full document
+
+# Reference Benchmark Configuration
+# Compares all extractors against a reference (Landing AI = 100)
+reference_benchmark:
+  enabled: true
+  reference_extractor: "E06"  # Landing AI as gold standard
+
+  # Comparison judge (GPT-5.2 with thinking)
+  judge:
+    model: "gpt-5.2"
+    reasoning_effort: "high"  # Use deep thinking for accurate comparison
+
+  # Weights for combining scores (must sum to 1.0)
+  weights:
+    text_metrics: 0.30      # Automated text comparison (CER, WER, similarity)
+    table_metrics: 0.10     # Automated table structure comparison
+    llm_comparison: 0.60    # GPT-5.2 semantic comparison
+
+  # Comparison dimensions evaluated by LLM
+  dimensions:
+    text_similarity:
+      description: "How closely text matches the reference"
+    accuracy:
+      description: "Character/word-level accuracy vs reference"
+    table_match:
+      description: "Table structure and data accuracy"
+    structure_similarity:
+      description: "Document structure preservation"
+    semantic_equivalence:
+      description: "Meaning preservation (no hallucinations)"

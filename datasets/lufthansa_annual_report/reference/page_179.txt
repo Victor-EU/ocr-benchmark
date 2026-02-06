@@ -1,0 +1,144 @@
+179
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+E5 – Resource use and circular economy
+T061	 CALCULATION METHODS IN 2024 – ENVIRONMENT
+ESRS disclosure 
+­requirement
+Paragraph
+Data point/metric
+Basis for preparing and describing the parameters used,  
+description of the assumptions and methodology
+Sources of measurement uncertainty, 
+if applicable
+Resulting 
+accuracy 
+level
+External validation
+Planned measures for 
+accuracy improvement, 
+if applicable
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 7 
+­Emissions from employees 
+commuting in vehicles that 
+are owned or operated by 
+other companies 
+(Employee commuting)
+Emissions from employee commuting are calculated with the help of 
+statistical assumptions on the modes of transport used, the average 
+distances from the place of work, the average number of working 
+days and employees and the corresponding emissions factors for the 
+different modes of transport. The extent of remote working is also 
+taken into account. 
+The calculation is based on the Lufthansa Group’s own employee 
+data, microcensus data from the Federal Statistical Office of Ger-
+many and emissions factors provided by the German Environment 
+Agency.
+Emissions resulting from commuting by 
+Lufthansa Group employees are based on 
+an estimation method. There may be 
+measurement uncertainties, especially 
+due to assumptions regarding the extent 
+of remote working, the distances travelled 
+and the modes of transport used
+Medium
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 8 
+Emissions from operating 
+fixed assets that the 
+reporting company leases 
+(Upstream leased assets)
+Since the Lufthansa Group did not have any upstream leased assets 
+that made a material contribution to the Scope 3 emissions in the 
+reporting year, no emissions have been calculated or shown in this 
+category. Emissions from flights carried out by external airlines on 
+behalf of the Lufthansa Group airlines are calculated and reported in 
+Category 4.
+n/a
+n/a
+n/a
+n/a
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 9 
+Emissions from the trans-
+portation and distribution 
+of products to end con-
+sumers using vehicles and 
+equipment (Downstream 
+transportation and distri-
+bution)
+Total emissions calculated from the number of inspection and ferry 
+flights conducted on serviced aircraft (CAMO flights), the average 
+amount of kerosene consumed per flight and the corresponding 
+emissions factor for kerosene. 
+GHG emissions / emissions factors from the CAMO flights are 
+derived from the Small Emitters Tool provided by Eurocontrol and are 
+calculated in this way.
+As the emissions are calculated using the 
+Eurocontrol Small Emitters Tool, low 
+measurement uncertainty can be 
+assumed
+High
+Carbon data 
+validated by audit 
+company Müller-
+BBM
+No further action 
+needed
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 10 
+Emissions from third-
+party processing of sold 
+products that are further 
+processed, transformed or 
+integrated into another 
+product before being 
+used by the end consumer 
+(Processing of sold prod-
+ucts)
+Transport services are the core business activity of the Lufthansa 
+Group. The Lufthansa Group does not sell products that are pro-
+cessed or converted by third parties before reaching the end con-
+sumer. This category is therefore not material for the Lufthansa Group 
+and the emissions are not calculated.
+n/a
+n/a
+n/a
+n/a
+E1-6 Gross Scopes 1, 2, 3 
+and Total GHG emissions
+51
+Scope 3 Category 11 
+Emissions from the use of 
+sold products (Use of sold 
+products)
+Transport services are the core business activity of the Lufthansa 
+Group. The Lufthansa Group does not sell any products that cause 
+emissions in use that would make a material contribution to the 
+Scope 3 emissions. This category is therefore not material for the 
+Lufthansa Group and the emissions are not calculated.
+n/a
+n/a
+n/a
+n/a
+(continued)

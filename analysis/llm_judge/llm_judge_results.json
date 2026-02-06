@@ -1,0 +1,1626 @@
+{
+  "timestamp": "2026-02-06T10:13:52.804163",
+  "model": "gemini-3-pro-preview",
+  "total_cost_usd": 0.5119659999999999,
+  "extractors": {
+    "E12": {
+      "name": "ABBYY",
+      "pages_evaluated": 50,
+      "successful": 50,
+      "failed": 0,
+      "average_scores": {
+        "text_completeness": 9.7,
+        "text_accuracy": 8.54,
+        "table_extraction": 7.0,
+        "layout_understanding": 7.8,
+        "structure_bonus": 1.44
+      },
+      "input_tokens": 145565,
+      "output_tokens": 18403,
+      "cost_usd": 0.5119659999999999,
+      "page_results": [
+        {
+          "page_number": 2,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, TOC entries, and footer information is present in the output."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text content itself is highly accurate with virtually no typos. There is some noise generated from the navigation icons (e.g., 'C=', 'Q', '# ='), but the actual words are correct."
+            },
+            "table_extraction": {
+              "score": 4,
+              "is_na": false,
+              "reasoning": "The OCR attempted to structure the two-column TOC as a markdown table, but failed significantly in row alignment. Multiple distinct entries were merged into single cells (e.g., '16 17', '33 51'), and multi-line titles were misattributed (e.g., 'shareholders\u2019 equity' merged with the next entry 'Consolidated cash flow statement')."
+            },
+            "layout_understanding": {
+              "score": 5,
+              "reasoning": "The layout analysis struggled with the two-column structure. In the raw text, the reading order is disjointed. In the table representation, independent lists were forced into rows that do not align, causing content merging and structural confusion."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting (headers, bolding, tables) is applied."
+            },
+            "overall_reasoning": "While the OCR successfully captured all the text characters with high accuracy, the structural interpretation of the Table of Contents was poor. The attempt to force independent columns into a single grid resulted in merged entries and misalignment, making the structured output difficult to use programmatically."
+          },
+          "input_tokens": 2241,
+          "output_tokens": 405,
+          "error": null
+        },
+        {
+          "page_number": 8,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, titles, and body paragraphs has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The extraction accurately captures the characters but fails to properly de-hyphenate words split across lines (e.g., 'challeng- ing', 'new- ly', 'quar- ter', 'Com- pany\u2019s'), leaving artifacts in the text. There is also a missing space in 'ITAAirways'."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly converted into a linear reading flow, and headers were identified correctly."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used for headers and bold text. Reading order is preserved."
+            },
+            "overall_reasoning": "The extraction is very complete and preserves the layout well. However, the text accuracy score is lowered due to the systematic failure to reconstruct hyphenated words at line breaks, resulting in split words throughout the body text."
+          },
+          "input_tokens": 2075,
+          "output_tokens": 323,
+          "error": null
+        },
+        {
+          "page_number": 20,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the headers, three columns of body text, and page numbers was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "Generally good, but contains several specific errors: arrow icons are transcribed as the number '7', 'ITA Airways' is missing a space ('ITAAirways'), 'SBTi' has an extra space ('S BTi'), 'CO\u2082' is transcribed as 'CO,', and 'CDP' is misread as 'GDP'. There is also garbage text ('C=', 'Q') at the end representing the side icons."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a linear reading order, preserving paragraph breaks and distinguishing headers."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) is applied correctly to headers, and the reading order of the columns is preserved."
+            },
+            "overall_reasoning": "The OCR handled the complex three-column layout perfectly, maintaining the correct reading order. However, accuracy suffered slightly with specific character misrecognitions (e.g., 'GDP' vs 'CDP', 'CO,' vs 'CO\u2082') and the misinterpretation of graphical icons as numbers or garbage text."
+          },
+          "input_tokens": 2770,
+          "output_tokens": 374,
+          "error": null
+        },
+        {
+          "page_number": 26,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text, including headers, body paragraphs, table data, footnotes, and sidebar information, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are a few specific errors: 'Airbus A320neo' is OCR'd as 'Airbus A32Oneo' (digit 0 read as letter O). Footnote markers in the table are sometimes merged or misread (e.g., '4 1)' becomes '41', '18 2)' becomes '183)' in the markdown table). Hyphenated words at line breaks retain the hyphen and space (e.g., 'nu- merous')."
+            },
+            "table_extraction": {
+              "score": 7,
+              "is_na": false,
+              "reasoning": "The table is captured as a Markdown table, which is good, but the complex header structure (spanning multiple rows in the image) results in a disjointed header in Markdown. There are data errors in the table cells where footnote markers were merged with numbers or misread (e.g., '183)' instead of '18' with footnote 2)."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well-preserved, distinguishing between the sidebar, main body, and table. The inclusion of both a raw text representation and a structured Markdown table is helpful, though the raw text table is somewhat redundant."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "The output includes a Markdown table and bold formatting for headers."
+            },
+            "overall_reasoning": "The OCR provides a complete extraction of the page content. While the body text is largely accurate, the table extraction suffers from minor data integrity issues regarding footnote markers and a typo in a model name ('A32Oneo')."
+          },
+          "input_tokens": 3362,
+          "output_tokens": 459,
+          "error": null
+        },
+        {
+          "page_number": 37,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, columns, and footers was successfully captured without any omissions."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are several specific character errors: 'Economie' instead of 'Economic', 'Bal' instead of 'Ba1', and 'GDP' instead of 'CDP'. Additionally, the arrow icons at the end of sections are consistently misrecognized as the number '7', and there are minor hyphenation retention issues (e.g., 'Steen- bergen')."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly serialized into a logical reading order, and headers were properly distinguished from body text."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting was applied to headers, and the correct reading order of the columns was preserved."
+            },
+            "overall_reasoning": "The extraction is complete and follows the correct reading order. However, accuracy is slightly impacted by a few distinct character misrecognitions (e.g., GDP vs CDP, Bal vs Ba1) and the interpretation of graphical arrow icons as the number '7'."
+          },
+          "input_tokens": 2791,
+          "output_tokens": 350,
+          "error": null
+        },
+        {
+          "page_number": 42,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 8,
+              "reasoning": "The extracted text captures all narrative text and table content. However, the specific data labels and axis values within Chart C11 (e.g., 13,589, 16,811, -5,451, etc.) are completely missing."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are minor errors, such as 'Economie report' instead of 'Economic report'. Several words retain hyphenation from line breaks (e.g., 'ac- crued', 'for- eign', 'expen- ses')."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The table (T021) is extracted perfectly into a Markdown format at the end of the response, with all values correctly aligned to their respective headers (2024 vs 2023)."
+            },
+            "layout_understanding": {
+              "score": 6,
+              "reasoning": "The document follows a 3-column layout (Left: EBIT/Chart, Middle: Financial Result, Right: Net Profit). The OCR processed the columns out of logical order, starting with the Middle column, then the Right, and finally the Left. This disrupts the logical flow of the financial report."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "The response includes a well-formatted Markdown table."
+            },
+            "overall_reasoning": "The OCR provides high-quality text extraction and a perfect table reconstruction. However, it fails to capture data points inside the chart and significantly misorders the reading columns (reading the middle column first), which impacts the logical flow of the content."
+          },
+          "input_tokens": 2994,
+          "output_tokens": 424,
+          "error": null
+        },
+        {
+          "page_number": 43,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, body text, and table data, has been captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The text is mostly accurate, but there are a few errors such as 'Economie report' instead of 'Economic report', 'fora' instead of 'for a', and the arrow icon being interpreted as '7'."
+            },
+            "table_extraction": {
+              "score": 3,
+              "is_na": false,
+              "reasoning": "The table extraction is poor. The OCR failed to recognize the 5-column structure, merging the 'Income statement' and 'Reconciliation' columns for each year. Furthermore, it merged distinct rows (e.g., 'Total operating income' and 'Cost of materials') into single cells, making the data semantically incorrect and difficult to parse."
+            },
+            "layout_understanding": {
+              "score": 5,
+              "reasoning": "While the OCR correctly separated the main text from the table area, the internal layout of the table was misunderstood, resulting in merged rows and columns that destroy the document's logical structure."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is applied, though the table structure within it is flawed."
+            },
+            "overall_reasoning": "The OCR successfully captured the text content but failed significantly in structuring the complex financial table. Rows and columns were merged inappropriately, rendering the table data largely unusable without manual correction. Minor typos were also present in the body text."
+          },
+          "input_tokens": 3158,
+          "output_tokens": 381,
+          "error": null
+        },
+        {
+          "page_number": 56,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the main content, headers, and sidebars has been successfully captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. The only notable error is the misinterpretation of the diagonal arrow icon (\u2197) used for cross-references as the digit '7' (e.g., '7 Employees' instead of '\u2197 Employees'). Hyphenated words at line breaks are preserved with the hyphen."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "There are no tables present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was processed correctly, converting the three columns into a logical single-column reading order. Headings are correctly identified."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) is applied correctly to headings, and the reading order of the columns is perfectly preserved."
+            },
+            "overall_reasoning": "The OCR quality is excellent, capturing all text in the correct reading order despite the complex three-column layout. The only minor flaw is the recognition of a graphical arrow symbol as the number 7."
+          },
+          "input_tokens": 2804,
+          "output_tokens": 332,
+          "error": null
+        },
+        {
+          "page_number": 60,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including headers, body text, table data, and footers, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. There are minor artifacts related to line-break hyphenation (e.g., 'mod- ernise', 'pre- vious') where a space was retained, and some garbage characters ('C=', 'Q') generated from the non-text UI icons on the right."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The table is extracted perfectly into a Markdown format at the end of the output, with all numerical values and headers correctly aligned."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The multi-column layout was linearized reasonably well, prioritizing the main article text. However, the table content appears twice (once as unstructured vertical text, and again as a structured table at the end), which indicates a slight redundancy in layout processing."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "The output includes a well-formatted Markdown table."
+            },
+            "overall_reasoning": "This is a high-quality extraction. It captures all text and data accurately, successfully converting the complex financial table into a clean Markdown format, despite some minor noise from graphical elements and redundant raw text."
+          },
+          "input_tokens": 3125,
+          "output_tokens": 365,
+          "error": null
+        },
+        {
+          "page_number": 75,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "The majority of the body text is captured. Some text within the chart area (specifically the percentage range '\u2265 2 < 10 %') is missing."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "Main body text is generally accurate, though '\u2265' symbols are transcribed as '>' or missing. There are typos in the chart labels ('Probability c occurence') and artifacts from UI buttons ('C=', 'Q') included."
+            },
+            "table_extraction": {
+              "score": 3,
+              "is_na": false,
+              "reasoning": "The risk evaluation matrix (C21) is treated as unstructured text. Axis labels and values are scrambled and lose their spatial meaning, making the data uninterpretable."
+            },
+            "layout_understanding": {
+              "score": 4,
+              "reasoning": "The reading order is significantly flawed. The text flows from the first column to the text below the chart in the second column ('...or to risks arising from deviations...'), but the OCR inserts the entire third column in between, breaking the sentence and logical flow."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used for headers."
+            },
+            "overall_reasoning": "The OCR captures the text content well but fails to maintain the correct reading order across the three-column layout, splitting a sentence with unrelated content. The extraction of the chart/matrix data is poor and unstructured."
+          },
+          "input_tokens": 2761,
+          "output_tokens": 365,
+          "error": null
+        },
+        {
+          "page_number": 83,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, footers, page numbers, and body content across all three columns, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is extremely accurate with no character errors found. The only minor imperfection is the retention of soft hyphens from line breaks (e.g., 'organi- sational', 'man- age') instead of de-hyphenating the words, which is common in raw OCR."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "There are no tables present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was handled perfectly, converting the three visual columns into a correct logical reading order. Headers and section titles are correctly identified."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) is applied correctly to section headings, and the logical reading order across columns is preserved."
+            },
+            "overall_reasoning": "This is an excellent extraction. The complex three-column layout was serialized into the correct reading order without issue. Text accuracy is high, with the only minor note being the preservation of line-break hyphens."
+          },
+          "input_tokens": 2762,
+          "output_tokens": 342,
+          "error": null
+        },
+        {
+          "page_number": 93,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, the main list of board members, and the footnote, was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate with one recurring error: the superscript footnote marker '1)' is consistently misread as '15' (e.g., under Christine Behle, Arne Christian Karstens, and Marvin Reschinsky). Otherwise, names and titles are perfect."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "The content consists of multi-column lists of names rather than a structured data table."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The OCR correctly identified the multi-column layout and serialized the text in the correct reading order (column by column), preserving the logical flow of the document."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for headers and bold text. The complex reading order of the columns is preserved perfectly."
+            },
+            "overall_reasoning": "The extraction is excellent, capturing all content and handling the three-column layout perfectly. The only minor flaw is the misinterpretation of the superscript '1)' as '15' in several instances."
+          },
+          "input_tokens": 2148,
+          "output_tokens": 341,
+          "error": null
+        },
+        {
+          "page_number": 101,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 5,
+              "reasoning": "The extraction captures the left-hand column (main text) almost perfectly but completely omits the entire right-hand column containing the list of 10 Sustainable Development Goals (SDGs), which represents about 30% of the page content."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text that was extracted is very accurate. There is a minor interpretation error where an arrow icon (\u2197) is transcribed as '7' ('7 T222 SDG Index'), and some soft hyphens are retained with spaces (e.g., 'digi- talisation'), but otherwise, the spelling and punctuation are correct."
+            },
+            "table_extraction": {
+              "score": 1,
+              "is_na": true,
+              "reasoning": "There are no traditional data tables. The missing right-hand column is a structured list of items with icons, which was not extracted."
+            },
+            "layout_understanding": {
+              "score": 5,
+              "reasoning": "The OCR failed to handle the two-column layout effectively. While it correctly sequenced the main text, it completely ignored the content of the sidebar column, only capturing its header at the very end."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting (bolding) is applied correctly to headers."
+            },
+            "overall_reasoning": "The OCR performed well on the main narrative text with high accuracy but failed significantly in completeness by missing the entire sidebar section detailing the SDGs. The extraction ends abruptly at the header of that section."
+          },
+          "input_tokens": 2254,
+          "output_tokens": 386,
+          "error": null
+        },
+        {
+          "page_number": 103,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, paragraphs, table content, and footnotes, has been captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "Text is generally accurate, but there are specific recurring errors with technical symbols: 'CO\u2082' is consistently misread as 'CO,' (e.g., 'Grammes CO, per revenue', 'CO,e'). There are also some minor punctuation errors like double quotes ('leadership circle\"\")')."
+            },
+            "table_extraction": {
+              "score": 9,
+              "is_na": false,
+              "reasoning": "The extraction includes excellent Markdown tables at the end of the output that correctly structure the data from T046 and T047, despite the raw text stream being messy. The structure is perfect, though the text accuracy issues (CO,) persist within the table cells."
+            },
+            "layout_understanding": {
+              "score": 4,
+              "reasoning": "The reading order in the raw text stream is severely compromised in the middle section. The engine interleaves rows from Table T046 (middle column) and Table T047 (right column), causing the text to jump back and forth between topics (e.g., mixing 'Respect for human rights' with 'Ground' staff counts). While the appended Markdown tables fix this for data usage, the linear text representation is confusing."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "The output correctly uses Markdown formatting for headers and generates clean Markdown tables at the end to represent the structured data."
+            },
+            "overall_reasoning": "The OCR captured all content but struggled significantly with the reading order of the multi-column layout, resulting in interleaved text from two adjacent tables. However, it successfully recovered the data by generating structured Markdown tables at the end, making the output useful despite the layout confusion."
+          },
+          "input_tokens": 2966,
+          "output_tokens": 452,
+          "error": null
+        },
+        {
+          "page_number": 117,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the headers, body columns, and footers was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate, though there are minor spacing issues (e.g., 'forthe' instead of 'for the') and retention of soft hyphens with spaces (e.g., 'pro- cesses')."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a linear reading order, and headers were distinctively recognized."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used for bold headers, and the correct reading order of the columns is preserved."
+            },
+            "overall_reasoning": "The OCR provided a high-quality extraction, correctly handling the three-column layout and preserving reading order. Minor issues include missing spaces between some words and the interpretation of UI icons as garbage text at the end."
+          },
+          "input_tokens": 2724,
+          "output_tokens": 308,
+          "error": null
+        },
+        {
+          "page_number": 122,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the page, including headers, table content, and footers, has been captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "Text is largely accurate. Minor issues include 'IRC' instead of 'IRO', 'ofthe' spacing error, and retained hyphenation from line breaks (e.g., 'pro- cesses', 'modernisa- tions'). The arrow icon is represented as '7'."
+            },
+            "table_extraction": {
+              "score": 4,
+              "is_na": false,
+              "reasoning": "While the table content is captured, the Markdown structure is invalid. The header rows define 4 or 5 columns, while the data rows contain 8 columns. This mismatch prevents the table from rendering correctly."
+            },
+            "layout_understanding": {
+              "score": 7,
+              "reasoning": "The general structure of the page is understood, separating headers and footers. However, the complex column spans in the table headers caused the structural representation of the table to fail."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting (bolding) is used effectively."
+            },
+            "overall_reasoning": "The OCR performed excellently on text recognition but struggled with the complex table structure. The resulting Markdown table is malformed due to inconsistent column counts between headers and data rows."
+          },
+          "input_tokens": 3218,
+          "output_tokens": 349,
+          "error": null
+        },
+        {
+          "page_number": 125,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the page, including headers, table content, and footers, has been captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are several specific errors: 'IRO' is misread as 'IRC', the arrow icon (\u2197) is misread as the number '7', 'ESRS2 SBM-3' is spaced incorrectly as 'ESRS2SBM- 3', and there is a missing space in 'ofthe'. Additionally, a hallucinated artifact '## &=' appears."
+            },
+            "table_extraction": {
+              "score": 7,
+              "is_na": false,
+              "reasoning": "The table is captured in Markdown, but the table title is incorrectly formatted as a data row at the top. The content of merged cells (the 'Impacts' and 'Response' columns) is split across the 'Negative impact' and 'Risk' rows, which breaks the sentences mid-flow, though this is a common limitation of Markdown tables."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The extraction correctly identifies the headers and the table structure. However, it outputs the content twice (once as linear text, once as a table), and misinterprets graphical icons as text characters."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "The output utilizes Markdown formatting for the table and headers."
+            },
+            "overall_reasoning": "The OCR captures all the text but suffers from minor character recognition errors (confusing 'O' with 'C', icons with numbers) and layout artifacts. The table is structured but includes the title as a malformed row."
+          },
+          "input_tokens": 2523,
+          "output_tokens": 416,
+          "error": null
+        },
+        {
+          "page_number": 136,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "Most text is captured, including the main content and headers. However, the markdown table representation at the end is truncated mid-sentence. The raw text dump preceding the table contains the full text."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are several recurring errors: the arrow symbol (\u2197) is consistently misread as the number '7', 'IRO' is misread as 'IRC', and spacing issues like 'ofthe' occur. Hyphenated words at line breaks are not rejoined (e.g., 'identi- fied')."
+            },
+            "table_extraction": {
+              "score": 5,
+              "is_na": false,
+              "reasoning": "The extraction attempts a markdown table, but it handles multi-line cell content poorly. Text from one cell (e.g., 'review ofthe implications...') spills into the row below, misaligning the data. The table headers are also split awkwardly, and the table is truncated at the bottom."
+            },
+            "layout_understanding": {
+              "score": 6,
+              "reasoning": "The document is primarily a complex table. While the headers are identified, the structural relationship between columns is compromised in the table extraction due to row misalignment. The dual output (text dump followed by a partial table) is somewhat confusing."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used for the table and headers, though the table structure itself is flawed."
+            },
+            "overall_reasoning": "The OCR captures the bulk of the text but struggles with the complex table layout, resulting in misaligned rows where content spills into the wrong cells. Accuracy is impacted by specific symbol misinterpretations (arrows to '7') and lack of hyphenation handling."
+          },
+          "input_tokens": 3242,
+          "output_tokens": 430,
+          "error": null
+        },
+        {
+          "page_number": 147,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the headers, table headers, and table content is present in the extraction."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. The only recurring error is the misinterpretation of the orange arrow icon (\u2197) as the number '7' in the final column."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The table is perfectly reconstructed in Markdown format. Columns align correctly, empty cells are respected, and row content is accurate."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The document structure is well-preserved, separating the page headers from the main table content. The inclusion of a structured Markdown table demonstrates excellent layout understanding."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "The output includes a well-formatted Markdown table and correctly identifies headers."
+            },
+            "overall_reasoning": "This is an excellent extraction. The complex table is captured perfectly in Markdown format. The only minor flaw is the OCR engine interpreting the graphical arrow bullet points as the digit '7'."
+          },
+          "input_tokens": 3945,
+          "output_tokens": 310,
+          "error": null
+        },
+        {
+          "page_number": 154,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, body content across three columns, and footers, was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There is a systematic error where the subscript '2' in 'CO2' is consistently recognized as a comma (e.g., 'CO, emissions', 'CO, price'). Additionally, hyphenated words at line breaks (e.g., 'meet- ing', 'sustain- abilitytargets') are not always de-hyphenated correctly."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was processed correctly, preserving the logical reading order from the first column to the third. Headers and lists are structurally distinct."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is applied to headers, and the complex multi-column reading order is preserved perfectly."
+            },
+            "overall_reasoning": "The extraction is very high quality in terms of structure and completeness, successfully navigating a three-column layout. The score is slightly impacted by a recurring character recognition error regarding chemical formulas (CO2 read as CO,)."
+          },
+          "input_tokens": 2636,
+          "output_tokens": 346,
+          "error": null
+        },
+        {
+          "page_number": 161,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the header, footer, main body, and sidebars has been successfully captured without any omissions."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The extraction has recurring errors with chemical formulas, consistently misinterpreting the subscript '2' in 'CO\u2082' as a comma (e.g., 'CO,', 'non-CO,'). Additionally, words split by line breaks in the original document retain the hyphen and space in the output (e.g., 'sec- ond', 'unaf- fected'), rather than being reconstructed into whole words."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "There are no tables present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a logical linear reading order. Headings and list items are correctly identified and formatted."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "The extraction uses Markdown bolding for headers and preserves the correct reading order of the columns."
+            },
+            "overall_reasoning": "The OCR provides a complete capture of the document's content with excellent layout preservation. However, accuracy is slightly impacted by the misrecognition of subscripts (CO\u2082 becoming CO,) and the failure to de-hyphenate words broken across lines."
+          },
+          "input_tokens": 2812,
+          "output_tokens": 363,
+          "error": null
+        },
+        {
+          "page_number": 172,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including headers, body text across three columns, and page numbers, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are several spacing and concatenation errors, particularly related to line breaks and hyphenation (e.g., \"repur- pose\", \"Single- Use\", \"data forthis\", \"Theexact\", \"Part -145\"). An arrow icon was misrecognized as the digit \"7\"."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present on this page."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The multi-column layout was correctly processed in the proper reading order. The top navigation menu items were slightly merged onto a single line, but the overall structure is well-preserved."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "The extraction uses markdown for bold headers and correctly preserves the column-based reading order."
+            },
+            "overall_reasoning": "The OCR captured all content with excellent reading order preservation for the complex 3-column layout. However, the accuracy score is impacted by multiple issues with de-hyphenation and missing spaces between words."
+          },
+          "input_tokens": 2827,
+          "output_tokens": 342,
+          "error": null
+        },
+        {
+          "page_number": 179,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the page, including headers, footers, and the full content of the table rows, is present in the extracted text (specifically in the linear section before the table)."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate, though it retains line-break hyphens from the original layout (e.g., 'Ger- many', 'trans- portation') instead of de-hyphenating them."
+            },
+            "table_extraction": {
+              "score": 8,
+              "is_na": false,
+              "reasoning": "The extraction attempts a Markdown table which is structurally correct and aligns data well. However, the table at the bottom of the output is truncated mid-sentence in the final cell, although the content exists in the linear text section above."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well-preserved, correctly identifying headers, the table title, and the tabular nature of the data."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used effectively for headers and the table structure."
+            },
+            "overall_reasoning": "The OCR provides a very complete and accurate extraction of the text. It includes the content twice: once as linear text blocks and once as a Markdown table. While the Markdown table is truncated at the very end, the linear text ensures no data is lost. Minor hyphenation artifacts are the only accuracy issue."
+          },
+          "input_tokens": 3338,
+          "output_tokens": 376,
+          "error": null
+        },
+        {
+          "page_number": 181,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the page, including headers, table content, and page numbers, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is largely accurate, but there are several de-hyphenation errors where words split across lines in the original were not rejoined correctly (e.g., 'amou nt', 'fore- cast', 'cumula- tively', 'Manage- ment')."
+            },
+            "table_extraction": {
+              "score": 6,
+              "is_na": false,
+              "reasoning": "A markdown table is generated, but the structure is flawed. The table title is conflated with the first row of headers, causing misalignment. Additionally, multiline cell content is split across separate markdown rows rather than being contained within a single cell, which breaks the logical row structure."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The layout is generally well-understood. The system correctly identified the content as a table and attempted to format it as such. The reading order of the text blocks prior to the table representation is also correct."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting (tables, bolding) is applied."
+            },
+            "overall_reasoning": "The OCR captured all text with high character accuracy, though it struggled slightly with rejoining hyphenated words. The table extraction was attempted but resulted in a malformed header and fragmented rows, making the table difficult to parse programmatically despite being visually readable."
+          },
+          "input_tokens": 3049,
+          "output_tokens": 389,
+          "error": null
+        },
+        {
+          "page_number": 183,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, three columns, and footer areas was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate, though there is a minor spacing error ('ortangible' instead of 'or tangible') and line-break hyphens were retained with spaces (e.g., 'achieve- ment', 'eco- nomic') rather than being de-hyphenated."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a logical linear reading order, with headers and lists properly distinguished."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting was applied effectively to headers and lists, and the complex column reading order was preserved perfectly."
+            },
+            "overall_reasoning": "The OCR provided a near-perfect extraction of the text content, handling the three-column layout flawlessly. The only minor deductions are for the retention of soft hyphens from line breaks and a single missing space."
+          },
+          "input_tokens": 2724,
+          "output_tokens": 323,
+          "error": null
+        },
+        {
+          "page_number": 195,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the three-column layout, including headers, footers, and body content, has been successfully extracted without any omissions."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. Minor issues include the retention of line-break hyphens as hard characters (e.g., 'per- sonnel', 'execu- tives'), a typo where a closing parenthesis became a curly brace ('Belgium}'), and 'S1' being read as 'SI' in the sub-header."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The multi-column layout was linearized correctly, preserving the reading order perfectly across columns. There is a minor issue where a new list item ('Additional measures for female leadership') was merged into the previous line instead of starting a new paragraph."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) is applied correctly to headers, and the complex multi-column reading order is preserved."
+            },
+            "overall_reasoning": "The OCR provides an excellent extraction of a complex three-column document. It captures all text in the correct order. The score is slightly impacted by the failure to de-hyphenate words broken across lines and a couple of minor punctuation errors."
+          },
+          "input_tokens": 2648,
+          "output_tokens": 376,
+          "error": null
+        },
+        {
+          "page_number": 207,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, footer, and three columns of content was successfully captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The text is largely accurate, but the OCR failed to de-hyphenate words split across lines in the original document (e.g., 'per- sonal', 'com- petitive', 'informa- tion'), leaving hyphens or spaces in the middle of words. There is also a missing space in 'theirflights'."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The multi-column layout was correctly serialized into reading order. However, the header 'Data protection, privacy and security are customer benefits' was merged into the following paragraph without a line break."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) was applied to headers, and the correct reading order of the columns was preserved."
+            },
+            "overall_reasoning": "The OCR provided a complete extraction of the text with correct reading order for the multi-column layout. The primary deductions are for the failure to reconstruct hyphenated words at line breaks and one instance of a header merging with the body text."
+          },
+          "input_tokens": 2620,
+          "output_tokens": 355,
+          "error": null
+        },
+        {
+          "page_number": 214,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, body content across three columns, and footer information, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is largely accurate, but there are a few artifacts in the third column (e.g., '=', 'd=', 'S') likely caused by the navigation icons on the right side of the page. Hyphenation from line breaks is preserved literally (e.g., 'protec- tion')."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was handled perfectly, with the text flow correctly following from the bottom of the first column to the top of the second, and so on."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting (bolding) is applied to headers, and the complex multi-column reading order is correctly preserved."
+            },
+            "overall_reasoning": "The OCR performed excellently in capturing the text and maintaining the correct reading order of a three-column layout. The only minor flaw is the inclusion of noise characters in the third column corresponding to the graphical icons on the page margin."
+          },
+          "input_tokens": 2672,
+          "output_tokens": 348,
+          "error": null
+        },
+        {
+          "page_number": 226,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the three columns, headers, and footers has been successfully captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. Minor issues include transcribing the arrow icon (\u2197) as the digit '7' (e.g., '7 S2 - ESRS 2') and 'G1' as 'Gl'. Words split across lines retain their hyphens or soft hyphens (e.g., 'require- ments') rather than being de-hyphenated."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a linear reading order (Column 1 -> Column 2 -> Column 3). Headers and bold sections are correctly identified."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for headers and bold text. The correct reading order of the columns is preserved."
+            },
+            "overall_reasoning": "The OCR provides an excellent extraction of the document. It correctly serializes the three-column layout into a readable stream and preserves formatting. The only minor flaws are the misinterpretation of a graphical arrow symbol as a number and the lack of de-hyphenation for words split across lines."
+          },
+          "input_tokens": 2603,
+          "output_tokens": 371,
+          "error": null
+        },
+        {
+          "page_number": 229,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "Almost all visible text is captured, including the main tables, headers, and side text. No significant omissions of content."
+            },
+            "text_accuracy": {
+              "score": 7,
+              "reasoning": "The text characters are mostly correct, but the header of Table T077 is severely garbled (e.g., 'REPRI', 'ESENTATION', 'INFI') because the OCR interleaved column headers into the title. There are also artifacts like 'd=' and 'Q'."
+            },
+            "table_extraction": {
+              "score": 4,
+              "is_na": false,
+              "reasoning": "The OCR attempts to create a single massive table that incorrectly merges two distinct tables (T077 and T078) and the narrative text column into one grid. While the row alignment is visually preserved, the semantic structure is broken, and the headers are a mess."
+            },
+            "layout_understanding": {
+              "score": 3,
+              "reasoning": "The layout analysis failed to distinguish between the main table, the side table, and the text column. The raw text output interleaves lines from these distinct sections, destroying the reading order and logical flow."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is applied to the table structure."
+            },
+            "overall_reasoning": "The OCR captures the text content well but fails completely on layout structure. It merges separate tables and text columns into a single incoherent grid, garbling the main table header and interleaving unrelated text streams."
+          },
+          "input_tokens": 3686,
+          "output_tokens": 381,
+          "error": null
+        },
+        {
+          "page_number": 243,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "Almost all text is present, including footnotes and headers. Minor omissions in spacing or specific characters."
+            },
+            "text_accuracy": {
+              "score": 5,
+              "reasoning": "Significant errors in financial figures make the data unreliable (e.g., 'A 905' instead of '4,905', '-Q2' instead of '-92', '200' instead of '298'). Several typos in text ('inf lows', 'foracquisitions')."
+            },
+            "table_extraction": {
+              "score": 3,
+              "is_na": false,
+              "reasoning": "The extraction attempts to merge two side-by-side tables but fails structurally. Data from the left table (e.g., '2,312') is merged into the text description of the right table. Rows are misaligned, and cell content is corrupted."
+            },
+            "layout_understanding": {
+              "score": 4,
+              "reasoning": "The OCR engine failed to distinguish the two-column layout correctly, reading across columns in the raw text phase. This resulted in interleaved text and numbers, breaking the logical flow."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "A Markdown table was generated, though its quality is poor."
+            },
+            "overall_reasoning": "The document contains a complex side-by-side table layout which the OCR failed to parse correctly. This led to reading order issues where text and numbers from different columns were interleaved. Additionally, there are severe OCR hallucinations in the numerical data (letters replacing numbers), rendering the financial extraction highly inaccurate."
+          },
+          "input_tokens": 3743,
+          "output_tokens": 398,
+          "error": null
+        },
+        {
+          "page_number": 244,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the header, titles, and body paragraphs (across both columns) was captured successfully."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "Text is highly accurate. Minor errors include misinterpreting graphical icons as characters (e.g., an arrow becomes '7', a link icon becomes 'd') and retaining soft hyphens with spaces (e.g., 'Interna- tional', 'require- ments') instead of de-hyphenating."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present on this page."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The OCR correctly handled the multi-column layout, seamlessly connecting the text from the bottom of the left column to the top of the right column."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used for headers and bold text. The complex reading order (columns) was preserved perfectly."
+            },
+            "overall_reasoning": "The extraction is excellent, capturing all content and correctly linearizing the two-column layout. The only imperfections are minor artifacts related to graphical icons and the handling of line-break hyphens."
+          },
+          "input_tokens": 2448,
+          "output_tokens": 334,
+          "error": null
+        },
+        {
+          "page_number": 254,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including headers, footers, and body paragraphs, has been captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate with only minor issues: the arrow icon is transcribed as '7', there is a missing space in 'orvalue' (last paragraph of right column), and the sidebar icons generated some garbage text ('C=', 'Q')."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present on this page."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The two-column layout is generally respected, separating the left and right columns. However, the final paragraph of the left column ('Hedging transactions are used to secure...') was placed at the very end of the output, after the right column text, disrupting the reading order."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Basic markdown formatting is used for headers and page numbers, but bold formatting within the body text (e.g., 'Derivative financial instruments') was not preserved."
+            },
+            "overall_reasoning": "The OCR provides a high-quality extraction of the text content with very few character errors. The main flaw is a layout issue where the last paragraph of the first column is displaced to the end of the document."
+          },
+          "input_tokens": 2596,
+          "output_tokens": 362,
+          "error": null
+        },
+        {
+          "page_number": 264,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, paragraphs, and table data, has been captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "Text is largely accurate. There is a minor error in the table header 'T1O7' (letter 'O' instead of digit '0') and some hyphenation artifacts ('attribut- able')."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The tables (T106 and T107) are perfectly reconstructed in Markdown format at the end of the output, with correct headers, row alignment, and values."
+            },
+            "layout_understanding": {
+              "score": 5,
+              "reasoning": "The document has a two-column layout which the OCR failed to preserve in the linear text stream. It reads across columns (e.g., placing the right-column text 'Net interest improved...' immediately after the left-column header '12. Net interest'), resulting in a jumbled reading order for the narrative sections."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown tables are provided, which is a significant plus, though the reading order of the main text is compromised."
+            },
+            "overall_reasoning": "The OCR captures all content and extracts tables perfectly into Markdown. However, the linear text stream suffers significantly from poor layout analysis, mixing left and right columns and disrupting the narrative flow."
+          },
+          "input_tokens": 2796,
+          "output_tokens": 374,
+          "error": null
+        },
+        {
+          "page_number": 273,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text, including headers, footers, paragraphs, and complex table data, has been completely captured."
+            },
+            "text_accuracy": {
+              "score": 10,
+              "reasoning": "The extracted text is highly accurate. Numeric data in the tables matches the image perfectly, and text paragraphs are transcribed without errors."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "Despite the complex layout where Table T118 is positioned to the right of Table T117, the extractor successfully separated them into two distinct, perfectly formatted Markdown tables."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The raw text stream exhibits some interleaving of the two side-by-side tables (reading across the page), which confuses the linear reading order. However, the final structured output correctly separates the components."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "The output includes well-formatted Markdown tables and preserves header formatting."
+            },
+            "overall_reasoning": "The OCR quality is exceptional. It successfully digitized a complex page with side-by-side tables and text columns. While the raw text dump reflects the visual line-by-line reading order (causing some interleaving), the final structured Markdown tables are perfect, capturing all data points accurately."
+          },
+          "input_tokens": 3738,
+          "output_tokens": 349,
+          "error": null
+        },
+        {
+          "page_number": 283,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, table content, body paragraphs, and page numbers, has been extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. A minor artifact occurred where a diagonal arrow icon was interpreted as '7' ('table 7 T088'), but all financial figures and narrative text are correct."
+            },
+            "table_extraction": {
+              "score": 5,
+              "is_na": false,
+              "reasoning": "While the data within the table cells is correct, the generated Markdown table is structurally invalid. The header row defines only 3 columns, while the data rows contain 7 columns, causing misalignment and rendering issues."
+            },
+            "layout_understanding": {
+              "score": 4,
+              "reasoning": "The reading order is significantly scrambled. The text flow from the bottom of the left column ('...up to the respective') to the top of the right column ('transition dates...') is broken. The OCR places the right column text before the section header ('35. Pension provisions') and the rest of the left column, disrupting the logical flow."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used for headers and the table attempt."
+            },
+            "overall_reasoning": "The OCR captured all text with high character accuracy, which is excellent. However, it failed to maintain the logical reading order of the multi-column layout, scrambling the narrative. Additionally, the extracted table, while containing correct data, uses invalid Markdown syntax (column count mismatch), making it structurally poor."
+          },
+          "input_tokens": 3014,
+          "output_tokens": 396,
+          "error": null
+        },
+        {
+          "page_number": 292,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "Almost all text is captured, including headers, table content, and narrative text. Minor omissions of specific symbols or clean separation."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "General text is accurate, but there are specific errors like 'GORSIA' instead of 'CORSIA'. The output contains several artifacts (e.g., 'C=', 'Q', '3') likely from misinterpreting layout icons or buttons."
+            },
+            "table_extraction": {
+              "score": 6,
+              "is_na": false,
+              "reasoning": "Table T147 is extracted well in the Markdown section. However, Table T148 is poorly extracted; the 'Net' row (37/58) is merged into the 'of which' row, resulting in corrupted data cells like '37 44' and '58 Q 62 3'."
+            },
+            "layout_understanding": {
+              "score": 4,
+              "reasoning": "The raw text stream demonstrates poor layout understanding. It interleaves content from the two tables and the narrative text, disrupting the reading order significantly. Table rows appear in the middle of sentences in the raw dump."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown tables are provided, which helps isolate the data despite the messy raw text."
+            },
+            "overall_reasoning": "The OCR captures the content but struggles significantly with the complex layout (side-by-side tables and columns). The raw text reading order is disjointed. While the main table is reconstructed well in Markdown, the smaller table suffers from data merging errors and artifacts."
+          },
+          "input_tokens": 3086,
+          "output_tokens": 408,
+          "error": null
+        },
+        {
+          "page_number": 296,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the header, footer, and both columns of the body text has been captured completely."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is largely accurate, but there is a recurring error where 'NYSE Arca' is recognized as 'NYSE Area'. Additionally, line-break hyphens are retained in the middle of words (e.g., 'param- eters', 'perfor- mance'), which slightly impacts the clean flow of the text."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 10,
+              "reasoning": "The multi-column layout was correctly processed into a logical reading order (left column followed by right column). Headers and page numbers are correctly positioned."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for bold headers, and the correct reading order of the columns is preserved."
+            },
+            "overall_reasoning": "The OCR provides a high-quality extraction with perfect reading order for the two-column layout. The only minor issues are the misrecognition of 'Arca' as 'Area' and the retention of line-break hyphens within words."
+          },
+          "input_tokens": 2913,
+          "output_tokens": 346,
+          "error": null
+        },
+        {
+          "page_number": 301,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including headers, table data, and footnotes, has been captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "Text is highly accurate with very minor issues: a spacing error in the header ('non-f inancial') and a symbol misinterpretation in the footer ('7' instead of an arrow icon)."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The table is correctly identified and formatted as a Markdown table with accurate data values and alignment."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well-preserved with appropriate headers and bolding. There is some minor noise ('## &=') likely resulting from the UI icons on the right side."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for headers and the table, and the reading order is correct."
+            },
+            "overall_reasoning": "The extraction is excellent, capturing all content and converting the financial table into a clean Markdown format. Only very minor artifacts and a single spacing typo prevent a perfect score."
+          },
+          "input_tokens": 2010,
+          "output_tokens": 316,
+          "error": null
+        },
+        {
+          "page_number": 310,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 9,
+              "reasoning": "The extraction captures all visible text, including headers, body paragraphs, and table data. However, it also incorrectly captures UI artifacts (side buttons) as text."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The core text and numbers are accurate, but the output contains artifacts from the page's side menu icons (e.g., 'd=', 'S', '=') inserted into the middle of sentences. There is also a spacing error in 'Otherfinancial'."
+            },
+            "table_extraction": {
+              "score": 4,
+              "is_na": false,
+              "reasoning": "The extracted Markdown table is syntactically invalid. The header row defines only 3 columns, while the body rows contain 8-9 columns, which breaks rendering and parsing. The complex column spanning headers were not handled correctly."
+            },
+            "layout_understanding": {
+              "score": 6,
+              "reasoning": "The layout analysis failed to distinguish the floating UI icons on the right margin from the main text body, resulting in characters being interleaved into paragraphs. The table structure was also not correctly interpreted."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is attempted, though the table implementation is flawed."
+            },
+            "overall_reasoning": "While the raw text and financial figures are captured correctly, the quality is degraded by layout processing errors. The inclusion of side-menu artifacts corrupts sentences, and the complex table is converted into invalid Markdown."
+          },
+          "input_tokens": 2641,
+          "output_tokens": 373,
+          "error": null
+        },
+        {
+          "page_number": 320,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, body paragraphs, tables, and footnotes, has been captured."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is largely accurate. Minor errors include misinterpreting a graphical arrow as '7' ('7 Note 13'), missing spaces in a table row header ('Upto1 year'), and capturing UI icons as noise ('d=', 'Q')."
+            },
+            "table_extraction": {
+              "score": 9,
+              "is_na": false,
+              "reasoning": "Tables are correctly formatted as Markdown tables at the end of the output. There is a minor spacing error in one row label ('Upto1 year'), and the table content is somewhat redundantly repeated as plain text before the Markdown versions."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The two-column layout is correctly processed into a logical reading order (left column text, then right column tables and text). Headers are identified."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for headers and tables. The correct reading order for the multi-column layout is preserved."
+            },
+            "overall_reasoning": "The extraction is excellent, capturing all content with correct reading order and structure. The tables are well-converted to Markdown. Deductions are only for very minor OCR artifacts (like misreading an icon) and slight spacing issues in one table row."
+          },
+          "input_tokens": 2869,
+          "output_tokens": 373,
+          "error": null
+        },
+        {
+          "page_number": 331,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text, including headers, subheaders, table titles, row labels, and numerical data, has been completely extracted without any omissions."
+            },
+            "text_accuracy": {
+              "score": 10,
+              "reasoning": "The extracted text is highly accurate. Company names, locations, and numerical values match the reference image perfectly, including punctuation like 'Sp. z o.o.' and 'Pte. Ltd.'."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The complex two-column table layout was handled perfectly. The extraction provides clean Markdown tables that correctly separate the data from the left and right columns of the page, preserving row alignment and headers."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well understood. While the raw text dump initially interleaves the columns slightly, the final structured Markdown output correctly segregates the two visual columns into logical tables, preserving the semantic structure."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "The extraction includes well-formatted Markdown tables that accurately represent the data structure."
+            },
+            "overall_reasoning": "This is a near-perfect extraction. All text and data points are captured accurately. The system successfully navigated the multi-column layout, converting the visual split into structured Markdown tables that are easy to read and verify against the original image."
+          },
+          "input_tokens": 3758,
+          "output_tokens": 362,
+          "error": null
+        },
+        {
+          "page_number": 339,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including the headers, footers, and the full list of companies in both columns, is present in the raw text extraction, even though the structured table representation at the end is truncated."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. There are minor issues with special characters (e.g., 'San \u0120iljan' rendered as 'San Siljan' or 'San Ciljan') and minor casing/typo errors (e.g., 'Ldta' instead of 'Ltda', '(pty)' instead of '(Pty)')."
+            },
+            "table_extraction": {
+              "score": 5,
+              "is_na": false,
+              "reasoning": "The document contains a large two-column table. While the first column is formatted correctly into a Markdown table, the second table is severely truncated, cutting off after 'LG-LHT Passenger Solutions' and missing the majority of the rows in that column."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The OCR correctly identified the two-column layout and separated the content logically in the raw text. However, the failure to fully render the second column in the structured table block indicates a limitation in processing the full layout length."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown table formatting was applied, although the second table was incomplete."
+            },
+            "overall_reasoning": "The extraction captures all the text content accurately in the raw stream, which is the most important factor. However, the structured output (Markdown tables) is flawed because the second table is cut off halfway through. Special character recognition is good but struggles slightly with specific diacritics."
+          },
+          "input_tokens": 4724,
+          "output_tokens": 432,
+          "error": null
+        },
+        {
+          "page_number": 343,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, body columns, and footer has been captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The text contains systematic errors regarding line-break hyphenation (e.g., 'consoli- dated', 'Aktienge- sellschaft', 'gov- ernance'), where the hyphen is retained with an added space. There are also minor artifacts like 'C=' and 'Q' representing the graphical icons on the right, and spacing issues in '(\" ESE F Report\u201d)'."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The reading order is correctly handled (left column then right column). However, the OCR incorrectly applies bold formatting to the entire first body paragraph under 'Opinions', whereas in the source image, only the headings are bold."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is used effectively for headers and lists."
+            },
+            "overall_reasoning": "The extraction captures all content with correct reading order for the multi-column layout. However, it suffers from poor handling of line-break hyphens (leaving them in with spaces) and incorrectly bolds a large section of body text."
+          },
+          "input_tokens": 2639,
+          "output_tokens": 359,
+          "error": null
+        },
+        {
+          "page_number": 352,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the document, including headers, body text, and signature blocks, was successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate, with only minor spacing issues (e.g., 'EYGmbH &Co. KG' instead of 'EY GmbH & Co. KG') and the inclusion of non-text artifacts ('C=', 'Q') derived from the navigation icons on the right."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables are present in the document."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The general reading order is correct. However, the signature blocks at the bottom, which are arranged in columns with multiple lines (Name, Title, Translation), were flattened into single lines per person. Additionally, the icon artifacts were inserted into the text flow."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown bolding is used for headers, helping to distinguish sections."
+            },
+            "overall_reasoning": "The extraction is very good, capturing all content accurately. The main deductions are for minor spacing errors, the inclusion of text artifacts from UI icons, and the flattening of the multi-line signature blocks."
+          },
+          "input_tokens": 1923,
+          "output_tokens": 344,
+          "error": null
+        },
+        {
+          "page_number": 364,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including body paragraphs, table data, chart labels, and page numbers, has been successfully captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "There are recurring spacing errors (e.g., 'forthe' appears multiple times). There are also data extraction errors in the table (e.g., 'EURIbn' instead of 'EUR 1bn') and symbol errors (e.g., 'CO,' instead of 'CO\u2082', '>' instead of '\u2265')."
+            },
+            "table_extraction": {
+              "score": 7,
+              "is_na": false,
+              "reasoning": "Table T214 is extracted well structurally, though with the text errors mentioned above. Chart C38 is handled poorly in the table section, resulting in multiple fragmented, header-less tables at the end of the output."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The general document structure is preserved well with correct headers and paragraph separation. However, the inclusion of UI artifacts ('C=', 'Q') and the fragmented representation of the final chart disrupt the layout slightly."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting is applied effectively for headers and the main table."
+            },
+            "overall_reasoning": "The extraction is very complete but suffers from specific accuracy issues regarding spacing and special characters/digits (confusing '1' with 'I'). The main table is structured well, but the visual chart at the bottom is fragmented."
+          },
+          "input_tokens": 3101,
+          "output_tokens": 388,
+          "error": null
+        },
+        {
+          "page_number": 374,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text from the header, body paragraphs, and footer information has been captured."
+            },
+            "text_accuracy": {
+              "score": 8,
+              "reasoning": "The text is largely accurate, but the OCR engine erroneously interpreted the graphical navigation icons on the right margin as text, inserting noise characters ('==', 'd=', '\u201e', 'Q') directly into the sentences of the right-hand column. There is also a minor error where a closing parenthesis was recognized as a curly brace '}'."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "There are no tabular data structures present on this page."
+            },
+            "layout_understanding": {
+              "score": 8,
+              "reasoning": "The two-column layout was correctly linearized into a logical reading order. However, the layout analysis failed to exclude the floating navigation icons on the right, merging them into the text block."
+            },
+            "structure_bonus": {
+              "score": 1,
+              "reasoning": "Markdown formatting (bolding) is applied to headers."
+            },
+            "overall_reasoning": "The extraction captures all content with good reading order, but quality is impacted by the inclusion of artifacts from the sidebar icons into the main text stream."
+          },
+          "input_tokens": 2412,
+          "output_tokens": 326,
+          "error": null
+        },
+        {
+          "page_number": 378,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All text from the headers, table content, footnotes, and footer signatures is present."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "Text is highly accurate with very minor issues: 'Harald Kr\u00fcger' is extracted as 'Harald Kruger' (missing umlaut), and there are minor artifacts ('d=', 'Q') captured from the UI icons on the right side of the page."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The extracted Markdown table perfectly preserves the structure, row alignment, and data of the complex financial table."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well-preserved. While the raw text dump initially struggles slightly with the wide columnar data, the final structured Markdown table resolves this perfectly. Footnotes and headers are correctly positioned."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Includes a well-formatted Markdown table and preserves logical reading order."
+            },
+            "overall_reasoning": "The extraction is excellent, capturing all data points from a dense financial table. It provides a clean Markdown table representation that corrects the reading order issues found in the raw text dump. The only deductions are for a missing umlaut and the inclusion of non-document UI artifacts."
+          },
+          "input_tokens": 4210,
+          "output_tokens": 350,
+          "error": null
+        },
+        {
+          "page_number": 381,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 10,
+              "reasoning": "All visible text, including headers, page numbers, table content, and side notes, has been successfully extracted."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text is highly accurate. There are minor issues with hyphenation handling (e.g., 'socalled' instead of 'so-called', 'mitiga- tion') and slight artifacts in the icon text ('I CLEAN ENERGY o'), but the core data is correct."
+            },
+            "table_extraction": {
+              "score": 10,
+              "is_na": false,
+              "reasoning": "The table is perfectly reconstructed using Markdown syntax. Row alignment, column headers, and cell content (including multi-line text) are accurately preserved."
+            },
+            "layout_understanding": {
+              "score": 9,
+              "reasoning": "The document structure is well-preserved. The OCR provides a linear readout followed by a structured table, ensuring the complex layout is interpretable. Minor artifacts from UI buttons (C=, Q) are included but do not disrupt the main content."
+            },
+            "structure_bonus": {
+              "score": 2,
+              "reasoning": "Markdown formatting is used effectively for headers and tables. The reading order is logical."
+            },
+            "overall_reasoning": "This is an excellent extraction. The inclusion of a properly formatted Markdown table makes the data highly usable. Minor accuracy slips regarding hyphenation and UI artifacts are the only imperfections."
+          },
+          "input_tokens": 3254,
+          "output_tokens": 360,
+          "error": null
+        },
+        {
+          "page_number": 396,
+          "extractor_id": "E12",
+          "extractor_name": "ABBYY",
+          "scores": {
+            "text_completeness": {
+              "score": 8,
+              "reasoning": "The body text of the definitions is almost entirely present. However, the large section headers 'L', 'I', and 'J' are missing from the extraction."
+            },
+            "text_accuracy": {
+              "score": 9,
+              "reasoning": "The text itself is transcribed with high accuracy. There is a minor spacing error ('underthe') and some artifacts ('C=', 'Q') likely resulting from the icons on the right edge."
+            },
+            "table_extraction": {
+              "score": 0,
+              "is_na": true,
+              "reasoning": "No tables present."
+            },
+            "layout_understanding": {
+              "score": 2,
+              "reasoning": "The layout analysis failed significantly on the three-column structure. The reading order jumps erratically between columns (e.g., Column 1 -> Column 3 -> Column 2). Crucially, entries from Column 1 (IATA, Impairment charges, Jet fuel crack) are incorrectly grouped under headers from Column 2 (M, N), completely misrepresenting the glossary structure."
+            },
+            "structure_bonus": {
+              "score": 0,
+              "reasoning": "While markdown headers are used, they are applied to a scrambled structure, negating their utility."
+            },
+            "overall_reasoning": "The OCR captured the text content well but failed completely to understand the multi-column layout. It merged columns incorrectly, placing terms under the wrong alphabetical headers (e.g., IATA under M) and scrambling the reading order."
+          },
+          "input_tokens": 2212,
+          "output_tokens": 371,
+          "error": null
+        }
+      ],
+      "is_reduced_weight": false
+    }
+  }
+}

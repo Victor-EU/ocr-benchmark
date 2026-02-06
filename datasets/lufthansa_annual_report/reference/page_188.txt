@@ -1,0 +1,178 @@
+188
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Combined non-financial declaration
+Applicability and disclosures in accordance with the EU Taxonomy Regulation (EU) 2020/852
+T064	 EU TAXONOMY – PROPORTION OF CAPEX FROM PRODUCTS OR SERVICES ASSOCIATED WITH TAXONOMY-ALIGNED ECONOMIC ACTIVITIES
+Substantial contribution criteria
+DNSH criteria (“Do No Significant Harm”)
+MS
+Economic activities 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Code(s)
+Absolute CapEx
+Proportion of CapEx
+Climate change mitigation
+Climate change adaptation
+Water & marine resources
+Circular economy
+Pollution
+Biodiversity & ecosystems
+Climate change mitigation
+Climate change adaptation
+Water & marine resources
+Circular economy
+Pollution
+Biodiversity & ecosystems
+Minimum safeguards
+Taxonomy-aligned (A.1.) or 
+taxonomy-eligible (A.2.) 
+­proportion of CapEx, 2023
+Category 
+“enabling activity”
+Category 
+“transitional activity”
+in EUR 
+m
+in %
+Y; N; 
+N/EL
+Y; N; 
+N/EL
+Y; N; 
+N/EL
+Y; N; 
+N/EL
+Y; N; 
+N/EL
+Y; N; 
+N/EL
+Y/N
+Y/N
+Y/N
+Y/N
+Y/N
+Y/N
+Y/N
+in %
+E
+T
+A. TAXONOMY-ELIGIBLE ACTIVITIES
+92%
+5%
+A.1 Taxonomy-aligned 
+economic activities
+n/a
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+CapEx (A.1)
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+A.2 Taxonomy-eligible but 
+not taxonomy-aligned 
+economic activities
+Manufacturing of aircraft
+CCM 3.21
+97
+2%
+EL
+N/EL
+N/EL
+N/EL
+N/EL
+N/EL
+–
+Passenger and freight air transport
+CCM 6.19
+3,912
+86%
+EL
+N/EL
+N/EL
+N/EL
+N/EL
+N/EL
+–
+Acquisition and ownership of buildings
+CCM 7.7
+202
+4%
+EL
+N/EL
+N/EL
+N/EL
+N/EL
+N/EL
+5%
+CapEx (A.2)
+4,211
+92%
+–
+–
+–
+–
+–
+–
+5%
+Total (A.1 + A.2)
+4,211
+92%
+–
+–
+–
+–
+–
+–
+5%
+B. TAXONOMY-NON-ELIGIBLE 
+ECONOMIC ACTIVITIES
+CapEx of taxonomy-non-eligible 
+economic activities (B)
+347
+8%
+Total (A. + B.)
+4,558
+100%

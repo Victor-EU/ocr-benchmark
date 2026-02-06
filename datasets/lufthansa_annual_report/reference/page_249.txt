@@ -1,0 +1,62 @@
+249
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+General disclosures
+Interest income and expenses are accrued in the appropriate period. Dividends from share-
+holdings not accounted for using the equity method are recognised when a legal claim to them 
+arises.
+Initial consolidation and goodwill
+The initial consolidation of Group companies takes place using the purchase method. This 
+involves allocating the acquisition costs to the acquired company’s assets, liabilities and con-
+tingent liabilities, identified and measured according to IFRS 3 rules as of the date of acqui­
+sition (purchase price allocation). The proportion of fair value of assets and liabilities not acquired 
+is shown under non-controlling interests. Acquisition costs are recognised as expenses in the 
+periods in which they occur.
+Any excess of cost over the value of equity acquired is capitalised as goodwill. If the value 
+of the acquirer’s interest in the shareholders’ equity exceeds the purchase price paid by the 
+acquiring company, the difference is recognised immediately in profit or loss.
+Differences from non-controlling interests acquired after control has been gained are set off 
+directly against equity.
+Goodwill is not amortised, and tested at least annually for impairment. Impairment testing 
+of goodwill is carried out using recognised discounted cash flow methods. This is done on the 
+basis of expected future cash flows from the latest business plan, which are extrapolated on 
+the basis of long-term revenue growth rates and assumptions with regard to margin development, 
+and are discounted for the capital costs of the business unit. Tests are performed at the level 
+of the cash-generating unit (CGU). For the individual assumptions on which impairment tests 
+were based in the 2024 financial year, see ↗ Note 17.
+Additional impairment tests are also applied during the course of the year if events give reason 
+to believe that goodwill could be permanently impaired.
+Once an impairment loss has been recognised on goodwill, it will not be reversed in subsequent 
+periods.
+Notwithstanding the principles described above, Group companies with no material impact 
+on the Lufthansa Group’s net assets, financial and earnings position are not consolidated, but 
+rather recognised in the consolidated financial statements at cost less any impairments.
+Currency translation and consolidation methods
+The financial statements of the foreign Group companies are prepared in the relevant func-
+tional currency and translated into euros before consolidation. The functional currency is usually 
+the currency of the country in which the company concerned is located. Occasionally, the 
+­functional currency will differ from the national currency. Assets and liabilities are translated at 
+the middle rates on the reporting date. The expense and income recognised in the consoli-
+dated income statement and the consolidated statement of comprehensive income are trans-
+lated at the average exchange rates for the year. Any translation differences are recognised 
+directly in equity without effect on profit and loss, and are only recognised in profit or loss where 
+control is lost or the equity investment is disposed of.
+Goodwill arising for foreign subsidiaries as a result of the capital consolidation is held in the 
+functional currency of the acquired company and translated at the middle rates on the report-
+ing date.
+The flows in the consolidated cash flow statement are translated at average exchange rates for 
+the year, while cash and cash equivalents are translated at the middle rate on the reporting date.
+However, transaction differences are recognised in profit or loss. These differences arise in 
+the financial statements of consolidated companies from the measurement of assets and liabili-
+ties denominated in a currency other than the company’s functional currency. Exchange rate 
+differences here are included in revenue (exchange rate gains and losses on trade receivables) 
+and in other operating income (other exchange rate gains) or other operating expenses (other 
+exchange rate losses). Exchange rate effects resulting from the measurement of non-current 
+foreign-currency receivables and financial liabilities are recognised in the financial result.
+Translation differences relating to items whose fair value changes are recognised in equity are 
+also recognised in equity without effect on profit and loss.

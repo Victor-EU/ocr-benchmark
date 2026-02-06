@@ -1,0 +1,635 @@
+{
+  "document_name": "Lufthansa Annual Report 2024",
+  "reference_extractor": "E06",
+  "text_ranking": [
+    [
+      "E10",
+      93.28295329622917
+    ],
+    [
+      "E07",
+      92.46462889717247
+    ],
+    [
+      "E11",
+      91.58879182897137
+    ],
+    [
+      "E01",
+      90.85536178472215
+    ],
+    [
+      "E09",
+      87.22290871864384
+    ],
+    [
+      "E12",
+      85.29586953242008
+    ],
+    [
+      "E02",
+      83.13744673513452
+    ],
+    [
+      "E03",
+      82.27445814490626
+    ],
+    [
+      "E08",
+      33.35819992042637
+    ]
+  ],
+  "table_ranking": [
+    [
+      "E03",
+      76.33418181709864
+    ],
+    [
+      "E11",
+      74.32431694321318
+    ],
+    [
+      "E07",
+      72.34706524877109
+    ],
+    [
+      "E10",
+      72.2830176178745
+    ],
+    [
+      "E12",
+      71.9190316733515
+    ],
+    [
+      "E09",
+      68.58824521520201
+    ],
+    [
+      "E08",
+      16.829940092907506
+    ],
+    [
+      "E01",
+      0.0
+    ],
+    [
+      "E02",
+      0.0
+    ]
+  ],
+  "structure_ranking": [
+    [
+      "E02",
+      66.40140652173702
+    ],
+    [
+      "E03",
+      64.42707063871597
+    ],
+    [
+      "E12",
+      63.76300630199737
+    ],
+    [
+      "E10",
+      61.73287139401235
+    ],
+    [
+      "E09",
+      61.67434829165066
+    ],
+    [
+      "E07",
+      59.93318888002304
+    ],
+    [
+      "E11",
+      58.924741828746356
+    ],
+    [
+      "E01",
+      57.278764422271976
+    ],
+    [
+      "E08",
+      52.13531749688087
+    ]
+  ],
+  "results": {
+    "E01": {
+      "extractor_id": "E01",
+      "extractor_name": "PyMuPDF",
+      "text_content_score": 90.85536178472215,
+      "table_extraction_score": 0.0,
+      "structure_score": 57.278764422271976,
+      "text_details": {
+        "extractor_id": "E01",
+        "extractor_name": "PyMuPDF",
+        "mean_score": 91.19792234478494,
+        "weighted_mean_score": 90.85536178472215,
+        "median_score": 94.21801736786706,
+        "min_score": 59.79033996710781,
+        "max_score": 98.2375460265214,
+        "std_dev": 7.150852641045204,
+        "mean_word_recall": 0.9562398374477996,
+        "mean_word_precision": 0.9358721932941859,
+        "mean_word_f1": 0.9456564835563513,
+        "mean_sequence_similarity": 0.8206255710951783,
+        "total_pages": 403,
+        "pages_with_issues": 0
+      },
+      "table_details": {
+        "extractor_id": "E01",
+        "extractor_name": "PyMuPDF",
+        "mean_score": 0.0,
+        "weighted_mean_score": 0.0,
+        "median_score": 0.0,
+        "mean_detection_rate": 0.0,
+        "mean_structure_accuracy": 0.0,
+        "mean_cell_accuracy": 0.0,
+        "total_tables_expected": 313,
+        "total_tables_found": 0,
+        "total_tables_matched": 0,
+        "overall_detection_rate": 0.0,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 217
+      },
+      "structure_details": {
+        "extractor_id": "E01",
+        "extractor_name": "PyMuPDF",
+        "mean_score": 56.60016055288112,
+        "weighted_mean_score": 57.278764422271976,
+        "mean_heading_preservation": 0.44698492462311556,
+        "mean_list_preservation": 0.6532106261013957,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 98,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:45:59.980974"
+    },
+    "E02": {
+      "extractor_id": "E02",
+      "extractor_name": "Tesseract",
+      "text_content_score": 83.13744673513452,
+      "table_extraction_score": 0.0,
+      "structure_score": 66.40140652173702,
+      "text_details": {
+        "extractor_id": "E02",
+        "extractor_name": "Tesseract",
+        "mean_score": 83.27796423967231,
+        "weighted_mean_score": 83.13744673513452,
+        "median_score": 85.21982632221759,
+        "min_score": 53.20837482809314,
+        "max_score": 98.28109828460458,
+        "std_dev": 11.456233725204788,
+        "mean_word_recall": 0.9519336606639346,
+        "mean_word_precision": 0.9212006008119323,
+        "mean_word_f1": 0.9359656702517428,
+        "mean_sequence_similarity": 0.5841915084519987,
+        "total_pages": 403,
+        "pages_with_issues": 0
+      },
+      "table_details": {
+        "extractor_id": "E02",
+        "extractor_name": "Tesseract",
+        "mean_score": 0.0,
+        "weighted_mean_score": 0.0,
+        "median_score": 0.0,
+        "mean_detection_rate": 0.0,
+        "mean_structure_accuracy": 0.0,
+        "mean_cell_accuracy": 0.0,
+        "total_tables_expected": 313,
+        "total_tables_found": 0,
+        "total_tables_matched": 0,
+        "overall_detection_rate": 0.0,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 217
+      },
+      "structure_details": {
+        "extractor_id": "E02",
+        "extractor_name": "Tesseract",
+        "mean_score": 66.041256412394,
+        "weighted_mean_score": 66.40140652173702,
+        "mean_heading_preservation": 0.45008375209380236,
+        "mean_list_preservation": 0.5457819025724342,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 111,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:02.417821"
+    },
+    "E03": {
+      "extractor_id": "E03",
+      "extractor_name": "Docling",
+      "text_content_score": 82.27445814490626,
+      "table_extraction_score": 76.33418181709864,
+      "structure_score": 64.42707063871597,
+      "text_details": {
+        "extractor_id": "E03",
+        "extractor_name": "Docling",
+        "mean_score": 81.89663027537108,
+        "weighted_mean_score": 82.27445814490626,
+        "median_score": 83.34032044426054,
+        "min_score": 25.325443786982248,
+        "max_score": 96.13602483517496,
+        "std_dev": 9.087714346207997,
+        "mean_word_recall": 0.8824981942056153,
+        "mean_word_precision": 0.9176431486496178,
+        "mean_word_f1": 0.8983393886575243,
+        "mean_sequence_similarity": 0.6001245957345489,
+        "total_pages": 403,
+        "pages_with_issues": 1
+      },
+      "table_details": {
+        "extractor_id": "E03",
+        "extractor_name": "Docling",
+        "mean_score": 76.05104847562326,
+        "weighted_mean_score": 76.33418181709864,
+        "median_score": 80.13204525255517,
+        "mean_detection_rate": 0.9093701996927803,
+        "mean_structure_accuracy": 0.6825738617419291,
+        "mean_cell_accuracy": 0.7917719595377338,
+        "total_tables_expected": 313,
+        "total_tables_found": 313,
+        "total_tables_matched": 280,
+        "overall_detection_rate": 0.8945686900958466,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 12
+      },
+      "structure_details": {
+        "extractor_id": "E03",
+        "extractor_name": "Docling",
+        "mean_score": 64.83690371207307,
+        "weighted_mean_score": 64.42707063871597,
+        "mean_heading_preservation": 0.5701005025125628,
+        "mean_list_preservation": 0.5505566680520396,
+        "mean_figure_preservation": 0.5949748743718593,
+        "total_ref_headings": 297,
+        "total_cand_headings": 1587,
+        "total_ref_figures": 217,
+        "total_cand_figures": 879,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:08.403976"
+    },
+    "E07": {
+      "extractor_id": "E07",
+      "extractor_name": "GPT-5.2",
+      "text_content_score": 92.46462889717247,
+      "table_extraction_score": 72.34706524877109,
+      "structure_score": 59.93318888002304,
+      "text_details": {
+        "extractor_id": "E07",
+        "extractor_name": "GPT-5.2",
+        "mean_score": 92.60325512087805,
+        "weighted_mean_score": 92.46462889717247,
+        "median_score": 94.78867767241191,
+        "min_score": 63.88627308946033,
+        "max_score": 98.87503756751038,
+        "std_dev": 5.9773382034471565,
+        "mean_word_recall": 0.9602252571668679,
+        "mean_word_precision": 0.9405272830239443,
+        "mean_word_f1": 0.9494702538925771,
+        "mean_sequence_similarity": 0.860321564201238,
+        "total_pages": 403,
+        "pages_with_issues": 0
+      },
+      "table_details": {
+        "extractor_id": "E07",
+        "extractor_name": "GPT-5.2",
+        "mean_score": 71.88910207489056,
+        "weighted_mean_score": 72.34706524877109,
+        "median_score": 78.47303921568627,
+        "mean_detection_rate": 0.8625192012288786,
+        "mean_structure_accuracy": 0.6584722339662713,
+        "mean_cell_accuracy": 0.7328739514807426,
+        "total_tables_expected": 313,
+        "total_tables_found": 307,
+        "total_tables_matched": 266,
+        "overall_detection_rate": 0.8498402555910544,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 24
+      },
+      "structure_details": {
+        "extractor_id": "E07",
+        "extractor_name": "GPT-5.2",
+        "mean_score": 59.870798100563846,
+        "weighted_mean_score": 59.93318888002304,
+        "mean_heading_preservation": 0.6299832495812395,
+        "mean_list_preservation": 0.5060173626954901,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 1127,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:12.806199"
+    },
+    "E08": {
+      "extractor_id": "E08",
+      "extractor_name": "Gemini 2.5 Flash",
+      "text_content_score": 33.35819992042637,
+      "table_extraction_score": 16.829940092907506,
+      "structure_score": 52.13531749688087,
+      "text_details": {
+        "extractor_id": "E08",
+        "extractor_name": "Gemini 2.5 Flash",
+        "mean_score": 33.59874192598912,
+        "weighted_mean_score": 33.35819992042637,
+        "median_score": 22.000002840516093,
+        "min_score": 0.0,
+        "max_score": 98.59596306370541,
+        "std_dev": 27.34140277517829,
+        "mean_word_recall": 0.27040696764451017,
+        "mean_word_precision": 0.5237598300524404,
+        "mean_word_f1": 0.2880656212933586,
+        "mean_sequence_similarity": 0.16749743147942434,
+        "total_pages": 403,
+        "pages_with_issues": 310
+      },
+      "table_details": {
+        "extractor_id": "E08",
+        "extractor_name": "Gemini 2.5 Flash",
+        "mean_score": 16.847317182025034,
+        "weighted_mean_score": 16.829940092907506,
+        "median_score": 0.0,
+        "mean_detection_rate": 0.19086021505376344,
+        "mean_structure_accuracy": 0.17273438154973195,
+        "mean_cell_accuracy": 0.16278753686297034,
+        "total_tables_expected": 313,
+        "total_tables_found": 96,
+        "total_tables_matched": 67,
+        "overall_detection_rate": 0.21405750798722045,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 171
+      },
+      "structure_details": {
+        "extractor_id": "E08",
+        "extractor_name": "Gemini 2.5 Flash",
+        "mean_score": 52.50282481234649,
+        "weighted_mean_score": 52.13531749688087,
+        "mean_heading_preservation": 0.45330820770519265,
+        "mean_list_preservation": 0.43846153846153846,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 609,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:40.923206"
+    },
+    "E09": {
+      "extractor_id": "E09",
+      "extractor_name": "Gemini 3 Pro Preview",
+      "text_content_score": 87.22290871864384,
+      "table_extraction_score": 68.58824521520201,
+      "structure_score": 61.67434829165066,
+      "text_details": {
+        "extractor_id": "E09",
+        "extractor_name": "Gemini 3 Pro Preview",
+        "mean_score": 87.70126141180779,
+        "weighted_mean_score": 87.22290871864384,
+        "median_score": 94.58108408625006,
+        "min_score": 0.0,
+        "max_score": 99.43369469517236,
+        "std_dev": 19.860488171090257,
+        "mean_word_recall": 0.9011002753051485,
+        "mean_word_precision": 0.9193882328909345,
+        "mean_word_f1": 0.8978913242200709,
+        "mean_sequence_similarity": 0.8018359903131563,
+        "total_pages": 403,
+        "pages_with_issues": 27
+      },
+      "table_details": {
+        "extractor_id": "E09",
+        "extractor_name": "Gemini 3 Pro Preview",
+        "mean_score": 68.98143278790963,
+        "weighted_mean_score": 68.58824521520201,
+        "median_score": 77.53289473684211,
+        "mean_detection_rate": 0.8314132104454686,
+        "mean_structure_accuracy": 0.635506511265285,
+        "mean_cell_accuracy": 0.7034251286361198,
+        "total_tables_expected": 313,
+        "total_tables_found": 328,
+        "total_tables_matched": 248,
+        "overall_detection_rate": 0.792332268370607,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 32
+      },
+      "structure_details": {
+        "extractor_id": "E09",
+        "extractor_name": "Gemini 3 Pro Preview",
+        "mean_score": 61.36836847342596,
+        "weighted_mean_score": 61.67434829165066,
+        "mean_heading_preservation": 0.6450586264656617,
+        "mean_list_preservation": 0.5741676378809413,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 908,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:45.519114"
+    },
+    "E10": {
+      "extractor_id": "E10",
+      "extractor_name": "LlamaParse",
+      "text_content_score": 93.28295329622917,
+      "table_extraction_score": 72.2830176178745,
+      "structure_score": 61.73287139401235,
+      "text_details": {
+        "extractor_id": "E10",
+        "extractor_name": "LlamaParse",
+        "mean_score": 93.65878918871334,
+        "weighted_mean_score": 93.28295329622917,
+        "median_score": 96.19800448985218,
+        "min_score": 60.33914644114201,
+        "max_score": 100.0,
+        "std_dev": 6.507264730584958,
+        "mean_word_recall": 0.9601376676843246,
+        "mean_word_precision": 0.9709947157053624,
+        "mean_word_f1": 0.9651916514041773,
+        "mean_sequence_similarity": 0.8598191302034748,
+        "total_pages": 403,
+        "pages_with_issues": 0
+      },
+      "table_details": {
+        "extractor_id": "E10",
+        "extractor_name": "LlamaParse",
+        "mean_score": 72.29541246185953,
+        "weighted_mean_score": 72.2830176178745,
+        "median_score": 76.08554721445314,
+        "mean_detection_rate": 0.8655913978494624,
+        "mean_structure_accuracy": 0.6702192940854748,
+        "mean_cell_accuracy": 0.7399423482526261,
+        "total_tables_expected": 313,
+        "total_tables_found": 339,
+        "total_tables_matched": 263,
+        "overall_detection_rate": 0.8402555910543131,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 18
+      },
+      "structure_details": {
+        "extractor_id": "E10",
+        "extractor_name": "LlamaParse",
+        "mean_score": 61.868657561343106,
+        "weighted_mean_score": 61.73287139401235,
+        "mean_heading_preservation": 0.6221105527638191,
+        "mean_list_preservation": 0.5231935656691012,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 1006,
+        "total_ref_figures": 217,
+        "total_cand_figures": 3,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:50.205994"
+    },
+    "E11": {
+      "extractor_id": "E11",
+      "extractor_name": "Gemini 3 Flash Preview",
+      "text_content_score": 91.58879182897137,
+      "table_extraction_score": 74.32431694321318,
+      "structure_score": 58.924741828746356,
+      "text_details": {
+        "extractor_id": "E11",
+        "extractor_name": "Gemini 3 Flash Preview",
+        "mean_score": 91.71165379622427,
+        "weighted_mean_score": 91.58879182897137,
+        "median_score": 94.96023253256749,
+        "min_score": 0.0,
+        "max_score": 99.27527444288526,
+        "std_dev": 11.202845774893687,
+        "mean_word_recall": 0.9517947840085241,
+        "mean_word_precision": 0.9409933942493691,
+        "mean_word_f1": 0.9447389107352069,
+        "mean_sequence_similarity": 0.8452333844399116,
+        "total_pages": 403,
+        "pages_with_issues": 4
+      },
+      "table_details": {
+        "extractor_id": "E11",
+        "extractor_name": "Gemini 3 Flash Preview",
+        "mean_score": 74.17939563346991,
+        "weighted_mean_score": 74.32431694321318,
+        "median_score": 79.31942227208008,
+        "mean_detection_rate": 0.8621351766513057,
+        "mean_structure_accuracy": 0.6652788742733252,
+        "mean_cell_accuracy": 0.7801875692547043,
+        "total_tables_expected": 313,
+        "total_tables_found": 303,
+        "total_tables_matched": 262,
+        "overall_detection_rate": 0.8370607028753994,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 20
+      },
+      "structure_details": {
+        "extractor_id": "E11",
+        "extractor_name": "Gemini 3 Flash Preview",
+        "mean_score": 58.7387971487189,
+        "weighted_mean_score": 58.924741828746356,
+        "mean_heading_preservation": 0.6168760469011725,
+        "mean_list_preservation": 0.5699236031457781,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 1214,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:54.817955"
+    },
+    "E12": {
+      "extractor_id": "E12",
+      "extractor_name": "ABBYY",
+      "text_content_score": 85.29586953242008,
+      "table_extraction_score": 71.9190316733515,
+      "structure_score": 63.76300630199737,
+      "text_details": {
+        "extractor_id": "E12",
+        "extractor_name": "ABBYY",
+        "mean_score": 86.05333673458969,
+        "weighted_mean_score": 85.29586953242008,
+        "median_score": 86.61212943058862,
+        "min_score": 63.86733259640578,
+        "max_score": 100.0,
+        "std_dev": 8.118735799348723,
+        "mean_word_recall": 0.9586881264026564,
+        "mean_word_precision": 0.9363073401476456,
+        "mean_word_f1": 0.9471278174346442,
+        "mean_sequence_similarity": 0.6568388686964811,
+        "total_pages": 403,
+        "pages_with_issues": 0
+      },
+      "table_details": {
+        "extractor_id": "E12",
+        "extractor_name": "ABBYY",
+        "mean_score": 71.72729965811432,
+        "weighted_mean_score": 71.9190316733515,
+        "median_score": 78.71685338403822,
+        "mean_detection_rate": 0.8456221198156681,
+        "mean_structure_accuracy": 0.6658578810626924,
+        "mean_cell_accuracy": 0.703691029729603,
+        "total_tables_expected": 313,
+        "total_tables_found": 315,
+        "total_tables_matched": 260,
+        "overall_detection_rate": 0.8306709265175719,
+        "pages_with_tables": 217,
+        "pages_without_tables": 186,
+        "pages_with_issues": 29
+      },
+      "structure_details": {
+        "extractor_id": "E12",
+        "extractor_name": "ABBYY",
+        "mean_score": 63.72944536810371,
+        "weighted_mean_score": 63.76300630199737,
+        "mean_heading_preservation": 0.43417085427135677,
+        "mean_list_preservation": 0.5825105138183689,
+        "mean_figure_preservation": 0.271356783919598,
+        "total_ref_headings": 297,
+        "total_cand_headings": 164,
+        "total_ref_figures": 217,
+        "total_cand_figures": 0,
+        "pages_with_structure": 199,
+        "pages_minimal_structure": 204
+      },
+      "pages_evaluated": 403,
+      "evaluation_timestamp": "2026-02-05T16:46:59.734286"
+    }
+  },
+  "total_pages": 403,
+  "evaluation_timestamp": "2026-02-05T16:46:59.734401"
+}

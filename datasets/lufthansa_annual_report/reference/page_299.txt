@@ -1,0 +1,109 @@
+299
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+T158	 PROJECTED VOLATILITIES
+in % for:
+Options 2021 
+as of 31 Dec 2024
+Options 2021 
+as of 31 Dec 2023
+Lufthansa
+26.36
+37.15
+Air France-KLM
+38.85
+45.61
+IAG
+28.52
+41.11
+Ryanair
+31.81
+35.82
+easyJet
+30.96
+43.76
+Turkish Airlines
+31.89
+49.13
+WIZZair
+53.94
+59.70
+Risk-free interest rate
+Options 2021: 
+2.23% for the eurozone (previous year: 2.81%) 
+4.24% for the UK (previous year: 4.40%)
+Fluctuation
+6.69% (previous year: 7.22%)
+Swap rates were used as the interest rate for the remaining term of the outperformance option 
+in each case. The maximum term of the programmes was used for measurement purposes.
+Time values for the Executive Board programmes were also measured using a Monte Carlo 
+simulation based on historical and current market data for the relevant peer group companies, 
+plus the NYSE Arca Global Airline Index for the 2023 and 2024 programmes. Forecast volatilities 
+are based on historical TSR data. The share prices for the past four years were used to calculate 
+historical volatility. The measurement for the 2022 programme took into account a remaining 
+term of 13 months and a risk-free interest rate of 2.21%, for the 2023 programme a remaining term 
+of 25 months and a risk-free interest rate of 1.94%, and for the 2024 programme a remaining 
+term of 37 months and a risk-free interest rate of 1.88%.
+40.	Current contract liabilities
+The Lufthansa Group recognised the following contract liabilities:
+T159	 CONTRACT LIABILITIES
+in €m
+31 Dec 2024
+31 Dec 2023
+Contract liabilities from unused flight documents
+5,183
+4,981
+Liabilities from customer loyalty programmes
+2,290
+2,203
+Liabilities from MRO and IT services
+386
+363
+Miscellaneous contract liabilities
+278
+204
+Miscellaneous contract liabilities
+2,954
+2,770
+Liabilities from contracts with customers
+8,137
+7,751
+Revenue recognised in the reporting period
+2024
+2023
+Revenue recognised that was included in the contract liability balance  
+at the beginning of the period
+Revenue from unused flight documents
+3,859
+4,250
+Revenue from customer loyalty programmes
+466
+431
+Revenue from MRO and IT services
+137
+81
+Other
+116
+139
+Total
+4,578
+4,901
+Of the contract liabilities as of 31 December 2023, EUR 267m (previous year: EUR 287m) 
+could not be realised and was refunded to customers. A total of EUR 2,366m (previous year: 
+EUR 1,946m) in ticket refunds was issued for tickets sold in 2024.
+Liabilities from customer loyalty programmes as of 31 December 2024 included 273 billion 
+miles/points from bonus miles programmes (previous year: 261 billion miles/points). As a rule, 
+the miles that are expected to expire are recognised pro rata over the general validity period 
+of three years.
+The remaining performance obligation under existing long-term service contracts came to 
+EUR 10.0bn in total, assuming that the services are performed as agreed, of which EUR 1.9bn 
+relate to the next twelve months. These essentially consist of maintenance contracts in the 
+MRO segment for the long-term maintenance and overhaul of airline sub-fleets. To calculate the 
+outstanding performance obligations, the number of maintenance inspections derived from 
+the respective flight plans and agreed in the contracts are taken into account, along with the 

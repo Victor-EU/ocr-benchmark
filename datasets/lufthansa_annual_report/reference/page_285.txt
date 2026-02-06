@@ -1,0 +1,135 @@
+285
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+USA and other countries
+There is also a small number of retirement benefit commitments for other staff abroad, based 
+mainly on length of service and salary earned. As a rule, benefits are financed by means of external 
+funds. No new entitlements can be acquired in the US and UK pension plans, which are the 
+largest by volume.
+Amounts shown in the statement of financial position for defined benefit commitments are 
+made up as follows:
+T139	 DEFINED-BENEFIT RETIREMENT COMMITMENTS
+31 Dec 2024
+31 Dec 2023
+in €m
+Defined-benefit 
+obligations 
+(DBO)
+Fair value of 
+plan assets
+Effect of 
+asset ceiling 
+Net carrying 
+amount for 
+defined-benefit 
+obligations
+Defined- 
+benefit 
+obligations (DBO)
+Fair value of 
+plan assets
+Effect of 
+asset ceiling 
+Net carrying 
+amount for 
+defined-benefit 
+obligations
+Retirement benefits Germany
+14,184
+–13,269
+–
+915
+13,445
+–12,333
+–
+1,112
+Transitional benefits Germany
+1,588
+–14
+–
+1,574
+1,491
+–20
+–
+1,471
+Switzerland
+4,354
+–4,510
+110
+–46
+4,064
+–4,217
+105
+–48
+Austria
+292
+–184
+–
+108
+286
+–170
+–
+116
+USA
+104
+–117
+–
+–13
+106
+–116
+–
+–10
+Other countries
+340
+–302
+–
+38
+345
+–303
+–
+42
+Carrying amounts
+20,862
+–18,396
+110
+2,576
+19,737
+–17,159
+105
+2,683
+of which pension provisions
+–
+–
+–
+2,692
+–
+–
+–
+2,895
+of which shown under liabilities for disposal
+–
+–
+–
+–
+12
+–4
+–
+8
+of which other assets
+–
+–
+–
+116
+–
+–
+–
+220
+The asset ceiling arises for plans in Switzerland where the fair value of plan assets exceeds 
+the defined benefit obligation. However, this surplus cannot be withdrawn from the plan through 
+payouts or future contributions to the plan assets that are less than the service cost.

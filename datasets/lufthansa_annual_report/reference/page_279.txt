@@ -1,0 +1,79 @@
+279
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+27.	 Contract assets
+The Lufthansa Group recognised the following contract assets in 2024:
+T133	 CONTRACT ASSETS
+in €m
+31 Dec 2024
+31 Dec 2023
+Contract assets from MRO and IT services
+399
+316
+Impairment of contract assets
+–4
+–4
+Total contract assets
+395
+312
+28.	 Trade receivables and other receivables
+T134	 TRADE RECEIVABLES AND OTHER RECEIVABLES
+in €m
+31 Dec 2024
+31 Dec 2023
+Trade receivables
+Trade receivables from related parties
+40
+56
+Trade receivables from third parties
+2,397
+2,253
+2,437
+2,309
+Other receivables
+ 
+Receivables from related parties
+95
+139
+Receivables from other equity investments
+1
+1
+Other receivables
+1,367
+1,243
+Emissions certificates
+357
+231
+1,820
+1,614
+Total
+4,257
+3,923
+As in the previous year, no receivables were used as collateral for loans. 
+There are factoring agreements for some of the trade receivables. Since the risk of late payment 
+and default was almost completely transferred to the factor, the EUR 55m in assets transferred 
+(previous year: EUR 47m) was fully derecognised except for the amount of the continuing 
+engagement of EUR 1m (previous year: EUR 1m).
+Impairment testing for the emissions certificates took place in the course of impairment testing 
+for the cash-generating units (CGU) that hold them ↗ Note 17. 
+As in the previous year, there is no collateral for trade receivables and no reimbursements are 
+expected for obligations for which provisions have been recognised.
+For disclosures on impairment losses, credit risks and term structures, we refer to ↗ Note 45.
+Other receivables of EUR 111m (previous year: EUR 164m serve to secure the negative market 
+values of derivatives.
+29.	 Prepaid expenses
+Prepaid expenses consist of various services paid for in advance for subsequent periods.
+30.	Interest-bearing securities and similar investments
+Current securities are fixed income securities, participation certificates, shares and investments 
+in money market funds. This position also includes term deposits with maturities of more than 
+three to twelve months.
+31.	 Cash and cash equivalents
+This item includes cash and cash equivalents and fixed-term deposits with a term of up to 
+three months. Bank balances in foreign currencies are translated at the exchange rate on the 
+balance sheet date.

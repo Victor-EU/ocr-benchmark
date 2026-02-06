@@ -1,0 +1,152 @@
+277
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated statement of financial position
+The item “Other” in the reconciliation with the carrying amount for SunExpress primarily includes 
+the difference from the first-time consolidation of the company.
+T126	 BALANCE SHEET DATA TERMINAL 2 GESELLSCHAFT MBH & CO OHG, MUNICH AIRPORT, GERMANY
+in €m
+31 Dec 2024
+31 Dec 2023
+Current assets
+47
+22
+of which cash and cash equivalents
+–
+–
+Non-current assets
+1,005
+1,060
+Current liabilities
+142
+454
+Non-current liabilities
+876
+637
+Current financial liabilities  
+(except trade and other payables and provisions)
+97
+412
+Non-current financial liabilities  
+(except trade and other payables and provisions)
+850
+613
+Shareholders’ equity
+33
+–9
+Pro rata equity
+13
+–4
+Other
+–
+–
+Carrying amount
+13
+–
+Table T128 contains summarised aggregated data from the income statement and the carrying 
+amounts for the individual immaterial joint ventures accounted for using the equity method.
+T128	 INCOME STATEMENTS DATA AND CARRYING AMOUNTS OF JOINT VENTURES ACCOUNTED FOR USING 
+THE EQUITY METHOD
+in €m
+2024
+2023
+Profit or loss from continuing operations
+–14
+–23
+Profit or loss after tax from discontinued operations
+–
+–
+Other comprehensive income
+–
+7
+Total comprehensive income
+–14
+–16
+Depreciation, amortisation and impairment
+11
+–
+Carrying amount
+151
+152
+The depreciation, amortisation and impairment relate to the remaining carrying amounts of 
+LG-LHT Aircraft Solutions GmbH and LG-LHT Passenger Solutions GmbH, whose liquidation 
+was decided during the financial year.
+Cumulative losses of EUR 11m (previous year: EUR 11m) for the immaterial joint ventures were 
+not recognised through profit or loss previously, as the carrying amounts of the equity interests 
+were too low. Total losses of EUR 10m were not recognised through profit or loss in the financial 
+year because the carrying amounts of the equity interests were too low.
+Table T129 contains summarised aggregated data from the income statement and the carrying 
+amounts for the individual immaterial associated companies accounted for using the equity 
+method.
+T129	 INCOME STATEMENTS DATA AND CARRYING AMOUNTS OF ASSOCIATED COMPANIES ACCOUNTED  
+FOR USING THE EQUITY METHOD
+in €m
+2024
+2023
+Profit or loss from continuing operations
+23
+18
+Profit or loss after tax from discontinued operations
+–
+–
+Other comprehensive income
+–
+–
+Total comprehensive income
+23
+18
+Depreciation, amortisation and impairment
+–
+–
+Carrying amount
+98
+71
+T127	 INCOME STATEMENT DATA TERMINAL 2 GESELLSCHAFT MBH & CO OHG, MUNICH AIRPORT, GERMANY
+in €m
+2024
+2023
+Revenue
+331
+286
+Depreciation, amortisation and impairment
+70
+76
+Interest income
+–
+1
+Interest expenses
+25
+22
+Income tax expense or income
+7
+4
+Profit or loss from continuing operations
+43
+18
+Profit or loss after tax from discontinued operations
+–
+–
+Other comprehensive income
+–1
+–3
+Total comprehensive income
+42
+15
+Pro rata profit or loss from continuing operations
+17
+7
+Pro rata comprehensive income
+17
+6
+Dividends received
+–
+–
+EUR 4m (previous year: EUR 6m) of the earnings of Terminal 2 Gesellschaft mbH & CO. OHG 
+was not recognised through profit or loss in the financial year as previously unrecognised losses 
+from prior years existed in this amount. As of 31 December 2024, there were no longer any 
+losses not previously recognised in the carrying amount (previous year: EUR 4m).

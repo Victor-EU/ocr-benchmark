@@ -1,0 +1,270 @@
+304
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the segment reporting
+(continued)
+T162	 SEGMENT INFORMATION FOR THE 2023 REPORTING SEGMENTS
+in €m
+Passenger 
+Airlines
+Logistics
+MRO
+Total reportable 
+operating 
+­segments
+Additional 
+­Businesses and 
+Group Functions
+Reconciliation
+Group 6)
+Not allocated
+Consolidation
+External revenue
+27,632
+2,927
+4,389
+34,948
+484
+–
+10
+35,442
+of which traffic revenue
+26,701
+2,775
+–
+29,476
+–
+450
+–
+29,926
+Inter-segment revenue
+705
+50
+2,158
+2,913
+436
+–
+–3,349
+–
+Total revenue
+28,337
+2,977
+6,547
+37,861
+920
+–
+–3,339
+35,442
+Other operating income
+1,306
+113
+481
+1,900
+2,325
+–
+–1,238
+2,987
+Total operating income
+29,643
+3,090
+7,028
+39,761
+3,245
+–
+–4,577
+38,429
+Operating expenses
+27,730
+2,933
+6,383
+37,046
+3,499
+–
+–4,585
+35,960
+of which cost of materials and services
+16,687
+2,063
+3,844
+22,594
+428
+–
+–2,659
+20,363
+of which staff costs
+5,426
+419
+1,559
+7,404
+906
+–
+–
+8,310
+of which depreciation and amortisation
+1,725
+182
+157
+2,064
+113
+–
+51
+2,228
+of which other expenses
+3,892
+269
+823
+4,984
+2,052
+–
+–1,977
+5,059
+Results of equity investments 1)
+120
+62
+–17
+165
+48
+–
+–
+213
+of which result of investments accounted for using the equity method
+125
+11
+–24
+112
+9
+–
+–
+121
+Adjusted EBIT 2)
+2,033
+219
+628
+2,880
+–206
+–
+8
+2,682
+Reconciliation items
+31
+–5
+–
+26
+–46
+–
+7
+–13
+Impairment losses/gains
+–38
+–
+1
+–37
+–4
+–
+2
+–39
+Effects from pension provisions and restructuring 5)
+–19
+–4
+–2
+–25
+–8
+–
+–1
+–34
+Earnings from asset disposal
+81
+–2
+12
+91
+4
+–
+6
+101
+Other reconciliation items
+7
+1
+–11
+–3
+–38
+–
+–
+–41
+EBIT
+2,064
+214
+628
+2,906
+–252
+–
+15
+2,669
+Other financial result
+–352
+Profit/loss before income taxes
+2,317
+Capital employed 3)
+8,530
+2,335
+4,056
+14,921
+1,410
+–
+–131
+16,200
+of which from investments accounted for using the equity method
+256
+43
+150
+449
+29
+–
+–13
+465
+Segment capital expenditure 4) 
+3,095
+191
+137
+3,423
+65
+–
+121
+3,609
+of which from investments accounted for using the equity method
+–
+–
+19
+19
+–
+–
+–
+19
+Employees at end of period
+60,924
+4,152
+22,870
+87,946
+8,681
+507)
+96,677
+Average number of employees
+59,331
+4,122
+21,925
+85,378
+8,411
+16,4757
+110,264
+1)	 The result from equity investments does not include impairment losses on the carrying amounts of investments accounted for using the equity method. 
+2)	 For the reconciliation from Adjusted EBIT to EBIT, see ↗ T022 in the Group management report.  
+3)	 The capital employed results from total assets adjusted for non-operating items (deferred taxes, positive market values, derivatives), less specific non-interest bearing liabilities (including trade payables and other liabilities and from unused flight documents) 
+and less cash and cash equivalents.
+4)	 Capital expenditure on intangible assets, property, plant and equipment, and loans and equity interests in companies. Capital expenditure is shown without capitalised borrowing costs. 
+5)	 Figures adjusted due to the disposal of the Catering segment in 2023. Consolidation column excludes elimination of discontinued operations. Total reporting operating segments column, excluding the Catering segment. 
+6)	 Group column includes only continuing operations.  
+7)	 Values relate to the Catering segment, which is no longer reported separately in the table due to its disposal in 2023.

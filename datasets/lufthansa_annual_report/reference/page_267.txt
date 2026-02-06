@@ -1,0 +1,65 @@
+267
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+The majority of the loss carry-forwards and tax credits of EUR 5,008m (previous year: EUR 3,715m) 
+for which no deferred tax assets have been recognised can be used for an indefinite period, while 
+a small portion will expire after 2034.
+15.	 Profit/loss from discontinued operations
+As in the previous year, the profit/loss from discontinued operations resulted from the sale as 
+of 31 October 2023 of the Lufthansa Group’s business activities in its Catering segment to an 
+acquisition entity of the private equity company Aurelius Investments Limited. In the reporting 
+period, this resulted from a subsequent purchase price adjustment for the transaction. As of the 
+date of preparation for the financial statements, the parties had not yet completed their 
+­negotiations on possible further purchase price adjustments. 
+16.	 Earnings per share
+Basic/diluted earnings per share are calculated by dividing consolidated net profit by the 
+weighted average number of shares in circulation during the financial year. When determining 
+the average number of shares, the shares bought back and reissued for employee share 
+­programmes are included in the calculation on a pro rata basis.
+The convertible bond issued in 2020 has not yet had any effect on earnings per share, since 
+the strike price for the options was higher than the average price of Deutsche Lufthansa AG’s 
+shares during the reporting period. 
+In view of their relatively small amount, the shares potentially created by the share-based 
+remuneration introduced in 2023 do not have any effect on earnings per share either.
+T111	
+EARNINGS PER SHARE
+in €
+2024
+2023
+Basic/diluted earnings per share
+1.15
+1.40
+of which from continuing operations
+1.16
+1.61
+of which from discontinued operations
+–0.01
+–0.21
+Net profit/loss for the period
+in € million
+1,380
+1,673
+of which from continuing operations
+in € million
+1,388
+1,925
+of which from discontinued operations
+in € million
+–8
+–252
+Weighted average number of shares
+Number
+1,196,675,111
+1,195,534,545
+As the parent company of the Group, Deutsche Lufthansa AG reported a distributable profit 
+of EUR 359m for the 2024 financial year (previous year: EUR 3,383m) according to German GAAP 
+(HGB). At the Annual General Meeting to be held on 6 May 2025, the Executive Board and 
+Supervisory Board will table a proposal to pay a dividend of EUR 0.30 per share. This represents 
+a total dividend of EUR 359m (previous year: EUR 359m) or 26% (previous year: 21%) of the 
+net profit for 2024 attributable to the Company shareholders. 

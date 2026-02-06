@@ -1,0 +1,89 @@
+264
+Company
+Consolidated financial statements
+Further information
+Remuneration report
+Combined management report
+LUFTHANSA GROUP ANNUAL REPORT 2024
+Notes to the consolidated financial statements
+Notes to the consolidated income statement
+The result from equity investments accounted for using the equity method mainly stems from 
+Günes Ekspres Havacilik Anonim Sirketi (Sunexpress) and Terminal 2 Gesellschaft mbH & Co oHG. 
+The year-on-year decrease resulted, in particular, from a fall in Sunexpress’ earnings. In the 
+previous year, its earnings figure had been significantly influenced by one-off tax income from the 
+introduction of an inflation accounting in the tax balance sheet. The other entities accounted 
+for using the equity method reported a net result of zero overall.
+Of the net income from joint ventures accounted for using the equity method, EUR 11m (previous 
+year: EUR 0m) related to impairment losses on shares in the MRO business segment.
+Income and expenses from profit and loss transfer agreements include apportionments of taxes.
+12.	 Net interest
+T106	 NET INTEREST
+in €m
+2024
+2023
+Income from other securities and non-current financial loans
+7
+7
+Other interest and similar income
+434
+238
+Interest income
+441
+245
+Interest expenses on pensions obligations
+–94
+–77
+Interest expenses on other provisions
+–20
+–9
+Interest and similar expenses
+–476
+–507
+Interest expenses
+–590
+–593
+–149
+–348
+Net interest comprises interest income and interest expenses – calculated using the effective 
+interest method in accordance with IFRS 9 – from financial assets and liabilities not classified as 
+at fair value through profit or loss.
+Net interest improved year-on-year by EUR 199m. This was attributable, in particular, to 
+­decisions made by fiscal courts in favour of the Lufthansa Group in connection with tax audits, 
+resulting from the reimbursement of interest-bearing past tax payments and the reversal of 
+provisions for interest risks.
+13.	 Other financial items
+T107	 OTHER FINANCIAL ITEMS
+in €m
+2024
+2023
+Result of fair value hedges – change in fair value of hedged transactions
+–108
+41
+Result of fair value hedges – change in time value of hedging instruments
+106
+–42
+Ineffective portion of derivatives used as cash flow hedges
+–65
+–127
+Result of derivatives classified as “at fair value through profit or loss”
+–3
+–5
+Result of measuring securities classified as at fair value through profit or loss
+124
+91
+Exchange rates effects from financial liabilities
+–60
+38
+–6
+–4
+In 2024, as in the previous year, contrary changes in the time value of hedged items and hedge 
+instruments in fair value hedges resulted in what was almost a break-even result.
+For US dollars, the Lufthansa Group is in a net payer position as regards currency risks from 
+planned aircraft purchases. This is because purchase price payments are dollar-denominated. 
+Changes to the timing of planned aircraft purchases make the investment hedges partially 
+ineffective. Changes in USD exchange rates in the 2024 financial year resulted in expenses of 
+EUR 56m (previous year: EUR 105m) in the item “Ineffective portion of derivatives used as 
+cash flow hedges”. 
+The increase in the item for securities measured “at fair value through profit or loss” is attribut-
+able, in particular, to higher income from the market measurement of the issued convertible bond 
+(EUR 49m; previous year: EUR 20m).
